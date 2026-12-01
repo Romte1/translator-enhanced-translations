@@ -1495,3 +1495,43 @@ re:^Total Points: (\d+) - Next unlock in (\d+) points$;Puntos totales: $1 - Pró
 Click here to continue;Haz clic aquí para continuar
 Access to puppies;Acceso a cachorros
 You have completed A Ruff Situation!;¡Has completado A Ruff Situation!
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Hice un <col=800000>Knight of Ardougne<col=000080> disfraz para entrar en <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne era una mentira.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. Afirmaron que ella estaba hablando contra
+<str>I returned to Edmond and let him know that Elena would not be;<str>Regresé a Edmond y le dije que Elena no sería
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Hablé con Edmond en su casa en East Ardougne. Me dijo
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Hablé con King Lathas y le pedí que liberara a Elena. Sin embargo,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas y decirle a la gente que la Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Sabiendo la verdad, Edmond decidió que deberíamos intentar
+<str>disguise.;<str>disfraz.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>liberar a Elena de los Knights of Ardougne. Él me pidió que
+<str>freed. He didn't understand why, so I told him the truth about;<str>liberada. No entendió por qué, así que le dije la verdad sobre
+<str>gather the items needed to make a Knight of Ardougne;<str>reunir los objetos necesarios para crear un Knight of Ardougne
+<str>he refused.;<str>él se negó.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>que su hija, Elena, fue arrestada por los Knights of
+<str>the Plague of West Ardougne.;<str>la Plague of West Ardougne.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>He reclutado a <col=800000>69<col=000080> personas hasta ahora. Todavía necesito reclutar a <col=800000>11<col=000080>
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>y mi disfraz de <col=800000>Mourner<col=000080> en <col=800000>West Ardougne<col=000080>, que convencerá
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>bajo la <col=800000>Rehnison Household<col=000080> en <col=800000>West Ardougne<col=000080>.
+<col=000080>more.;<col=000080>más.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>personas para las que trabajo del rey. Si necesito algunos consejos sobre cómo reclutar
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>personas en la <col=800000>Ardougne Resistance<col=000080>. Puedo hacerlo por
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>personas, debería preguntar en la <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>debería usar mi <col=800000>Knight of Ardougne<col=000080> disfraz en <col=800000>East Ardougne<col=000080>
+<col=000080>upsetting people while pretending to work for <col=800000>King Lathas<col=000080>. I;<col=000080>molestando a la gente mientras finges trabajar para <col=800000>King Lathas<col=000080>. Yo
+<str>I made a Knight of Ardougne disguise to get me into Ardougne;<str>Hice un disfraz de Knight of Ardougne para entrar en Ardougne
+<str>I met with Elena at the Rehnison Household in West Ardougne. I;<str>Me encontré con Elena en la Rehnison Household en West Ardougne. Yo
+<str>I returned to Edmond who had already met with Elena before I;<str>Regresé a Edmond, quien ya se había encontrado con Elena antes de que yo
+<str>I returned to Elena in the Ardougne Prison and gave her the;<str>Regresé a Elena en la Ardougne Prison y le di el
+<str>I spoke to Elena within the Ardougne Prison. She had a plan to;<str>Hablé con Elena dentro de la Ardougne Prison. Ella tenía un plan para
+<str>Sulphuric Acid. She used it to escape from the prison.;<str>Ácido sulfúrico. Lo usó para escapar de la prisión.
+<str>arrived. He told me that to avoid recapture, she'd gone into;<str>llegó. Me dijo que para evitar ser recapturada, ella había ido a
+<str>close allies, she had set up the Ardougne Resistance to;<str>aliados cercanos, ella había creado la Ardougne Resistance para
+<str>escape through a grate into the Ardougne Sewers. However,;<str>escapar por una rejilla a las Ardougne Sewers. Sin embargo,
+<str>grate with.;<str>rejilla con.
+<str>hiding at the Rehnison Household in West Ardougne.;<str>escondiéndose en la Rehnison Household en West Ardougne.
+<str>learnt that together with Councillor Halgrive and some other;<str>aprendí que junto con el Councillor Halgrive y algunos otros
+<str>oppose King Lathas and the Mourners.;<str>se oponen a King Lathas y a los Mourners.
+<str>she needed me to fetch her some Sulphuric Acid to melt the;<str>ella necesitaba que le consiguiera algo de Ácido sulfúrico para fundir el
+<col=000080>With the <col=800000>Mourners<col=000080> dealt with, the <col=800000>Ardougne Resistance<col=000080> is now;<col=000080>Con los <col=800000>Mourners<col=000080> tratados, la <col=800000>Ardougne Resistance<col=000080> está ahora
+<col=000080>control of <col=800000>Ardougne Castle<col=000080>.;<col=000080>control de <col=800000>Ardougne Castle<col=000080>.

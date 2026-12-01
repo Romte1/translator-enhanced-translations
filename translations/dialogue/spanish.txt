@@ -665,3 +665,40 @@ Very well, I will teleport us back to Lletya. You'll have to make your own way b
 I propose we send [PLAYER_NAME] in. They have proven to us time and time again that they have the skill needed for a challenge like this.;Propongo que enviemos a [PLAYER_NAME]. Nos ha demostrado una y otra vez que tiene la habilidad necesaria para un desafío como este.
 Right, [PLAYER_NAME], talk to Lord Amlodd when you are ready. Good luck.;Vale, [PLAYER_NAME], habla con Lord Amlodd cuando estés listo. Buena suerte.
 Anyway, after that I stepped down from the Order of Wizards. I now spend my days offering guidance to those who come through Lumbridge.;De todos modos, después de eso renuncié a la Orden de los Magos. Ahora paso mis días ofreciendo orientación a quienes llegan a Lumbridge.
+As I said, my research often kept me away from home. During one of my trips away, our house was robbed. My dear Thenia tried to stop them, but they took her life in return. The locket was taken in the robbery.;Como dije, mi investigación a menudo me mantenía alejado de casa. Durante uno de mis viajes, nuestra casa fue asaltada. Mi querida Thenia intentó detenerlos, pero le quitaron la vida a cambio. El colgante fue tomado en el robo.
+Does the name 'Philly' mean anything to you by chance?;¿El nombre 'Philly' te suena de alguna manera?
+Due to being apart, I would often send her gifts. This locket was one of them.;Al estar separados, a menudo le enviaba regalos. Este colgante era uno de ellos.
+Hello there, adventurer! Is there anything I can help you with?;¡Hola, aventurero! ¿Hay algo en lo que pueda ayudarte?
+I appreciate your kind words, but this was a long time ago. The pain of losing a loved one never fades, but in time you come to live with it.;Agradezco tus amables palabras, pero eso fue hace mucho tiempo. El dolor de perder a un ser querido nunca desaparece, pero con el tiempo aprendes a vivir con él.
+I found it in a magical rift. Does it belong to you?;Lo encontré en una grieta mágica. ¿Te pertenece?
+I see... I'm not sure I like where this story is going. How come I found the locket in a magic rift then?;Ya veo... No estoy seguro de que me guste a dónde va esta historia. Entonces, ¿por qué encontré el colgante en una grieta mágica?
+I'm still curious to know how it ended up in some rift. Do you have any theories?;Todavía tengo curiosidad por saber cómo terminó en una grieta. ¿Tienes alguna teoría?
+In an ancient temple. Most things in the rift came from the Abyss.;En un templo antiguo. La mayoría de las cosas en la grieta provienen del Abyss.
+It all started in my youth when I was part of the Order of Wizards. I frequently spent time travelling across Gielinor, which kept me away from my beloved who worked here in Lumbridge.;Todo comenzó en mi juventud cuando formaba parte de la Order of Wizards. Pasaba mucho tiempo viajando por Gielinor, lo que me mantenía alejado de mi amada que trabajaba aquí en Lumbridge.
+It's called the Temple of the Eye. It was built by Saradominist wizards long ago to house a powerful artefact.;Se llama Temple of the Eye. Fue construido por magos saradoministas hace mucho tiempo para albergar un artefacto poderoso.
+It's okay, I have time to listen.;Está bien, tengo tiempo para escuchar.
+Not exactly... It's a long and sad story.;No exactamente... Es una historia larga y triste.
+Oh my... I'm so sorry for your loss.;Oh, vaya... Lamento mucho tu pérdida.
+Oh, nothing to worry about. Just me being a silly old man. Tell me more about this temple.;Oh, no hay nada de qué preocuparse. Solo soy un viejo tonto. Cuéntame más sobre este templo.
+That locket! Where did you get it?;¡Ese colgante! ¿Dónde lo conseguiste?
+The Abyss? I wasn't aware anyone had ever been to the Abyss.;¿El Abyss? No sabía que alguien hubiera estado alguna vez en el Abyss.
+The Z.M.I.? But could that mean...;¿El Z.M.I.? Pero, ¿podría significar...
+They hadn't until recently, but the Z.M.I. found a way there.;No lo habían hecho hasta hace poco, pero el Z.M.I. encontró una forma allí.
+Well, if you're sure then.;Bueno, si estás seguro entonces.
+Well... where was this rift?;Bueno... ¿dónde estaba esta grieta?
+Ah, but that reminds me, I was not the first in my family to join the order. This amulet was passed down from generation to generation.;Ah, pero eso me recuerda, no fui el primero en mi familia en unirme a la orden. Este amuleto se ha transmitido de generación en generación.
+As soon as you mentioned it, I wondered if there might be a connection.;En cuanto lo mencionaste, me pregunté si podría haber una conexión.
+I'd be happy to give you this amulet in return for that locket. I have no use for it, but that locket is something which holds a lot of sentimental value to me.;Estaría encantado de darte este amuleto a cambio de ese relicario. No lo uso, pero ese relicario tiene mucho valor sentimental para mí.
+Of course you can have the locket.;Por supuesto, puedes quedarte con el relicario.
+Only stories, of which there are very few. Still, I always believed them to be real. After all, why else would an eye be the symbol of the Order of Wizards?;Solo historias, de las que hay muy pocas. Aún así, siempre creí que eran reales. Después de todo, ¿por qué más sería un ojo el símbolo de la Order of Wizards?
+Thank you for returning this to me. I wish you the best of luck on the rest of your adventures.;Gracias por devolvérmelo. Te deseo la mejor de las suertes en el resto de tus aventuras.
+Thanks, Phileas. I wish you luck also.;Gracias, Phileas. También te deseo suerte.
+That looks just like the amulet that led us to the temple!;¡Eso se parece exactamente al amuleto que nos llevó al templo!
+The origin of this amulet was something I spent much time puzzling over when I was younger. I'm glad you have answered the question I couldn't.;El origen de este amuleto fue algo que pasé mucho tiempo intentando descifrar cuando era más joven. Me alegra que hayas respondido la pregunta que no pude.
+I need to get all the bones I need into the right order before I begin, but I've run into a bit of a snag.;Necesito colocar todos los huesos que necesito en el orden correcto antes de comenzar, pero me he encontrado con un pequeño problema.
+I was told you might be able to help me get a lucky charm?;¿Me dijeron que podrías ayudarme a conseguir un amuleto de la suerte?
+I'm collecting bones for the museum. They have asked me to rig up some displays of Second and Third Age creatures so that people can come and... well, look at them.;Estoy recolectando huesos para el museo. Me han pedido que monte algunas exhibiciones de criaturas de la Segunda y Tercera Era para que la gente pueda venir y... bueno, verlas.
+Mumbling? I don't know what you mean. Now, I have enough problems of my own without dealing with a delusional adventurer.;¿Murmuros? No sé a qué te refieres. Ahora, ya tengo suficientes problemas propios sin lidiar con un aventurero delirante.
+Oh, hello there. Can I help you with something?;Oh, hola. ¿Puedo ayudarte en algo?
+Thanks, stranger! What a polite young man you are... Anyway, back to work!;¡Gracias, desconocido! Qué joven tan educado eres... De todos modos, ¡de vuelta al trabajo!
+Well, I seem to have discovered that I am a few bones short.;Bueno, parece que me faltan algunos huesos.
