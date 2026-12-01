@@ -114,6 +114,11 @@ const otherLanguageValues = language === "spanish"
 
 const sourceValues = readValues(type, "spanish");
 const SPANISH_LABEL = /^(Monstruo|Tipo|Rango|Completado|Puntos totales|Descripción|Dificultad|Requisitos|Recomendaciones|Tareas|Filtros|Nivel de)\s*:/i;
+const NON_ENGLISH_SOURCE = /\b(você|não|uma|seu|sua|com|está|é|olá|obrigado|tudo|barco|moedas|missão|gostaria|fazer|aqui|mais|como|onde|quando|porque|isso|este|esta|também|conta|tarefa|recompensa|peixe|caixotes|saudações|kits|reparo|casco|partes|comprar|destruir|personalizar|tervetuloa|oletko|kiinnostunut|järjestämme|täällä|turnauksia|vaihtoehtoisesti|voit|omia|sinä|minä|kiitos|kaikki|tehty|velas|leme|súbito|entendo|acordo|sim|que|Botar|Hurtar|Banquear|Caminar|Configuración|Oración|Vacío|Jugar|Reportar|Pueblo|Enlaces|Gestión|Agregar|Cerrar|Reproductor|Cambiar|Oferta|Realiza|Alternar|ejecutar|guía|Diario)\b/i;
+
+function looksLikeEnglishSource(text) {
+	return !/[ÃÂ]/.test(text) && !NON_ENGLISH_SOURCE.test(text);
+}
 
 const localTexts = existsSync(inputFile)
 	? readLines(inputFile).map(line => line.slice(0, line.lastIndexOf(";")))
@@ -139,6 +144,8 @@ const pending = [...new Set([...texts, ...seedTexts])]
 	.filter(key => !IGNORED_PREFIXES.some(prefix => key.startsWith(prefix)))
 	.filter(key => !annotatedTasks.has(normalize(key)))
 	.filter(key => !/[ÃÂ]/.test(key))
+	.filter(key => !key.includes(";"))
+	.filter(key => looksLikeEnglishSource(key))
 	.filter(key => !SPANISH_LABEL.test(key))
 	.filter(key => !(normalize(key).length > 12 && sourceValues.has(normalize(key))))
 	.filter(type === "menu_entry_option" ? looksLikeMenuOption : looksLikeText)

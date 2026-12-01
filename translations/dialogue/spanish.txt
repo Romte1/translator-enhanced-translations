@@ -651,3 +651,17 @@ re:^\QUsing the enchanted amulet is easy\E\x3b\Q open up the amulet and you'll s
 I negotiated with them. Convinced them that I was on their side. After that, bringing them in was trivial.;Negocié con ellos. Les convencí de que estaba de su lado. Después de eso, traerlos fue trivial.
 re:^\QYou're still hunting lizardmen\E\x3b\Q you have \E(\d+)\Q to go. Come back when you've finished your task.\E$;Todavía estás cazando lizardmen; te quedan $1. Vuelve cuando hayas terminado tu tarea.
 *whispers* Play along...;*susurra* Sigue el juego...
+Ahahahaha! I, Count Check, have checked you! Enjoy your prize!;¡Ja, ja, ja! ¡Yo, Count Check, te he revisado! ¡Disfruta tu premio!
+Kovac give commission already. Go make me <col=ef1020>Heavy <col=ef1020>Flat</col> sword.;Kovac ya dio la comisión. Ve y hazme una <col=ef1020>Heavy <col=ef1020>Flat</col> sword.
+Thank you for telling me the truth [PLAYER_NAME]. I just wish you had told me sooner.;Gracias por decirme la verdad, [PLAYER_NAME]. Ojalá me lo hubieras dicho antes.
+re:^\QYou're still hunting hellhounds, you have \E(\d+)\Q to go.\E$;Sigues cazando hellhounds, te faltan $1.
+I don't offer this service for free or at a discount. You'll need at least 200 coins.;No ofrezco este servicio gratis ni con descuento. Necesitarás al menos 200 monedas.
+Ah [PLAYER_NAME], there you are. It's good to see you well.;Ah, [PLAYER_NAME], ahí estás. Es bueno verte bien.
+Let go of your pride, Ysgawyn. [PLAYER_NAME] has proven her worth to us.;Deja de lado tu orgullo, Ysgawyn. [PLAYER_NAME] ha demostrado su valía para nosotros.
+Let's not ignore the obvious, Arianwyn. Our supposed ally, [PLAYER_NAME], helped lead the uprising. Her actions may well have endangered us all.;No ignoremos lo obvio, Arianwyn. Nuestra supuesta aliada, [PLAYER_NAME], ayudó a liderar el levantamiento. Sus acciones pueden haber puesto en peligro a todos.
+Thanks Arianwyn. And thank you for saving us back there, I don't know what we'd have done if you hadn't shown up.;Gracias, Arianwyn. Y gracias por salvarnos allí; no sé qué habríamos hecho si no hubieras aparecido.
+If it's any consolation, [PLAYER_NAME] moved her remains here, to be closer to you.;Si sirve de consuelo, [PLAYER_NAME] trasladó sus restos aquí, para estar más cerca de ti.
+Very well, I will teleport us back to Lletya. You'll have to make your own way back I'm afraid, [PLAYER_NAME].;Muy bien, nos teletransportaré de vuelta a Lletya. Me temo que tendrás que volver por tu cuenta, [PLAYER_NAME].
+I propose we send [PLAYER_NAME] in. They have proven to us time and time again that they have the skill needed for a challenge like this.;Propongo que enviemos a [PLAYER_NAME]. Nos ha demostrado una y otra vez que tiene la habilidad necesaria para un desafío como este.
+Right, [PLAYER_NAME], talk to Lord Amlodd when you are ready. Good luck.;Vale, [PLAYER_NAME], habla con Lord Amlodd cuando estés listo. Buena suerte.
+Anyway, after that I stepped down from the Order of Wizards. I now spend my days offering guidance to those who come through Lumbridge.;De todos modos, después de eso renuncié a la Orden de los Magos. Ahora paso mis días ofreciendo orientación a quienes llegan a Lumbridge.
