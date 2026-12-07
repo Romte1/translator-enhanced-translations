@@ -3686,3 +3686,43 @@ Contact <col=ff981f>Turael;Contattare <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Contattare <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Contattare <col=ff981f>Watson
 Plant-orb;Piantare-orb
+Asesor de actividades abiertas;Consulente attività aperte
+Ajustes;Impostazioni
+Intercambiar;Scambia
+Silenciar;Silenzia
+Activar;Attiva
+Beber;Bere
+Equipamiento;Equipaggia
+<col=ffff00>Juego:</col> Filtro;<col=ffff00>Gioco:</col> Filtro
+Comerciar con;Commercia con
+Emoticones;Emoticon
+Pareja;Coppia
+<col=ffff00>Intercambiar:</col> Mostrar amigos;<col=ffff00>Scambia:</col> Mostra amici
+Aceptar;Accetta
+Bucle;Ciclo
+Comunidad;Comunità
+Cuenta;Account
+Llevar a cabo;Eseguire
+Rechazar;Rifiuta
+Ver otro clan;Visualizza altro clan
+Extender;Estendi
+Inspeccionar;Ispezionare
+Descubrir;Scoprire
+Retirar todo;Ritirare tutto
+Ejercer;Esercitare
+Mirar al norte;Guarda a nord
+Despedir;Licenzia
+Desactivar;Disattiva
+Abrir tienda;Apri negozio
+Bolsa de bonds;Bond pouch
+Continuar;Continua
+Elegir;Scegli
+Fortaleza de los gnomos;Gnome Stronghold
+Mirar al oeste;Guarda a ovest
+Ocultar;Nascondi
+Recoger;Raccogli
+Talar;Taglia
+Frotar;Strofina
+talar;taglia
+Agrupamiento;Raggruppamento
+Borrar;Elimina

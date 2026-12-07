@@ -1,13 +1,14 @@
 {
   "schemaVersion": 1,
-  "version": "20261201083156",
+  "version": "47885184574",
   "files": {
+    "translations/dialogue/italian.txt": "2dffdbbd3c5c92e119fb82ada3742d96400dfb7881237016262b8a05328b00df",
     "translations/dialogue/spanish.txt": "c55956a9a8d655c77e193ed76614e70c5a5e71261ebc52a425f972ef4ecb612f",
     "translations/interface/dutch.txt": "616cebd5202b3f23b399168b6ff66102095b07d8e1b4b6b405dd0c6a485c5846",
     "translations/interface/finnish.txt": "5821cb4b2ce95f352ca609596b69d8e59d6481a2319233a79fecb110a9e6ff53",
     "translations/interface/french.txt": "10abf4e6b9424cdfefac3536a6dd9522e703124e8bfb412f6cf7355a939fd356",
     "translations/interface/german.txt": "da7f81371b5d9367fd983fec146cc809472fcfcd9e170ff46c2be1f728e9f071",
-    "translations/interface/italian.txt": "315724b3a5b07f4ea6685d286c45bc79bb15e9bfca90844ee722aa3d00265efb",
+    "translations/interface/italian.txt": "184130ebb48b3d0c227e1ebe8196d471a91e5663d56e7789dd29d16652b9a3f4",
     "translations/interface/portuguese.txt": "93f6675ae69babe49d03f2171a61317e06933543ed6b4daa6f04b5a102744cd6",
     "translations/interface/spanish.txt": "d5c800ae4aa36ac5254ddd118491075f94ba10198f71bd6f660adaf5c68e07a3",
     "translations/interface/swedish.txt": "84ab955b1177f71f93b5672b263ff18c2a26ccc4f35b898ac6a313fd77cc7b86",
@@ -15,7 +16,7 @@
     "translations/menu_entry_option/finnish.txt": "0296567c3eb00e758f87f9e92afb82945ea1629d7fe936ed0e650ce7f2f57bb2",
     "translations/menu_entry_option/french.txt": "70829d2b862053ff52ab83d7a68a2f94fd2381ddc602e06f2117e3d467a7e1fb",
     "translations/menu_entry_option/german.txt": "f6ccf921891e75cacf699eaec232688a24dc9ea645d748c583f81fc709e16f92",
-    "translations/menu_entry_option/italian.txt": "48f1128bb491ca258a682a0be2e837a9b20cda524ca4f3483ff16c0abb76baed",
+    "translations/menu_entry_option/italian.txt": "3d7a15a7c697007a96514bd88b04e6f7131377ab7fe710798f8bd9f9098d2355",
     "translations/menu_entry_option/portuguese.txt": "5a4fc49deaaa986e7f840f42639c409cc55c72d92770993a01d772ac139941a0",
     "translations/menu_entry_option/spanish.txt": "35385b589124ece05af0d40b4482e8f868dc558c21583c0e99041e7d1c4653e3",
     "translations/menu_entry_option/swedish.txt": "ce0e96c3972ca4ad1b90f7ffeb86379a5d3a6772b797d71fb309573aa6affe56"
