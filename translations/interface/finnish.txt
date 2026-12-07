@@ -444,3 +444,40 @@ Description: <col=ffffff>Kill a Skeletal Wyvern</col>;Kuvaus: <col=ffffff>Tapa S
 <str>Movario's Research Notes. They revealed Lucien's desire to;<str>Movario's Research Notes. Ne paljastivat Lucienin halun
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Vakoilijoita Draynor Villageista. Näin ollen istutin annetun Teleorbin
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk pyysi minua menemään McGrubor's Woodiin löytämään Idria
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Tein <col=800000>Knight of Ardougne<col=000080> naamion päästäkseni <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne oli valhe.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. He väittivät, että hän puhui vastaan
+<str>I returned to Edmond and let him know that Elena would not be;<str>Palasin Edmondin luo ja kerroin hänelle, että Elena ei olisi
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Puhuin Edmondin kanssa hänen kodissaan East Ardougneissa. Hän kertoi minulle
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Puhuin King Lathasille ja pyysin häntä vapauttamaan Elena. Kuitenkin,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas ja kertoi ihmisille, että Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Tietäen totuuden, Edmond päätti, että meidän pitäisi yrittää ja
+<str>disguise.;<str>naamioida.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>vapauttaa Elena Knights of Ardougneista. Hän pyysi minua
+<str>freed. He didn't understand why, so I told him the truth about;<str>vapautettu. Hän ei ymmärtänyt miksi, joten kerroin hänelle totuuden
+<str>gather the items needed to make a Knight of Ardougne;<str>kerätä tarvittavat esineet Knight of Ardougnein tekemiseen
+<str>he refused.;<str>hän kieltäytyi.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>että hänen tyttärensä, Elena, pidätettiin Knights of
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Olen rekrytoinut <col=800000>69<col=000080> ihmistä tähän mennessä. Tarvitsen vielä rekrytoida <col=800000>11<col=000080>
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>ja minun <col=800000>Mourner<col=000080> naamioni <col=800000>West Ardougne<col=000080>ssa, joka vakuuttaa
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>alapuolella <col=800000>Rehnison Household<col=000080> <col=800000>West Ardougne<col=000080>ssa.
+<col=000080>more.;<col=000080>lisää.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>ihmiset, jotka työskentelevät kuninkaan palveluksessa. Jos tarvitsen vinkkejä miten rekrytoida
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>ihmisiä <col=800000>Ardougne Resistance<col=000080>. Voin tehdä sen
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>ihmisiä, minun pitäisi kysellä <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>pitäisi käyttää <col=800000>Knight of Ardougne<col=000080> naamaria <col=800000>East Ardougne<col=000080>
+<col=000080>upsetting people while pretending to work for <col=800000>King Lathas<col=000080>. I;<col=000080>häiritsemällä ihmisiä teeskennellen työskentelevänsä <col=800000>King Lathas<col=000080>. Minä
+<str>I met with Elena at the Rehnison Household in West Ardougne. I;<str>Tapaasin Elenan Rehnison Householdissa West Ardougneessa. Minä
+<str>I returned to Edmond who had already met with Elena before I;<str>Palasin Edmondille, joka oli jo tavannut Elenan ennen minua
+<str>I returned to Elena in the Ardougne Prison and gave her the;<str>Palasin Elenalle Ardougne Prisonissa ja annoin hänelle
+<str>I spoke to Elena within the Ardougne Prison. She had a plan to;<str>Puhuin Elenan kanssa Ardougne Prisonissa. Hänellä oli suunnitelma
+<str>Sulphuric Acid. She used it to escape from the prison.;<str>Sulphuric Acid. Hän käytti sitä paetakseen vankilasta.
+<str>arrived. He told me that to avoid recapture, she'd gone into;<str>saapui. Hän kertoi minulle, että välttääkseen takaisinkapinan, hän oli mennyt
+<str>close allies, she had set up the Ardougne Resistance to;<str>läheiset liittolaiset, hän oli perustanut Ardougne Resistance -ryhmän
+<str>escape through a grate into the Ardougne Sewers. However,;<str>paeta ritilän kautta Ardougne Sewersiin. Kuitenkin,
+<str>grate with.;<str>ritilä kanssa.
+<str>hiding at the Rehnison Household in West Ardougne.;<str>piiloutuen Rehnison Householdissa West Ardougneessa.
+<str>learnt that together with Councillor Halgrive and some other;<str>oppinut, että yhdessä Councillor Halgrive:n ja joidenkin muiden kanssa
+<str>oppose King Lathas and the Mourners.;<str>vastustaa King Lathas:ia ja Mourners:ia.
+<str>she needed me to fetch her some Sulphuric Acid to melt the;<str>hänen täytyi hakea hänelle Sulphuric Acid sulattaakseen
+Description: <col=ffffff>Defeat 30 Moons of Peril bosses without leaving the dungeon.</col>;Kuvaus: <col=ffffff>Tapa 30 Moons of Peril -pomoa poistumatta luolasta.</col>
