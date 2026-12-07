@@ -3686,3 +3686,43 @@ Contact <col=ff981f>Turael;Ota yhteyttä <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Ota yhteyttä <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Ota yhteyttä <col=ff981f>Watson
 Plant-orb;Istuta-orb
+Asesor de actividades abiertas;Avoimien toimintojen neuvonta
+Ajustes;Asetukset
+Intercambiar;Vaihda
+Silenciar;Mykistä
+Activar;Aktivoi
+Beber;Juoda
+Equipamiento;Varusteet
+Inventario;Inventaario
+<col=ffff00>Juego:</col> Filtro;<col=ffff00>Peli:</col> Suodatin
+Comerciar con;Kauppaa
+Emoticones;Hymiöt
+Pareja;Pari
+<col=ffff00>Intercambiar:</col> Mostrar amigos;<col=ffff00>Vaihda:</col> Näytä ystävät
+Aceptar;Hyväksy
+Bucle;Silmukka
+Comunidad;Yhteisö
+Cuenta;Tili
+Llevar a cabo;Suorittaa
+Rechazar;Hylkää
+Ver otro clan;Katso toinen klaani
+Extender;Laajentaa
+Inspeccionar;Tutkia
+Descubrir;Löytää
+Retirar todo;Poista kaikki
+Ejercer;Harjoittaa
+Mirar al norte;Katso pohjoiseen
+Despedir;Lähettää
+Desactivar;Poistaa käytöstä
+Magia;Taikoa
+Abrir tienda;Avaa kauppa
+Bolsa de bonds;Bondilaukku
+Continuar;Jatkaa
+Elegir;Valita
+Fortaleza de los gnomos;Gnomin linnoitus
+Mirar al oeste;Katso länteen
+Ocultar;Piilottaa
+Recoger;Kerätä
+Talar;Hakata
+Frotar;Hieroa
+talar;hakata

@@ -1,0 +1,41 @@
+
+Ahahahaha! I, Count Check, have checked you! Enjoy your prize!;Ahahahaha! Minä, Count Check, olen tarkistanut sinut! Nauti palkinnostasi!
+Outras instalações;Muut tilat
+Olá, eu;Hei, minä
+Recover your boat for 50,000 coins?;Palauta veneesi 50 000 kolikolla?
+Yes, escape to the Void Knights' Outpost;Kyllä, pakene Void Knights' Outpostiin
+Yes, escape to the Void Knights' Outpost.;Kyllä, pakene Void Knights' Outpostiin.
+Yes, pay 50,000 coins and don't ask again;Kyllä, maksa 50 000 kolikkoa äläkä kysy uudelleen
+Yes, pay 50,000 coins and don't ask again.;Kyllä, maksa 50 000 kolikkoa äläkä kysy uudelleen.
+Yes, pay 50,000 coins.;Kyllä, maksa 50 000 kolikkoa.
+Kovac give commission already. Go make me <col=ef1020>Heavy <col=ef1020>Flat</col> sword.;Kovac on jo antanut komission. Mene tee minulle <col=ef1020>Heavy <col=ef1020>Flat</col> sword.
+Do you wish to disembark at the Void Knights' Outpost;Haluatko poistua aluksesta Void Knights' Outpostissa
+Do you wish to disembark at the Void Knights' Outpost?;Haluatko poistua aluksesta Void Knights' Outpostissa?
+Thank you for telling me the truth [PLAYER_NAME]. I just wish you had told me sooner.;Kiitos, että kerroit totuuden [PLAYER_NAME]. Toivoin vain, että olisit kertonut sen aikaisemmin.
+Yes, disembark at the Void Knights' Outpost;Kyllä, poistu aluksesta Void Knights' Outpostissa
+Yes, disembark at the Void Knights' Outpost.;Kyllä, poistu aluksesta Void Knights' Outpostissa.
+You're still hunting hellhounds, you have 81 to go.;Vielä metsästät helvetin koiria, sinulla on 81 jäljellä.
+I don't offer this service for free or at a discount. You'll need at least 200 coins.;En tarjoa tätä palvelua ilmaiseksi tai alennuksella. Tarvitset vähintään 200 kolikkoa.
+Ah [PLAYER_NAME], there you are. It's good to see you well.;Ah [PLAYER_NAME], siinä sinä olet. On hyvä nähdä, että voit hyvin.
+Let go of your pride, Ysgawyn. [PLAYER_NAME] has proven her worth to us.;Päästä irti ylpeydestäsi, Ysgawyn. [PLAYER_NAME] on osoittanut arvonsa meille.
+Let's not ignore the obvious, Arianwyn. Our supposed ally, [PLAYER_NAME], helped lead the uprising. Her actions may well have endangered us all.;Emme saa sivuuttaa ilmeistä, Arianwyn. Oletettu liittolaisemme, [PLAYER_NAME], auttoi johtamaan kapinaa. Hänen tekonsa ovat saattaneet vaarantaa meidät kaikki.
+Thanks Arianwyn. And thank you for saving us back there, I don't know what we'd have done if you hadn't shown up.;Kiitos Arianwyn. Ja kiitos, että pelastit meidät siellä, en tiedä mitä olisimme tehneet jos et olisi ilmestynyt.
+If it's any consolation, [PLAYER_NAME] moved her remains here, to be closer to you.;Jos se lohduttaa, [PLAYER_NAME] siirsi hänen ruumiinsa tänne, ollakseen lähempänä sinua.
+Very well, I will teleport us back to Lletya. You'll have to make your own way back I'm afraid, [PLAYER_NAME].;Hyvä on, teleportaan meidät takaisin Lletyaan. Sinun täytyy valitettavasti löytää oma reittisi takaisin, [PLAYER_NAME].
+I propose we send [PLAYER_NAME] in. They have proven to us time and time again that they have the skill needed for a challenge like this.;Ehdotan, että lähetämme [PLAYER_NAME]n sisään. He ovat toistuvasti osoittaneet, että heillä on tähän haasteeseen tarvittava taito.
+Right, [PLAYER_NAME], talk to Lord Amlodd when you are ready. Good luck.;Selvä, [PLAYER_NAME], puhu Lord Amloddille kun olet valmis. Onnea.
+Hey, you did good wiv da stabbie chucker, der's a flappy hat for ya.;Hei, teit hyvää tuon pistokoneen kanssa, tässä on sinulle heiluri-hattu.
+I've completed all of the hard tasks in my Western achievement diary!;Olen suorittanut kaikki vaikeat tehtävät Länsi‑saavutuspäiväkirjassani!
+I've upgraded your Western banner for you. Ilfeen of the Elves can now enchant your crystal seed into a Halberd, a locked door under Ape Atoll has been unlocked, The Void Knights can now upgrade your;Olen päivittänyt Länsi-lippusi puolestasi. Ilfeen of the Elves voi nyt lumota crystal seed -si Halberdiksi, Ape Atollin alla oleva lukittu ovi on avattu, The Void Knights voivat nyt päivittää sinun
+Void armour, the Hunter master in the Feldip hills will allow you to hunt in his private hunting ground, teleport crystals can now hold 5 charges, Rantz will provide you with 100 ogre arrows every day and the banner will;Void armour, Feldipin kukkuloiden Hunter master sallii sinun metsästää hänen yksityisalueellaan, teleport crystals voivat nyt pitää 5 latausta, Rantz toimittaa sinulle 100 ogre arrows päivittäin ja lippu
+teleport you to Piscatoris once per day.;teleporttaa sinut Piscatorisiin kerran päivässä.
+Anyway, after that I stepped down from the Order of Wizards. I now spend my days offering guidance to those who come through Lumbridge.;Joka tapauksessa, sen jälkeen jätin Order of Wizardsin. Vietän nyt päiväni antaen ohjausta niille, jotka tulevat Lumbridgeen.
+As I said, my research often kept me away from home. During one of my trips away, our house was robbed. My dear Thenia tried to stop them, but they took her life in return. The locket was taken in the robbery.;Kuten sanoin, tutkimukseni piti minut usein poissa kotoa. Eräänä matkana kotona, talomme ryöstettiin. Rakas Thenya yritti pysäyttää heidät, mutta he ottivat hänen henkensä. Kaulakoru varastettiin ryöstössä.
+Does the name 'Philly' mean anything to you by chance?;Tarkoittaako nimi 'Philly' sinulle mitään sattumalta?
+Due to being apart, I would often send her gifts. This locket was one of them.;Koska olimme erossa, lähetin hänelle usein lahjoja. Tämä kaulakoru oli yksi niistä.
+Hello there, adventurer! Is there anything I can help you with?;Hei, seikkailija! Voinko auttaa sinua jossain?
+I appreciate your kind words, but this was a long time ago. The pain of losing a loved one never fades, but in time you come to live with it.;Arvostan ystävällisiä sanojasi, mutta tämä oli kauan sitten. Rakkaan menetyksen kipu ei koskaan katoa, mutta ajan myötä opit elämään sen kanssa.
+I found it in a magical rift. Does it belong to you?;Löysin sen maagisesta riftistä. Kuuluuko se sinulle?
+I see... I'm not sure I like where this story is going. How come I found the locket in a magic rift then?;Ymmärrän... En ole varma, pidänkö tästä tarinan kulusta. Miten sitten löysin kaulakorun maagisesta riftistä?
+I'm still curious to know how it ended up in some rift. Do you have any theories?;Olen yhä utelias tietämään, miten se päätyi riftiin. Onko sinulla teorioita?
+In an ancient temple. Most things in the rift came from the Abyss.;Muinaisessa temppelissä. Useimmat riftin asiat tulivat Abyssista.
