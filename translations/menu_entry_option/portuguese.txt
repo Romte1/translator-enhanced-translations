@@ -3686,3 +3686,38 @@ Contact <col=ff981f>Turael;Contactar <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Contactar <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Contactar <col=ff981f>Watson
 Plant-orb;Plantar-orb
+Asesor de actividades abiertas;Assessorar atividades abertas
+Ajustes;Configurações
+Intercambiar;Trocar
+Activar;Ativar
+Equipamiento;Equipamento
+Inventario;Inventário
+<col=ffff00>Juego:</col> Filtro;<col=ffff00>Jogo:</col> Filtro
+Comerciar con;Comerciar com
+Emoticones;Emoticons
+Pareja;Parceiro
+<col=ffff00>Intercambiar:</col> Mostrar amigos;<col=ffff00>Trocar:</col> Mostrar amigos
+Aceptar;Aceitar
+Bucle;Loop
+Comunidad;Comunidade
+Cuenta;Conta
+Llevar a cabo;Executar
+Rechazar;Rejeitar
+Ver otro clan;Ver outro clã
+Extender;Estender
+Inspeccionar;Inspecionar
+Descubrir;Descobrir
+Retirar todo;Retirar tudo
+Ejercer;Exercer
+Mirar al norte;Olhar ao norte
+Despedir;Dispensar
+Desactivar;Desativar
+Abrir tienda;Abrir loja
+Elegir;Escolher
+Mirar al oeste;Olhar ao oeste
+Recoger;Recolher
+Talar;Cortar
+Frotar;Esfregar
+talar;cortar
+Agrupamiento;Agrupamento
+Borrar;Apagar
