@@ -3685,3 +3685,42 @@ Contact <col=ff981f>Turael;Kontakta <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Kontakta <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Kontakta <col=ff981f>Watson
 Plant-orb;Plantera-orb
+Asesor de actividades abiertas;Översikt över öppna aktiviteter
+Ajustes;Inställningar
+Intercambiar;Byt
+Silenciar;Tysta
+Activar;Aktivera
+Beber;Drick
+Equipamiento;Utrustning
+Inventario;Inventarie
+<col=ffff00>Juego:</col> Filtro;<col=ffff00>Spel:</col> Filter
+Comerciar con;Handla med
+Emoticones;Emoticons
+Pareja;Partner
+<col=ffff00>Intercambiar:</col> Mostrar amigos;<col=ffff00>Byt:</col> Visa vänner
+Aceptar;Acceptera
+Bucle;Loop
+Comunidad;Gemenskap
+Cuenta;Konto
+Llevar a cabo;Genomföra
+Rechazar;Avvisa
+Ver otro clan;Se en annan klan
+Extender;Utöka
+Inspeccionar;Inspektera
+Descubrir;Upptäcka
+Retirar todo;Ta bort allt
+Ejercer;Utöva
+Mirar al norte;Titta norrut
+Despedir;Avskeda
+Desactivar;Inaktivera
+Magia;Magik
+Abrir tienda;Öppna butik
+Bolsa de bonds;Bondpåse
+Continuar;Fortsätt
+Elegir;Välja
+Fortaleza de los gnomos;Gnomfortet
+Mirar al oeste;Titta väst
+Ocultar;Dölja
+Recoger;Plocka upp
+Talar;Avverka
+Frotar;Gnugga
