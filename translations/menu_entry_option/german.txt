@@ -3686,3 +3686,43 @@ Contact <col=ff981f>Turael;Kontaktieren <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Kontaktieren <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Kontaktieren <col=ff981f>Watson
 Plant-orb;Pflanzen-orb
+Asesor de actividades abiertas;Berater für offene Aktivitäten
+Ajustes;Einstellungen
+Intercambiar;Tauschen
+Silenciar;Stummschalten
+Activar;Aktivieren
+Beber;Trinken
+Equipamiento;Ausrüstung
+Inventario;Inventar
+<col=ffff00>Juego:</col> Filtro;<col=ffff00>Spiel:</col> Filter
+Comerciar con;Handeln mit
+Emoticones;Emotes
+Pareja;Partner
+<col=ffff00>Intercambiar:</col> Mostrar amigos;<col=ffff00>Tauschen:</col> Freunde anzeigen
+Aceptar;Akzeptieren
+Bucle;Schleife
+Comunidad;Gemeinschaft
+Cuenta;Konto
+Llevar a cabo;Durchführen
+Rechazar;Ablehnen
+Ver otro clan;Anderen Clan ansehen
+Extender;Verlängern
+Inspeccionar;Untersuchen
+Descubrir;Entdecken
+Retirar todo;Alles entfernen
+Ejercer;Ausüben
+Mirar al norte;Nach Norden schauen
+Despedir;Entlassen
+Desactivar;Deaktivieren
+Magia;Magie
+Abrir tienda;Laden öffnen
+Bolsa de bonds;Bonds‑Tasche
+Continuar;Fortsetzen
+Elegir;Wählen
+Fortaleza de los gnomos;Gnomefestung
+Mirar al oeste;Nach Westen schauen
+Ocultar;Verstecken
+Recoger;Aufheben
+Talar;Fällen
+Frotar;Reiben
+talar;fällen
