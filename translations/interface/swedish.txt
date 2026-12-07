@@ -431,3 +431,41 @@ Description: <col=ffffff>Kill a Wyrm.</col>;Beskrivning: <col=ffffff>Döda en Wy
 <str>Movario's Research Notes. They revealed Lucien's desire to;<str>Movario's Research Notes. De avslöjade Lucien's önskan att
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Spioner från Draynor Village. Därför planterade jag en Teleorb given
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk bad mig att bege mig till McGrubor's Wood för att hitta Idria
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Jag gjorde en <col=800000>Knight of Ardougne<col=000080> förklädnad för att komma in i <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne var en lögn.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. De påstod att hon talade emot
+<str>I returned to Edmond and let him know that Elena would not be;<str>Jag återvände till Edmond och låtte honom veta att Elena inte skulle vara
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Jag pratade med Edmond i hans hem i East Ardougne. Han berättade för mig
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Jag pratade med King Lathas och bad honom att befria Elena. Men,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas och att berätta för folk att Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Med vetskap om sanningen bestämde Edmond att vi skulle försöka
+<str>disguise.;<str>förkläda
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>befria Elena från Knights of Ardougne. Han bad mig att
+<str>freed. He didn't understand why, so I told him the truth about;<str>befriad. Han förstod inte varför, så jag berättade sanningen om
+<str>gather the items needed to make a Knight of Ardougne;<str>samla de föremål som behövs för att göra en Knight of Ardougne
+<str>he refused.;<str>han vägrade.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>att hans dotter, Elena, arresterades av Knights of
+<str>the Plague of West Ardougne.;<str>Plague of West Ardougne.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Jag har rekryterat <col=800000>69<col=000080> personer hittills. Jag behöver fortfarande rekrytera <col=800000>11<col=000080>
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>och min <col=800000>Mourner<col=000080> förklädnad i <col=800000>West Ardougne<col=000080>, som kommer att övertyga
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>under <col=800000>Rehnison Household<col=000080> i <col=800000>West Ardougne<col=000080>.
+<col=000080>more.;<col=000080>mer.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>personer jag arbetar för kungen. Om jag behöver tips om hur man rekryterar
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>folk in i <col=800000>Ardougne Resistance<col=000080>. Jag kan göra detta genom att
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>folk, jag bör fråga runt i <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>bör använda min <col=800000>Knight of Ardougne<col=000080> förklädnad i <col=800000>East Ardougne<col=000080>
+<col=000080>upsetting people while pretending to work for <col=800000>King Lathas<col=000080>. I;<col=000080>stör folk medan jag låtsas arbeta för <col=800000>King Lathas<col=000080>. Jag
+<str>I met with Elena at the Rehnison Household in West Ardougne. I;<str>Jag träffade Elena vid Rehnison Household i West Ardougne. Jag
+<str>I returned to Edmond who had already met with Elena before I;<str>Jag återvände till Edmond som redan hade träffat Elena innan jag
+<str>I returned to Elena in the Ardougne Prison and gave her the;<str>Jag återvände till Elena i Ardougne Prison och gav henne
+<str>I spoke to Elena within the Ardougne Prison. She had a plan to;<str>Jag talade med Elena i Ardougne Prison. Hon hade en plan att
+<str>Sulphuric Acid. She used it to escape from the prison.;<str>Svavelsyra. Hon använde den för att fly från fängelset.
+<str>arrived. He told me that to avoid recapture, she'd gone into;<str>ankom. Han berättade för mig att för att undvika återfångst, hade hon gått in i
+<str>close allies, she had set up the Ardougne Resistance to;<str>nära allierade, hade hon startat Ardougne Resistance för att
+<str>escape through a grate into the Ardougne Sewers. However,;<str>fly genom ett galler in i Ardougne Sewers. Dock,
+<str>grate with.;<str>galler med.
+<str>hiding at the Rehnison Household in West Ardougne.;<str>gömmer sig vid Rehnison Household i West Ardougne.
+<str>learnt that together with Councillor Halgrive and some other;<str>lärde mig att tillsammans med Councillor Halgrive och några andra
+<str>oppose King Lathas and the Mourners.;<str>motsätter sig King Lathas och Mourners.
+<str>she needed me to fetch her some Sulphuric Acid to melt the;<str>hon behövde att jag hämtade lite Svavelsyra för att smälta
+Description: <col=ffffff>Defeat 30 Moons of Peril bosses without leaving the dungeon.</col>;Beskrivning: <col=ffffff>Defeat 30 Moons of Peril bosses without leaving the dungeon.</col>

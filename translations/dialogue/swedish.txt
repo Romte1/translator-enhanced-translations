@@ -1,0 +1,41 @@
+
+Ahahahaha! I, Count Check, have checked you! Enjoy your prize!;Ahahahaha! Jag, Count Check, har kontrollerat dig! Njut av din belöning!
+Outras instalações;Andra anläggningar
+Olá, eu;Hej, jag
+Recover your boat for 50,000 coins?;Återfå din båt för 50 000 mynt?
+Yes, escape to the Void Knights' Outpost;Ja, fly till Void Knights' Outpost
+Yes, escape to the Void Knights' Outpost.;Ja, fly till Void Knights' Outpost.
+Yes, pay 50,000 coins and don't ask again;Ja, betala 50 000 mynt och fråga inte igen
+Yes, pay 50,000 coins and don't ask again.;Ja, betala 50 000 mynt och fråga inte igen.
+Yes, pay 50,000 coins.;Ja, betala 50 000 mynt.
+Kovac give commission already. Go make me <col=ef1020>Heavy <col=ef1020>Flat</col> sword.;Kovac har redan gett uppdraget. Gå och gör mig <col=ef1020>Heavy <col=ef1020>Flat</col> sword.
+Do you wish to disembark at the Void Knights' Outpost;Vill du gå av vid Void Knights' Outpost
+Do you wish to disembark at the Void Knights' Outpost?;Vill du gå av vid Void Knights' Outpost?
+Thank you for telling me the truth [PLAYER_NAME]. I just wish you had told me sooner.;Tack för att du berättade sanningen [PLAYER_NAME]. Jag önskar bara att du hade sagt det tidigare.
+Yes, disembark at the Void Knights' Outpost;Ja, gå av vid Void Knights' Outpost
+Yes, disembark at the Void Knights' Outpost.;Ja, gå av vid Void Knights' Outpost.
+You're still hunting hellhounds, you have 81 to go.;Du jagar fortfarande helhundar, du har 81 kvar.
+I don't offer this service for free or at a discount. You'll need at least 200 coins.;Jag erbjuder inte den här tjänsten gratis eller med rabatt. Du behöver minst 200 mynt.
+Ah [PLAYER_NAME], there you are. It's good to see you well.;Ah [PLAYER_NAME], där är du. Det är bra att se dig väl.
+Let go of your pride, Ysgawyn. [PLAYER_NAME] has proven her worth to us.;Släpp ditt stolthet, Ysgawyn. [PLAYER_NAME] har bevisat sitt värde för oss.
+Let's not ignore the obvious, Arianwyn. Our supposed ally, [PLAYER_NAME], helped lead the uprising. Her actions may well have endangered us all.;Låt oss inte ignorera det uppenbara, Arianwyn. Vår påstådda allierade, [PLAYER_NAME], hjälpte till att leda upproret. Hennes handlingar kan mycket väl ha äventyrat oss alla.
+Thanks Arianwyn. And thank you for saving us back there, I don't know what we'd have done if you hadn't shown up.;Tack Arianwyn. Och tack för att du räddade oss där bak, jag vet inte vad vi hade gjort om du inte hade dykt upp.
+If it's any consolation, [PLAYER_NAME] moved her remains here, to be closer to you.;Om det kan trösta, [PLAYER_NAME] flyttade hennes kvarlevor hit, för att vara närmare dig.
+Very well, I will teleport us back to Lletya. You'll have to make your own way back I'm afraid, [PLAYER_NAME].;Mycket väl, jag teleporterar oss tillbaka till Lletya. Du får tyvärr hitta vägen tillbaka på egen hand, [PLAYER_NAME].
+I propose we send [PLAYER_NAME] in. They have proven to us time and time again that they have the skill needed for a challenge like this.;Jag föreslår att vi skickar [PLAYER_NAME] in. De har gång på gång visat att de har färdigheten som krävs för en utmaning som denna.
+Right, [PLAYER_NAME], talk to Lord Amlodd when you are ready. Good luck.;Rätt så, [PLAYER_NAME], prata med Lord Amlodd när du är redo. Lycka till.
+Hey, you did good wiv da stabbie chucker, der's a flappy hat for ya.;Hej, du gjorde ett bra jobb med den där knivkastaren, här får du en fladdrande hatt.
+I've completed all of the hard tasks in my Western achievement diary!;Jag har slutfört alla svåra uppdrag i min Western achievement diary!
+I've upgraded your Western banner for you. Ilfeen of the Elves can now enchant your crystal seed into a Halberd, a locked door under Ape Atoll has been unlocked, The Void Knights can now upgrade your;Jag har uppgraderat din Western-banner åt dig. Ilfeen of the Elves kan nu förtrolla ditt crystal seed till en Halberd, en låst dörr under Ape Atoll har låsts upp, The Void Knights kan nu uppgradera din
+Void armour, the Hunter master in the Feldip hills will allow you to hunt in his private hunting ground, teleport crystals can now hold 5 charges, Rantz will provide you with 100 ogre arrows every day and the banner will;Void armour, Hunter-mästaren i Feldip hills låter dig jaga på hans privata jaktmark, teleportkristaller kan nu hålla 5 laddningar, Rantz ger dig 100 ogrepilar varje dag och bannern kommer
+teleport you to Piscatoris once per day.;att teleportera dig till Piscatoris en gång per dag.
+Anyway, after that I stepped down from the Order of Wizards. I now spend my days offering guidance to those who come through Lumbridge.;Hur som helst, efter det lämnade jag Order of Wizards. Jag tillbringar nu dagarna med att ge vägledning till dem som kommer genom Lumbridge.
+As I said, my research often kept me away from home. During one of my trips away, our house was robbed. My dear Thenia tried to stop them, but they took her life in return. The locket was taken in the robbery.;Som jag sa, min forskning höll mig ofta borta från hemmet. Under en av mina resor blev vårt hus rånat. Min kära Thenia försökte stoppa dem, men de tog hennes liv som vedergällning. Hängslen togs i rånet.
+Does the name 'Philly' mean anything to you by chance?;Betyder namnet 'Philly' någonting för dig av en slump?
+Due to being apart, I would often send her gifts. This locket was one of them.;På grund av avståndet skickade jag ofta henne gåvor. Detta hängslen var en av dem.
+Hello there, adventurer! Is there anything I can help you with?;Hej där, äventyrare! Finns det något jag kan hjälpa dig med?
+I appreciate your kind words, but this was a long time ago. The pain of losing a loved one never fades, but in time you come to live with it.;Jag uppskattar dina vänliga ord, men det här hände för länge sedan. Smärtan av att förlora en älskad försvinner aldrig, men med tiden lär man sig leva med den.
+I found it in a magical rift. Does it belong to you?;Jag hittade den i en magisk rift. Tillhör den dig?
+I see... I'm not sure I like where this story is going. How come I found the locket in a magic rift then?;Jag förstår... Jag är inte säker på att jag gillar vart den här historien är på väg. Hur kom det sig att jag fann hängslet i en magisk rift?
+I'm still curious to know how it ended up in some rift. Do you have any theories?;Jag är fortfarande nyfiken på hur den hamnade i en rift. Har du några teorier?
+In an ancient temple. Most things in the rift came from the Abyss.;I ett gammalt tempel. De flesta saker i riften kom från Abyss.
