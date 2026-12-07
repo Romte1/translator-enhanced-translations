@@ -1535,3 +1535,35 @@ You have completed A Ruff Situation!;¡Has completado A Ruff Situation!
 <str>she needed me to fetch her some Sulphuric Acid to melt the;<str>ella necesitaba que le consiguiera algo de Ácido sulfúrico para fundir el
 <col=000080>With the <col=800000>Mourners<col=000080> dealt with, the <col=800000>Ardougne Resistance<col=000080> is now;<col=000080>Con los <col=800000>Mourners<col=000080> tratados, la <col=800000>Ardougne Resistance<col=000080> está ahora
 <col=000080>control of <col=800000>Ardougne Castle<col=000080>.;<col=000080>control de <col=800000>Ardougne Castle<col=000080>.
+Description: <col=ffffff>Defeat 30 Moons of Peril bosses without leaving the dungeon.</col>;Description: <col=ffffff>Derrota 30 jefes Moons of Peril sin salir de la mazmorra.</col>
+Type: <col=ffffff>Stamina</col> <col=dfdfdf>(+3 points)</col>;Tipo: <col=ffffff>Stamina</col> <col=dfdfdf>(+3 points)</col>
+<col=000080>ready to take the fight to <col=800000>King Lathas<col=000080>. I should help them take;<col=000080>listo para llevar la pelea a <col=800000>King Lathas<col=000080>. Debería ayudarles a
+<str>I worked with Elena and Councillor Halgrive to recruit 80 people;<str>Trabajé con Elena y Councillor Halgrive para reclutar 80 personas
+<str>Thanks to the new recruits, the Ardougne Resistance was able;<str>Gracias a los nuevos reclutas, la Ardougne Resistance pudo
+<str>into the Ardougne Resistance.;<str>a la Ardougne Resistance.
+<str>to drive the Mourners out of West Ardougne.;<str>para expulsar a los Mourners de West Ardougne.
+<col=000080><col=800000>Baxtorian Falls<col=000080> to see if <col=800000>Baxtorian<col=000080>, the former king of the;<col=000080><col=800000>Baxtorian Falls<col=000080> para ver si <col=800000>Baxtorian<col=000080>, el antiguo rey de la
+<col=000080>During that meeting, it was decided that we should investigate;<col=000080>Durante esa reunión, se decidió que deberíamos investigar
+<col=000080>Following the execution of <col=800000>King Lathas<col=000080>, <col=800000>Elena<col=000080> and I were;<col=000080>Tras la ejecución de <col=800000>King Lathas<col=000080>, <col=800000>Elena<col=000080> y yo estábamos
+<col=000080>asked to lead this investigation, as I have the most;<col=000080>pedido para liderar esta investigación, ya que tengo el más
+<col=000080>elven goddess. I should discuss this with <col=800000>Arianwyn<col=000080> in <col=800000>Lletya<col=000080>.;<col=000080>diosa elfa. Debería discutir esto con <col=800000>Arianwyn<col=000080> en <col=800000>Lletya<col=000080>.
+<col=000080>elves, left anything behind that might tell us more about the;<col=000080>elfos, dejaron algo atrás que podría decirnos más sobre el
+<col=000080>experience with <col=800000>Baxtorian Falls<col=000080>. <col=800000>Arianwyn<col=000080> intends to join me. I;<col=000080>experiencia con <col=800000>Baxtorian Falls<col=000080>. <col=800000>Arianwyn<col=000080> tiene la intención de unirse a mí. Yo
+<col=000080>kidnapped by <col=800000>Lord Iorwerth<col=000080>. However, before he could have us;<col=000080>secuestrado por <col=800000>Lord Iorwerth<col=000080>. Sin embargo, antes de que pudiera
+<col=000080>killed, <col=800000>Arianwyn<col=000080> managed to free us. During our escape, <col=800000>Lord;<col=000080>matado, <col=800000>Arianwyn<col=000080> logró liberarnos. Durante nuestra fuga, <col=800000>Lord
+<col=000080>should meet him within <col=800000>Baxtorian Falls<col=000080>.;<col=000080>debería encontrarse con él dentro de <col=800000>Baxtorian Falls<col=000080>.
+<col=000080>us that they were trying to summon a fragment of <col=800000>Seren<col=000080>, the;<col=000080>nos dijeron que estaban intentando invocar un fragmento de <col=800000>Seren<col=000080>, el
+<str>Iorwerth claimed that the Dark Lord was a lie. Instead, he told;<str>Iorwerth afirmó que el Dark Lord era una mentira. En cambio, él dijo
+<str>With his treason revealed, King Lathas was executed before;<str>Con su traición revelada, el King Lathas fue ejecutado antes de
+<str>With the Mourners dealt with, the Ardougne Resistance was;<str>Con los Mourners tratados, la Ardougne Resistance estaba
+<str>able to take control of Ardougne Castle and imprison King;<str>capaz de tomar el control de Ardougne Castle e encarcelar al King
+<str>elven goddess.;<str>diosa elfa.
+<str>the people of East Ardougne and West Ardougne.;<str>el pueblo de East Ardougne y West Ardougne.
+<col=000080>I found the <col=800000>Seal of Seren<col=000080> broken by <col=800000>Lord Iorwerth<col=000080> within the;<col=000080>Encontré el <col=800000>Seal of Seren<col=000080> roto por <col=800000>Lord Iorwerth<col=000080> dentro del
+<col=000080>I still need to gain knowledge from the following:;<col=000080>Sigo necesitando obtener conocimiento de los siguientes:
+<str>Amlodd and Lady Trahaearn, the elders of two elven clans.;<str>Amlodd y Lady Trahaearn, los ancianos de dos clanes elfos.
+<str>Arianwyn called a meeting to discuss the recent events.;<str>Arianwyn convocó una reunión para discutir los eventos recientes.
+<str>Back in Lletya, Baxtorian informed us that there might be a;<str>De vuelta en Lletya, Baxtorian nos informó de que podría haber una
+<str>Fragment of Seren that Lord Iorwerth spoke of.;<str>Fragmento de Seren del que habló Lord Iorwerth.
+<str>I successfully made the potion and used it to enter the Grand;<str>Logré crear la poción y la usé para entrar al Grand
+<str>I travelled to Baxtorian Falls with Arianwyn. We discovered;<str>Viajé a Baxtorian Falls con Arianwyn. Descubrimos
