@@ -3683,3 +3683,43 @@ Contact <col=ff981f>Random;Contact opnemen met <col=ff981f>Random
 Contact <col=ff981f>Smoggy;Contact opnemen met <col=ff981f>Smoggy
 Contact <col=ff981f>Spria;Contact opnemen met <col=ff981f>Spria
 Plant-orb;Planten-orb
+Asesor de actividades abiertas;Open activiteiten adviseur
+Ajustes;Instellingen
+Intercambiar;Ruilen
+Silenciar;Dempen
+Activar;Activeren
+Beber;Drinken
+Equipamiento;Uitrusting
+Inventario;Inventaris
+<col=ffff00>Juego:</col> Filtro;<col=ffff00>Spel:</col> Filter
+Comerciar con;Handelen met
+Emoticones;Emoticons
+Pareja;Partner
+<col=ffff00>Intercambiar:</col> Mostrar amigos;<col=ffff00>Ruilen:</col> Vrienden tonen
+Aceptar;Accepteren
+Bucle;Lus
+Comunidad;Gemeenschap
+Cuenta;Account
+Llevar a cabo;Uitvoeren
+Rechazar;Weigeren
+Ver otro clan;Bekijk andere clan
+Extender;Uitbreiden
+Inspeccionar;Inspecteren
+Descubrir;Ontdekken
+Retirar todo;Alles verwijderen
+Ejercer;Uitoefenen
+Mirar al norte;Kijken naar het noorden
+Despedir;Ontslaan
+Desactivar;Deactiveren
+Magia;Magie
+Abrir tienda;Winkel openen
+Bolsa de bonds;Bonds zak
+Continuar;Doorgaan
+Elegir;Kiezen
+Fortaleza de los gnomos;Fortress of the gnomes
+Mirar al oeste;Kijken naar het westen
+Ocultar;Verbergen
+Recoger;Ophalen
+Talar;Hakken
+Frotar;Wrijven
+talar;hakken

@@ -465,3 +465,41 @@ Description: <col=ffffff>Kill one Titan at a time, without attacking the other.<
 <str>Movario's Research Notes. They revealed Lucien's desire to;<str>Movario's Research Notes. Ze onthulden Lucien's verlangen om
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Spionnen uit Draynor Village. Daarom plantte ik een Teleorb gegeven
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk vroeg me om naar McGrubor's Wood te gaan om Idria te vinden
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Ik maakte een <col=800000>Knight of Ardougne<col=000080> vermomming om me binnen te komen in <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne was een leugen.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. Ze beweerden dat ze sprak tegen
+<str>I returned to Edmond and let him know that Elena would not be;<str>Ik keerde terug naar Edmond en liet hem weten dat Elena niet zou zijn
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Ik sprak met Edmond in zijn huis in East Ardougne. Hij vertelde me
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Ik sprak met King Lathas en vroeg hem Elena te bevrijden. Echter,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas en mensen vertellen dat de Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Wetende de waarheid, besloot Edmond dat we moesten proberen en
+<str>disguise.;<str>vermomming.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>Elena bevrijden van de Knights of Ardougne. Hij vroeg me om
+<str>freed. He didn't understand why, so I told him the truth about;<str>bevrijd. Hij begreep niet waarom, dus vertelde ik hem de waarheid over
+<str>gather the items needed to make a Knight of Ardougne;<str>verzamel de items die nodig zijn om een Knight of Ardougne te maken
+<str>he refused.;<str>hij weigerde.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>dat zijn dochter, Elena, gearresteerd werd door de Knights of
+<str>the Plague of West Ardougne.;<str>de Plague of West Ardougne.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Ik heb tot nu toe <col=800000>69<col=000080> mensen gerekruteerd. Ik moet nog <col=800000>11<col=000080> rekruteren
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>en mijn <col=800000>Mourner<col=000080> vermomming in <col=800000>West Ardougne<col=000080>, die zal overtuigen
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>onder het <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.
+<col=000080>more.;<col=000080>meer.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>mensen ik werk voor de koning. Als ik wat tips nodig heb over hoe te rekruteren
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>mensen in de <col=800000>Ardougne Resistance<col=000080>. Ik kan dit doen door
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>mensen, ik moet rondvragen in de <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>moet mijn <col=800000>Knight of Ardougne<col=000080> vermomming in <col=800000>East Ardougne<col=000080>
+<col=000080>upsetting people while pretending to work for <col=800000>King Lathas<col=000080>. I;<col=000080>mensen irriteren terwijl ik me voordoe als werknemer van <col=800000>King Lathas<col=000080>. Ik
+<str>I met with Elena at the Rehnison Household in West Ardougne. I;<str>Ik ontmoette Elena bij het Rehnison Household in West Ardougne. Ik
+<str>I returned to Edmond who had already met with Elena before I;<str>Ik keerde terug naar Edmond die Elena al had ontmoet voordat ik
+<str>I returned to Elena in the Ardougne Prison and gave her the;<str>Ik keerde terug naar Elena in de Ardougne Prison en gaf haar de
+<str>I spoke to Elena within the Ardougne Prison. She had a plan to;<str>Ik sprak met Elena in de Ardougne Prison. Ze had een plan om
+<str>Sulphuric Acid. She used it to escape from the prison.;<str>Zwavelzuur. Ze gebruikte het om uit de gevangenis te ontsnappen.
+<str>arrived. He told me that to avoid recapture, she'd gone into;<str>aankwam. Hij vertelde me dat om herovername te voorkomen, ze was gegaan naar
+<str>close allies, she had set up the Ardougne Resistance to;<str>dichte bondgenoten, ze had de Ardougne Resistance opgericht om
+<str>escape through a grate into the Ardougne Sewers. However,;<str>ontsnappen via een rooster naar de Ardougne Sewers. Echter,
+<str>grate with.;<str>rooster met.
+<str>hiding at the Rehnison Household in West Ardougne.;<str>verstoppen bij het Rehnison Household in West Ardougne.
+<str>learnt that together with Councillor Halgrive and some other;<str>leerde dat samen met Councillor Halgrive en enkele andere
+<str>oppose King Lathas and the Mourners.;<str>tegen King Lathas en de Mourners.
+<str>she needed me to fetch her some Sulphuric Acid to melt the;<str>zij had me nodig om wat Zwavelzuur te halen om de
+Description: <col=ffffff>Defeat 30 Moons of Peril bosses without leaving the dungeon.</col>;Description: <col=ffffff>Versla 30 Moons of Peril-bazen zonder de kerker te verlaten.</col>
