@@ -509,3 +509,41 @@ Description: <col=ffffff>Kill a Wyrm.</col>;Beschreibung: <col=ffffff>Töte eine
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Spione aus Draynor Village. Daher pflanzte ich einen Teleorb, der gegeben wurde
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk bat mich, zu McGrubor's Wood zu gehen, um Idria zu finden
 <str>Thaerisk, as well as Akrisae of the Temple Knights.;<str>Thaerisk, sowie Akrisae von den Temple Knights.
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Ich habe eine <col=800000>Knight of Ardougne<col=000080> Verkleidung gemacht, um nach <col=800000>Ardougne zu gelangen.
+<str>Ardougne was a lie.;<str>Ardougne war eine Lüge.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. Sie behaupteten, dass sie sich aussprach gegen
+<str>I returned to Edmond and let him know that Elena would not be;<str>Ich kehrte zu Edmond zurück und ließ ihn wissen, dass Elena nicht sein würde
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Ich sprach mit Edmond in seinem Haus im East Ardougne. Er sagte mir
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Ich sprach mit König Lathas und bat ihn, Elena zu befreien. Allerdings,
+<str>King Lathas and telling people that the Plague of West;<str>König Lathas und den Leuten erzählend, dass die Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Wissend die Wahrheit, entschied Edmond, dass wir versuchen sollten
+<str>disguise.;<str>Verkleidung.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>Elena von den Knights of Ardougne zu befreien. Er bat mich,
+<str>freed. He didn't understand why, so I told him the truth about;<str>befreit. Er verstand nicht warum, also erzählte ich ihm die Wahrheit über
+<str>gather the items needed to make a Knight of Ardougne;<str>sammle die Gegenstände, die nötig sind, um einen Knight of Ardougne zu machen
+<str>he refused.;<str>er weigerte sich.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>dass seine Tochter, Elena, von den Knights of
+<str>the Plague of West Ardougne.;<str>die Plague of West Ardougne.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Ich habe bisher <col=800000>69<col=000080> Personen rekrutiert. Ich muss noch <col=800000>11<col=000080> rekrutieren
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>und meine <col=800000>Mourner<col=000080> Verkleidung in <col=800000>West Ardougne<col=000080>, die überzeugen wird
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>unter dem <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.
+<col=000080>more.;<col=000080>mehr.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>Menschen, für die ich für den König arbeite. Wenn ich ein paar Tipps brauche, wie man rekrutiert
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>Menschen in die <col=800000>Ardougne Resistance<col=000080>. Ich kann das tun, indem ich
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>Menschen, ich sollte mich im <col=800000>Resistance Headquarters<col=000080> umhören
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>sollte meine <col=800000>Knight of Ardougne<col=000080> Verkleidung in <col=800000>East Ardougne<col=000080> benutzen
+<col=000080>upsetting people while pretending to work for <col=800000>King Lathas<col=000080>. I;<col=000080>Menschen verärgern, während ich so tue, als arbeite ich für <col=800000>King Lathas<col=000080>. Ich
+<str>I met with Elena at the Rehnison Household in West Ardougne. I;<str>Ich traf Elena im Rehnison Household in West Ardougne. Ich
+<str>I returned to Edmond who had already met with Elena before I;<str>Ich kehrte zu Edmond zurück, der Elena bereits getroffen hatte, bevor ich
+<str>I returned to Elena in the Ardougne Prison and gave her the;<str>Ich kehrte zu Elena im Ardougne Prison zurück und gab ihr das
+<str>I spoke to Elena within the Ardougne Prison. She had a plan to;<str>Ich sprach mit Elena im Ardougne Prison. Sie hatte einen Plan, um
+<str>Sulphuric Acid. She used it to escape from the prison.;<str>Schwefelsäure. Sie benutzte sie, um aus dem Gefängnis zu entkommen.
+<str>arrived. He told me that to avoid recapture, she'd gone into;<str>ankam. Er sagte mir, dass sie, um einer Wiedererfassung zu entgehen, in
+<str>close allies, she had set up the Ardougne Resistance to;<str>enge Verbündete, sie hatte die Ardougne Resistance gegründet, um
+<str>escape through a grate into the Ardougne Sewers. However,;<str>durch ein Gitter in die Ardougne Sewers entkommen. Allerdings,
+<str>grate with.;<str>Gitter mit.
+<str>hiding at the Rehnison Household in West Ardougne.;<str>versteckt im Rehnison Household in West Ardougne.
+<str>learnt that together with Councillor Halgrive and some other;<str>erfuhr, dass zusammen mit Councillor Halgrive und einigen anderen
+<str>oppose King Lathas and the Mourners.;<str>gegen King Lathas und die Mourners opponieren.
+<str>she needed me to fetch her some Sulphuric Acid to melt the;<str>sie brauchte mich, ihr etwas Schwefelsäure zu holen, um das
+Description: <col=ffffff>Defeat 30 Moons of Peril bosses without leaving the dungeon.</col>;Description: <col=ffffff>Besiege 30 Moons of Peril Bosse, ohne den Dungeon zu verlassen.</col>
