@@ -1,0 +1,38 @@
+Ahahahaha! I, Count Check, have checked you! Enjoy your prize!;Ahahahaha ! Moi, Count Check, je vous ai vérifié ! Profitez de votre récompense !
+Recover your boat for 50,000 coins?;Récupérer votre bateau pour 50 000 pièces ?
+Yes, escape to the Void Knights' Outpost;Oui, fuir le Void Knights' Outpost
+Yes, escape to the Void Knights' Outpost.;Oui, fuir le Void Knights' Outpost.
+Yes, pay 50,000 coins and don't ask again;Oui, payer 50 000 pièces et ne plus le demander
+Yes, pay 50,000 coins and don't ask again.;Oui, payer 50 000 pièces et ne plus le demander.
+Yes, pay 50,000 coins.;Oui, payer 50 000 pièces.
+Kovac give commission already. Go make me <col=ef1020>Heavy <col=ef1020>Flat</col> sword.;Kovac a déjà donné la commission. Va me fabriquer une épée <col=ef1020>Heavy <col=ef1020>Flat</col>.
+Do you wish to disembark at the Void Knights' Outpost;Souhaitez-vous débarquer au Void Knights' Outpost
+Do you wish to disembark at the Void Knights' Outpost?;Souhaitez-vous débarquer au Void Knights' Outpost ?
+Thank you for telling me the truth [PLAYER_NAME]. I just wish you had told me sooner.;Merci de m'avoir dit la vérité, [PLAYER_NAME]. J'aurais aimé que vous me le disiez plus tôt.
+Yes, disembark at the Void Knights' Outpost;Oui, débarquer au Void Knights' Outpost
+Yes, disembark at the Void Knights' Outpost.;Oui, débarquer au Void Knights' Outpost.
+re:^\QYou're still hunting hellhounds, you have \E(\d+)\Q to go.\E$;Vous chassez toujours les hellhounds, il vous en reste $1.
+I don't offer this service for free or at a discount. You'll need at least 200 coins.;Je n'offre pas ce service gratuitement ni à prix réduit. Il vous faudra au moins 200 pièces.
+Ah [PLAYER_NAME], there you are. It's good to see you well.;Ah, [PLAYER_NAME], vous voilà. C'est bon de vous voir en forme.
+Let go of your pride, Ysgawyn. [PLAYER_NAME] has proven her worth to us.;Laissez tomber votre fierté, Ysgawyn. [PLAYER_NAME] a prouvé sa valeur à nos yeux.
+Let's not ignore the obvious, Arianwyn. Our supposed ally, [PLAYER_NAME], helped lead the uprising. Her actions may well have endangered us all.;N'ignorons pas l'évidence, Arianwyn. Notre soi-disant alliée, [PLAYER_NAME], a contribué à diriger le soulèvement. Ses actions ont bien pu tous nous mettre en danger.
+Thanks Arianwyn. And thank you for saving us back there, I don't know what we'd have done if you hadn't shown up.;Merci, Arianwyn. Et merci de nous avoir sauvés là-bas ; je ne sais pas ce que nous aurions fait si vous n'étiez pas apparu.
+If it's any consolation, [PLAYER_NAME] moved her remains here, to be closer to you.;Si cela peut vous consoler, [PLAYER_NAME] a déplacé ses restes ici, pour être plus près de vous.
+Very well, I will teleport us back to Lletya. You'll have to make your own way back I'm afraid, [PLAYER_NAME].;Très bien, je vais nous téléporter à Lletya. J'ai bien peur que vous deviez rentrer par vos propres moyens, [PLAYER_NAME].
+I propose we send [PLAYER_NAME] in. They have proven to us time and time again that they have the skill needed for a challenge like this.;Je propose que nous envoyions [PLAYER_NAME]. Vous nous avez prouvé à maintes reprises que vous avez les compétences nécessaires pour un défi comme celui-ci.
+Right, [PLAYER_NAME], talk to Lord Amlodd when you are ready. Good luck.;Bien, [PLAYER_NAME], parlez à Lord Amlodd quand vous serez prêt. Bonne chance.
+Hey, you did good wiv da stabbie chucker, der's a flappy hat for ya.;Hé, tu t'es bien débrouillé avec le lance-couteau, voici un chapeau volant pour toi.
+I've completed all of the hard tasks in my Western achievement diary!;J'ai terminé toutes les tâches difficiles de mon journal de réussite des Provinces de l'Ouest !
+I've upgraded your Western banner for you. Ilfeen of the Elves can now enchant your crystal seed into a Halberd, a locked door under Ape Atoll has been unlocked, The Void Knights can now upgrade your;J'ai amélioré votre bannière Western. Ilfeen of the Elves peut désormais enchanter votre crystal seed en Halberd, une porte verrouillée sous Ape Atoll a été déverrouillée, les Void Knights peuvent maintenant améliorer votre
+Void armour, the Hunter master in the Feldip hills will allow you to hunt in his private hunting ground, teleport crystals can now hold 5 charges, Rantz will provide you with 100 ogre arrows every day and the banner will;armure Void, le maître Hunter des Feldip Hills vous permettra de chasser sur son terrain de chasse privé, les cristaux de téléportation peuvent désormais contenir 5 charges, Rantz vous fournira 100 flèches d'ogre chaque jour et la bannière pourra
+teleport you to Piscatoris once per day.;vous téléporter à Piscatoris une fois par jour.
+Anyway, after that I stepped down from the Order of Wizards. I now spend my days offering guidance to those who come through Lumbridge.;Quoi qu'il en soit, j'ai ensuite quitté l'Order of Wizards. Je passe désormais mes journées à offrir des conseils à ceux qui traversent Lumbridge.
+As I said, my research often kept me away from home. During one of my trips away, our house was robbed. My dear Thenia tried to stop them, but they took her life in return. The locket was taken in the robbery.;Comme je l'ai dit, mes recherches m'éloignaient souvent de la maison. Lors de l'un de mes voyages, notre maison a été cambriolée. Ma chère Thenia a tenté de les arrêter, mais ils lui ont ôté la vie en retour. Le médaillon a été dérobé lors du cambriolage.
+Does the name 'Philly' mean anything to you by chance?;Le nom 'Philly' vous dit-il quelque chose, par hasard ?
+Due to being apart, I would often send her gifts. This locket was one of them.;Comme nous étions séparés, je lui envoyais souvent des cadeaux. Ce médaillon était l'un d'eux.
+Hello there, adventurer! Is there anything I can help you with?;Bonjour, aventurier ! Puis-je vous aider en quoi que ce soit ?
+I appreciate your kind words, but this was a long time ago. The pain of losing a loved one never fades, but in time you come to live with it.;J'apprécie vos paroles aimables, mais cela remonte à loin. La douleur de perdre un être cher ne s'estompe jamais, mais avec le temps, on apprend à vivre avec.
+I found it in a magical rift. Does it belong to you?;Je l'ai trouvé dans une faille magique. Vous appartient-il ?
+I see... I'm not sure I like where this story is going. How come I found the locket in a magic rift then?;Je vois... Je ne suis pas sûr d'aimer la tournure que prend cette histoire. Comment ai-je donc trouvé le médaillon dans une faille magique ?
+I'm still curious to know how it ended up in some rift. Do you have any theories?;Je suis toujours curieux de savoir comment il a fini dans une faille. Avez-vous des théories ?
+In an ancient temple. Most things in the rift came from the Abyss.;Dans un temple ancien. La plupart des choses présentes dans la faille viennent de l'Abyss.
