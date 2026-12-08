@@ -120,9 +120,11 @@ const otherLanguageValues = language === "spanish"
 const sourceValues = readValues(type, "spanish");
 const SPANISH_LABEL = /^(Monstruo|Tipo|Rango|Completado|Puntos totales|Descripción|Dificultad|Requisitos|Recomendaciones|Tareas|Filtros|Nivel de)\s*:/i;
 const NON_ENGLISH_SOURCE = /\b(você|não|uma|seu|sua|com|está|é|olá|obrigado|tudo|barco|moedas|missão|gostaria|fazer|aqui|mais|como|onde|quando|porque|isso|este|esta|também|conta|tarefa|recompensa|peixe|caixotes|saudações|kits|reparo|casco|partes|comprar|destruir|personalizar|tervetuloa|oletko|kiinnostunut|järjestämme|täällä|turnauksia|vaihtoehtoisesti|voit|omia|sinä|minä|kiitos|kaikki|tehty|velas|leme|súbito|entendo|acordo|sim|que|Botar|Hurtar|Banquear|Caminar|Configuración|Oración|Vacío|Jugar|Reportar|Pueblo|Enlaces|Gestión|Agregar|Cerrar|Reproductor|Cambiar|Oferta|Realiza|Alternar|ejecutar|guía|Diario|Asesor|actividades|abiertas|Ajustes|Intercambiar|Silenciar|Activar|Beber|Equipamiento|Inventario|Juego|Filtro|Comerciar|Emoticones|Pareja|Mostrar|amigos|Aceptar|Bucle|Comunidad|Cuenta|Llevar|cabo|Rechazar|otro|clan|Extender|Inspeccionar|Descubrir|Retirar|Ejercer|Mirar|norte|Despedir|Desactivar|Magia|Abrir|tienda|Bolsa|bonds|Continuar|Elegir|Fortaleza|gnomos|oeste|Ocultar|Recoger|Talar|Frotar|talar)\b/i;
+const FRENCH_SOURCE = /\b(le|la|les|des|une|un|du|et|est|vous|votre|nous|pour|avec|dans|sur|pas|plus|que|qui|au|aux|ce|cette|ces|je|tu|il|elle|ils|elles|mon|ma|mes|ton|ta|tes|son|sa|ses|notre|nos|vos|leur|leurs|être|avoir|faire|aller|voir|bien|tout|tous|toute|toutes|aussi|mais|ou|où|donc|or|ni|car|comme|quand|comment|pourquoi|parce|merci|bonjour|salut|oui|non|peut|pouvez|voulez|souhaitez|aide|aider|objets|ensembles|maison|déplacée)\b/gi;
 
 function looksLikeEnglishSource(text) {
-	return !/[ÃÂ]/.test(text) && !NON_ENGLISH_SOURCE.test(text);
+	const frenchWords = (text.match(FRENCH_SOURCE) ?? []).length;
+	return !/[ÃÂ]/.test(text) && !NON_ENGLISH_SOURCE.test(text) && frenchWords < 3;
 }
 
 const localTexts = existsSync(inputFile)
