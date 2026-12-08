@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "20261208142627",
+  "version": "20261208145142",
   "files": {
-    "translations/dialogue/french.txt": "6971c91d63b7700fa3209cba6db3b90ccd4c8e0c3443766bd9bd8d3d0151530b",
+    "translations/dialogue/french.txt": "c6dd58bb3a6a9032b706d6938401f667afc281a9018239249c567877ce2bd40c",
     "translations/dialogue/spanish.txt": "c55956a9a8d655c77e193ed76614e70c5a5e71261ebc52a425f972ef4ecb612f",
     "translations/interface/dutch.txt": "616cebd5202b3f23b399168b6ff66102095b07d8e1b4b6b405dd0c6a485c5846",
     "translations/interface/finnish.txt": "5821cb4b2ce95f352ca609596b69d8e59d6481a2319233a79fecb110a9e6ff53",
