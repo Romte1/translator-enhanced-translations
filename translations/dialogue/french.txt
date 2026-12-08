@@ -87,7 +87,6 @@ If Lucien had not been otherwise occupied, he would have probably accompanied us
 It runs through their very veins, and ebbs through their bones.;Cela coule dans leurs veines même, et s'écoule à travers leurs os.
 Let me explain myself. I was Lennissa's immediate superior, and I was often her contact for missions.;Laissez‑moi m'expliquer. J'étais le supérieur immédiat de Lennissa, et j'étais souvent son contact pour les missions.
 Meanwhile Lennissa heard of the sale, and informed Dhalak who placed an enchantment upon it so that its power would be hidden.;Pendant ce temps, Lennissa a entendu parler de la vente, et a informé Dhalak qui y a placé une enchantement afin que son pouvoir reste caché.
-Pouvez-vous m'aider avec les ensembles d'objets ?;Pouvez-vous m'aider avec les ensembles d'objets ?
 in the wrong place at the wrong time...;au mauvais endroit au mauvais moment…
 it has served me well these centuries past, and may bring you luck.;Il m'a bien servi ces derniers siècles, et pourra vous porter chance.
 long that it will be millennia before they feel it upon them. Perhaps because it did not affect them, it extended backwards through time, to the moment the staff was;Il faudra des millénaires avant qu'ils ne le ressentent. Peut‑être parce que cela ne les a pas affectés, cela s'est étendu en arrière dans le temps, jusqu'au moment où le staff était
@@ -192,7 +191,7 @@ That would be a help. They'll be somewhere in the manor house or its grounds. Th
 Well, I can look for them.;Eh bien, je peux les chercher.
 Well, a reward is always nice...;Eh bien, une récompense est toujours agréable…
 Your house has been moved to Aldarin.;Votre maison a été déplacée à Aldarin.
-... <col=0000ff>(Don't Know What silently lets you in.);... <col=0000ff>(Don't Know What silently lets you in.)
+... <col=0000ff>(Don't Know What vous laisse entrer discrètement.);... <col=0000ff>(Don't Know What vous laisse entrer discrètement.)
 Boulder gotta grow goutweed for tribe, an' also make sure your herbs stay healthy. Snowflake's husband troll very strict on it.;Boulder doit cultiver le goutweed pour la tribu, et aussi veiller à ce que vos herbes restent saines. Le mari troll de Snowflake est très strict à ce sujet.
 Boulder used to guard entry gate, but now Snowflake trusted Boulder with important farming job. Much more fun.;Boulder gardait autrefois la porte d'entrée, mais maintenant Snowflake a confié à Boulder un travail agricole important. Beaucoup plus amusant.
 Do you like it here?;Aimez‑vous cela ici ?

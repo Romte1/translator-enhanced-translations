@@ -3696,7 +3696,7 @@ Troll Stronghold roof;Troll Stronghold roof
 Decant-coconut-milk;Decanter lait de coco
 Decant-potions;Decanter potions
 CLR;Effacer
-Concentrate-potion;Concentrate-potion
+Concentrate-potion;Concentrer-potion
 Ice Rush;Ice Rush
 Beginner;Beginner
 Deposit mode;Mode dépôt
@@ -3719,7 +3719,7 @@ Lemantolly Undri;Lemantolly Undri
 Go-inside;Entrer
 Make <col=ff9040>Diamond necklace</col>;Fabriquer <col=ff9040>Diamond necklace</col>
 Switch <col=ff8040>376</col>;Changer <col=ff8040>376</col>
-Exit-through (Kourend);Sortir-par (Kourend)
+Exit-through (Kourend);Sortir par (Kourend)
 Discard-all;Jeter tout
 Adjust Pin A;Ajuster la goupille A
 Adjust Pin B;Ajuster la goupille B
@@ -3727,7 +3727,7 @@ Adjust Pin C;Ajuster la goupille C
 Adjust Pin D;Ajuster la goupille D
 Adjust Pin E;Ajuster la goupille E
 Adjust Pin F;Ajuster la goupille F
-Charter-to The Pandemonium;Charter vers The Pandemonium
+Charter-to The Pandemonium;Se rendre à The Pandemonium
 Adopt;Adopter
 Color;Couleur
 Location Clue;Indice de localisation

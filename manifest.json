@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "20261208122228",
+  "version": "20261208122445",
   "files": {
-    "translations/dialogue/french.txt": "5c4f1813efbad341e436be6ce705b350c3a7331147ea56f42d9e1c287d88c186",
+    "translations/dialogue/french.txt": "103b823f6ef19679e22576bb32af81ed0badbcaaf4acde13955497cf80b4a1eb",
     "translations/dialogue/spanish.txt": "c55956a9a8d655c77e193ed76614e70c5a5e71261ebc52a425f972ef4ecb612f",
     "translations/interface/dutch.txt": "616cebd5202b3f23b399168b6ff66102095b07d8e1b4b6b405dd0c6a485c5846",
     "translations/interface/finnish.txt": "5821cb4b2ce95f352ca609596b69d8e59d6481a2319233a79fecb110a9e6ff53",
@@ -14,7 +14,7 @@
     "translations/interface/swedish.txt": "84ab955b1177f71f93b5672b263ff18c2a26ccc4f35b898ac6a313fd77cc7b86",
     "translations/menu_entry_option/dutch.txt": "2ebda772bbbf9c24640e1021c036b8badba38bf58a432234873c382da1335a84",
     "translations/menu_entry_option/finnish.txt": "0296567c3eb00e758f87f9e92afb82945ea1629d7fe936ed0e650ce7f2f57bb2",
-    "translations/menu_entry_option/french.txt": "e0774c55724f6e7759662d2d7219787c967206b03ffbefd7f050982b26873a4e",
+    "translations/menu_entry_option/french.txt": "e9f1cfedb7612e314799d173619366917753332dc6bf78bf1ca167d7c9d212f1",
     "translations/menu_entry_option/german.txt": "f6ccf921891e75cacf699eaec232688a24dc9ea645d748c583f81fc709e16f92",
     "translations/menu_entry_option/italian.txt": "48f1128bb491ca258a682a0be2e837a9b20cda524ca4f3483ff16c0abb76baed",
     "translations/menu_entry_option/portuguese.txt": "5a4fc49deaaa986e7f840f42639c409cc55c72d92770993a01d772ac139941a0",
