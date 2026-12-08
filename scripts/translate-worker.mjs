@@ -97,11 +97,16 @@ for (const line of readLines(dictionaryFile))
 	}
 }
 
+function javaPatternToJs(source) {
+	return source.replace(/\\Q([\s\S]*?)\\E/g, (_, literal) =>
+		literal.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+}
+
 const knownPatterns = readLines(dictionaryFile)
 	.filter(line => line.startsWith("re:") && line.includes(";"))
 	.map(line => {
 		try {
-			return new RegExp(line.slice("re:".length, line.indexOf(";")));
+			return new RegExp(javaPatternToJs(line.slice("re:".length, line.indexOf(";"))));
 		} catch {
 			return null;
 		}
@@ -114,7 +119,7 @@ const otherLanguageValues = language === "spanish"
 
 const sourceValues = readValues(type, "spanish");
 const SPANISH_LABEL = /^(Monstruo|Tipo|Rango|Completado|Puntos totales|Descripción|Dificultad|Requisitos|Recomendaciones|Tareas|Filtros|Nivel de)\s*:/i;
-const NON_ENGLISH_SOURCE = /\b(você|não|uma|seu|sua|com|está|é|olá|obrigado|tudo|barco|moedas|missão|gostaria|fazer|aqui|mais|como|onde|quando|porque|isso|este|esta|também|conta|tarefa|recompensa|peixe|caixotes|saudações|kits|reparo|casco|partes|comprar|destruir|personalizar|tervetuloa|oletko|kiinnostunut|järjestämme|täällä|turnauksia|vaihtoehtoisesti|voit|omia|sinä|minä|kiitos|kaikki|tehty|velas|leme|súbito|entendo|acordo|sim|que|Botar|Hurtar|Banquear|Caminar|Configuración|Oración|Vacío|Jugar|Reportar|Pueblo|Enlaces|Gestión|Agregar|Cerrar|Reproductor|Cambiar|Oferta|Realiza|Alternar|ejecutar|guía|Diario)\b/i;
+const NON_ENGLISH_SOURCE = /\b(você|não|uma|seu|sua|com|está|é|olá|obrigado|tudo|barco|moedas|missão|gostaria|fazer|aqui|mais|como|onde|quando|porque|isso|este|esta|também|conta|tarefa|recompensa|peixe|caixotes|saudações|kits|reparo|casco|partes|comprar|destruir|personalizar|tervetuloa|oletko|kiinnostunut|järjestämme|täällä|turnauksia|vaihtoehtoisesti|voit|omia|sinä|minä|kiitos|kaikki|tehty|velas|leme|súbito|entendo|acordo|sim|que|Botar|Hurtar|Banquear|Caminar|Configuración|Oración|Vacío|Jugar|Reportar|Pueblo|Enlaces|Gestión|Agregar|Cerrar|Reproductor|Cambiar|Oferta|Realiza|Alternar|ejecutar|guía|Diario|Asesor|actividades|abiertas|Ajustes|Intercambiar|Silenciar|Activar|Beber|Equipamiento|Inventario|Juego|Filtro|Comerciar|Emoticones|Pareja|Mostrar|amigos|Aceptar|Bucle|Comunidad|Cuenta|Llevar|cabo|Rechazar|otro|clan|Extender|Inspeccionar|Descubrir|Retirar|Ejercer|Mirar|norte|Despedir|Desactivar|Magia|Abrir|tienda|Bolsa|bonds|Continuar|Elegir|Fortaleza|gnomos|oeste|Ocultar|Recoger|Talar|Frotar|talar)\b/i;
 
 function looksLikeEnglishSource(text) {
 	return !/[ÃÂ]/.test(text) && !NON_ENGLISH_SOURCE.test(text);
