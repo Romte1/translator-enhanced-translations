@@ -6897,3 +6897,2963 @@ You are not in a party...;Vous n'êtes pas dans un groupe...
 You are quickly searched.;Vous êtes rapidement fouillé.
 You can't open this door.;Vous ne pouvez pas ouvrir cette porte.
 You can't. I'd better go.;Vous ne pouvez pas. Je ferais mieux d'y aller.
+What happened, your Majesty?;Que s'est-il passé, Votre Majesté ?
+What if I offer you a drink?;Et si je vous offrais un verre ?
+What is Individual Prestige?;Qu'est-ce que le Prestige individuel ?
+What is it you want exactly?;Qu'est-ce que vous voulez exactement ?
+What is the meaning of this?;Quelle est la signification de ceci ?
+What kind of ship do I need?;De quel type de navire ai-je besoin ?
+What should I watch out for?;À quoi dois-je faire attention ?
+What use are zombie animals?;À quoi servent les animaux zombies ?
+What was the sequence again?;Quelle était la séquence, déjà ?
+What will I get for helping?;Qu'est-ce que je vais recevoir en échange de mon aide ?
+What would you like to know?;Que souhaitez-vous savoir ?
+What would you like to make?;Qu'aimeriez-vous fabriquer ?
+What would you like to take?;Qu'aimeriez-vous prendre ?
+What ye be gettin' at, Ahab?;Où veux-tu en venir, Ahab ?
+What's going on around here?;Que se passe-t-il par ici ?
+What's happening? Help me...;Que se passe-t-il ? Aidez-moi...
+What's so wrong about Romeo?;Qu'est-ce qui ne va pas chez Romeo ?
+What's wrong with my smell!?;Qu'est-ce qui ne va pas avec mon odeur !?
+What? What is going on here?;Quoi ? Que se passe-t-il ici ?
+Where am I supposed to look?;Où suis-je censé regarder ?
+Where am I? What's going on?;Où suis-je ? Que se passe-t-il ?
+Where can I find the bazaar?;Où puis-je trouver le bazar ?
+Where can I find the cothon?;Où puis-je trouver le cothon ?
+Where can I find them again?;Où puis-je les retrouver ?
+Where can I get ecto-tokens?;Où puis-je obtenir des ecto-tokens ?
+Where can I get Lunar Glass?;Où puis-je me procurer du Lunar Glass ?
+Where did you all come from?;D'où venez-vous tous ?
+Where did you find this one?;Où avez-vous trouvé celui-ci ?
+Where do I find this temple?;Où puis-je trouver ce temple ?
+Where do I sign up for this?;Où puis-je m'inscrire pour cela ?
+Where does this Sherpa live?;Où habite ce Sherpa ?
+Where is Melzar's map piece?;Où est le morceau de carte de Melzar ?
+Where will you be taking me?;Où allez-vous m'emmener ?
+Where's the warehouse again?;Où est l'entrepôt, déjà ?
+Which way do you want to go?;Dans quelle direction voulez-vous aller ?
+Why are you telling me this?;Pourquoi me dites-vous cela ?
+Why is the Accord important?;Pourquoi l'Accord est-il important ?
+Why not mention this before?;Pourquoi ne pas en parler avant ?
+Why would I want to do that?;Pourquoi voudrais-je faire ça ?
+Why would I want your blood?;Pourquoi voudrais-je votre sang ?
+Why, can't you find the way?;Pourquoi, vous ne trouvez pas le chemin ?
+Why, hello, yes, what is it?;Eh bien, bonjour, oui, qu'est-ce que c'est ?
+Why? You don't use the bank.;Pourquoi ? Vous n'utilisez pas la banque.
+Will you need any materials?;Aurez-vous besoin de matériel ?
+Would you like to try again?;Souhaitez-vous réessayer ?
+Wow! A needle in a hay sack?;Ouah ! Une aiguille dans un sac de foin ?
+Wow! You must be really old!;Ouah ! Vous devez être vraiment vieux !
+Ximoua? That's a fancy word.;Ximoua ? C'est un mot sophistiqué.
+Yeah even goblins know that.;Ouais, même les gobelins le savent.
+Yeah ok, what's the problem?;Ouais ok, quel est le problème ?
+Yeah right, no more excuses!;Ouais, c'est ça, plus d'excuses !
+Yeah! You can't kill us all!;Ouais ! Vous ne pouvez pas tous nous tuer !
+Yeah, and organised. I know.;Oui, et organisé. Je sais.
+Yeah, no shirt Sherlock.....;Ouais, pas de chemise, Sherlock.....
+Yeah, Rufus, see you around!;Ouais, Rufus, à bientôt !
+Yeah, that sounds very fair.;Ouais, ça semble très juste.
+Yeah, that's what I thought.;Ouais, c'est ce que je pensais.
+Yeah... it's a real mystery.;Ouais... c'est un vrai mystère.
+Yeah...very funny, I'm sure.;Ouais... très drôle, j'en suis sûr.
+Yep, bring us orange armour.;Oui, apportez-nous une armure orange.
+Yep, you can harvest it now.;Oui, vous pouvez le récolter maintenant.
+Yes (Don't show this again).;Oui (ne montrez plus ceci).
+Yes and don't warn me again.;Oui, et ne me prévenez plus.
+Yes please, I love crevices!;Oui s'il vous plaît, j'adore les crevasses !
+Yes, abandon any stragglers.;Oui, abandonnez tous les retardataires.
+Yes, and don't ask me again.;Oui, et ne me le demandez plus.
+Yes, but only very recently.;Oui, mais seulement très récemment.
+Yes, give me the experience.;Oui, donnez-moi l'expérience.
+Yes, hide the smoke overlay.;Oui, masquez la superposition de fumée.
+Yes, I found lots of things.;Oui, j'ai trouvé beaucoup de choses.
+Yes, I have your pet's fish.;Oui, j'ai le poisson de votre animal.
+Yes, I need it for my quest.;Oui, j'en ai besoin pour ma quête.
+Yes, I understand the risks.;Oui, je comprends les risques.
+Yes, I'll drink it all down.;Oui, je vais tout boire.
+Yes, I'll return it for you.;Oui, je vous le rendrai.
+Yes, I've got it right here.;Oui, je l'ai ici.
+Yes, we're both still alive.;Oui, nous sommes tous les deux toujours en vie.
+Yes? Did you want something?;Oui ? Vous vouliez quelque chose ?
+Yesshh...hic up...beautiful!;Ouishh... hic... magnifique !
+You ... you actually saw it?;Vous... vous l'avez réellement vu ?
+You are given a Priest Gown.;Vous recevez une Priest Gown.
+You bring me fresh monkfish?;Vous m'apportez du monkfish frais ?
+You certainly look the part!;Vous avez vraiment l'allure !
+You close the manhole cover.;Vous refermez la plaque d'égout.
+You didn't bring the bongos.;Vous n'avez pas apporté les bongos.
+You disembark from the ship.;Vous débarquez du navire.
+You do the repairs yourself?;Vous effectuez les réparations vous-même ?
+You fail to damage the hull.;Vous ne parvenez pas à endommager la coque.
+You fail to steal a cowbell.;Vous ne parvenez pas à voler une cowbell.
+You find a key in the crate.;Vous trouvez une clé dans la caisse.
+You fought well, adventurer.;Vous vous êtes bien battu, aventurier.
+You give Elena the chemical.;Vous donnez à Elena le produit chimique.
+You give the key to Kasonde.;Vous donnez la clé à Kasonde.
+You grind the Troll Thistle.;Vous broyez le Troll Thistle.
+You hand over 10 gold coins.;Vous remettez 10 pièces d'or.
+You hand over 15 gold coins.;Vous remettez 15 pièces d'or.
+You hand over 20 gold coins.;Vous remettez 20 pièces d'or.
+You look kind of familiar...;Vous avez l'air plutôt familier...
+You look like a sturdy chap.;Vous avez l'air d'un type costaud.
+You lost a whole crate? How?;Vous avez perdu une caisse entière ? Comment ?
+You manage to cut some logs.;Vous parvenez à couper quelques bûches.
+You mean the clockwork doll?;Vous voulez dire la poupée mécanique ?
+You really clocked that one!;Vous l'avez vraiment bien frappé !
+You search the palm trees...;Vous fouillez les palmiers...
+You seem worried, what's up?;Vous avez l'air inquiet, qu'est-ce qui ne va pas ?
+You shouldn't be here human!;Vous ne devriez pas être ici, humain !
+You show the cell to Tamara.;Vous montrez la cellule à Tamara.
+You show the scroll to Veos.;Vous montrez le parchemin à Veos.
+You sound busy. I'll be off.;Vous avez l'air occupé. Je m'en vais.
+You take a copy of the note.;Vous prenez une copie de la note.
+You two be careful in there.;Soyez prudents là-dedans.
+You two be careful up there.;Faites attention là-haut.
+You want me to kill someone?;Vous voulez que je tue quelqu'un ?
+You want to become a farmer?;Vous souhaitez devenir agriculteur ?
+You! I bet you're with them!;Vous ! Je parie que vous êtes avec eux !
+You! This is all your doing!;Vous ! Tout cela est votre faute !
+You! Which god do you serve?;Vous ! Quel dieu servez-vous ?
+You'll need this hammer too.;Vous aurez aussi besoin de ce marteau.
+You'll see, so how about it?;Vous verrez, alors, qu'en dites-vous ?
+You're back. How's it going?;Vous êtes de retour. Comment ça va ?
+You're currently on wave 10.;Vous êtes actuellement à la vague 10.
+You're damaging the preform!;Vous endommagez la préforme !
+You're not going to deny it?;Vous n'allez pas le nier ?
+You're right, I will go now.;Vous avez raison, je vais y aller maintenant.
+You're sounding much better.;Vous avez l'air beaucoup mieux.
+You're trying my patience...;Vous mettez ma patience à rude épreuve...
+You've found a Daconia rock!;Vous avez trouvé un Daconia rock !
+Your house is already there!;Votre maison est déjà là !
+Yup, I've got it right here!;Ouais, je l'ai ici !
+Zanik returns to the railway;Zanik retourne au chemin de fer
+ *sigh* How much do you want?;*soupir* Combien voulez-vous ?
+(If Demon Slayer is completed;(Si Demon Slayer est terminé
+(If Dream Mentor is completed;(Si Dream Mentor est terminé
+(If Dwarf Cannon is completed;(Si Dwarf Cannon est terminé
+(If Eagles' Peak is completed;(Si Eagles' Peak est terminé
+(If Family Crest is completed;(Si Family Crest est terminé
+(If Haunted Mine is completed;(Si Haunted Mine est terminé
+(If Olaf's Quest is completed;(Si Olaf's Quest est terminé
+(If Roving Elves is completed;(Si Roving Elves est terminé
+(If Sheep Herder is completed;(Si Sheep Herder est terminé
+(If The Dig Site is completed;(Si The Dig Site est terminé
+(If Tribal Totem is completed;(Si Tribal Totem est terminé
+(Mourner attacks the player.);(Le Mourner attaque le joueur.)
+(Player gives Blurite sword.);(Le joueur donne la Blurite sword.)
+(Player gives Sharpened axe.);(Le joueur donne la Sharpened axe.)
+(Player receives a gas mask.);(Le joueur reçoit un gas mask.)
+(Player receives a pet rock.);(Le joueur reçoit un pet rock.)
+(Player receives anger mace.);(Le joueur reçoit une anger mace.)
+(Player receives Bone seeds.);(Le joueur reçoit des Bone seeds.)
+(Player receives bone shard.);(Le joueur reçoit un bone shard.)
+(Player receives Burnt meat.);(Le joueur reçoit de la Burnt meat.)
+(Player receives right boot.);(Le joueur reçoit la right boot.)
+(Player receives V's shield.);(Le joueur reçoit le V's shield.)
+(Solus casts a binding spell);(Solus lance un sort d'entrave)
+(The player builds the cage.);(Le joueur construit la cage.)
+) Only Adamantite is any use.;) Seul l'Adamantite est utile.
+) What's my current contract?;) Quel est mon contrat actuel ?
+... pass into the next world.;... passer dans l'autre monde.
+...not to merntion the trees!;...sans parler des arbres !
+...tried so hard to find you!;...j'ai tellement essayé de vous trouver !
+..but take the reward anyway.;..mais prenez quand même la récompense.
+1 Inside the Tombs of Amascut;1 À l'intérieur des Tombs of Amascut
+1 Inspecting the goblin stove;1 Inspecter le poêle gobelin
+1 Starting Rag and Bone Man I;1 Commencer Rag and Bone Man I
+1 Talking with Launa to start;1 Parler avec Launa pour commencer
+1.1 Talking to Redbeard Frank;1.1 Parler à Redbeard Frank
+1.1 Talking to Wizard Persten;1.1 Parler à Wizard Persten
+1.1 Without ghostspeak amulet;1.1 Sans ghostspeak amulet
+1.11.4 Climbing down dug hole;1.11.4 Descendre dans un trou creusé
+1.2 Looking at the footprints;1.2 Regarder les empreintes
+1.2 Reading the Battered book;1.2 Lire le Battered book
+1.2 Talking to Asgarnia Smith;1.2 Parler à Asgarnia Smith
+1.4 After mining the blockage;1.4 Après avoir miné l'obstruction
+1.4 Talking to Claus the Chef;1.4 Parler à Claus the Chef
+1.4 Talking to the Ogre guard;1.4 Parler au garde ogre
+1.6 Reading the scrawled note;1.6 Lire la note griffonnée
+1.8 Inspecting the false wall;1.8 Inspecter le faux mur
+10.2 Talking to Lord Shayzien;10.2 Parler à Lord Shayzien
+10.3.1 Leaving the crash site;10.3.1 Quitter le lieu de l'accident
+11.2 Hiding behind the Cactus;11.2 Se cacher derrière le cactus
+11.4 Talking to Lord Shayzien;11.4 Parler à Lord Shayzien
+11.6 The first meeting begins;11.6 La première réunion commence
+12 Back to Malignius Mortifer;12 Retour à Malignius Mortifer
+12.1 Dealing with the Council;12.1 Faire face au Conseil
+13.1 Talking to Ali the Mayor;13.1 Parler à Ali the Mayor
+13.1 Talking to the professor;13.1 Parler au professeur
+15.1.1 Talking to Lord Amlodd;15.1.1 Parler à Lord Amlodd
+19.3 Talking to Ali the Mayor;19.3 Parler à Ali the Mayor
+2 Claiming the Corrupted Helm;2 Récupérer le Corrupted Helm
+2 Confronting the Hazeel Cult;2 Affronter le Hazeel Cult
+2 Infiltrating the Mourner HQ;2 Infiltrer le QG des Mourners
+2 Investigating the next room;2 Enquêter sur la pièce voisine
+2 Returning with a stone bowl;2 Revenir avec un bol en pierre
+2 Talking to the Wise Old Man;2 Parler au Wise Old Man
+2.1 Before starting the quest;2.1 Avant de commencer la quête
+2.1 Entering the stone circle;2.1 Entrer dans le cercle de pierres
+2.1 First time speaking to Al;2.1 Première fois que je parle à Al
+2.1 Searching the stone table;2.1 Fouiller la table de pierre
+2.1 Talking again with a beer;2.1 Reparler avec une bière
+2.1 When attacking the player;2.1 En attaquant le joueur
+2.11 After emptying the Chest;2.11 Après avoir vidé le coffre
+2.11 Dealing with Hammerspike;2.11 Faire face à Hammerspike
+2.14 Investigate family crest;2.14 Enquêter sur le Family Crest
+2.16 The Champion of Scabaras;2.16 Le Champion de Scabaras
+2.2 Claiming another pet rock;2.2 Récupérer un autre pet rock
+2.2 Obtaining Builder's shirt;2.2 Obtenir la Builder's shirt
+2.2 Talking to the Tea Seller;2.2 Parler au vendeur de thé
+2.3.6 Inspecting the refinery;2.3.6 Inspecter la raffinerie
+2.4 Obtaining Builder's boots;2.4 Obtenir les Builder's boots
+2.5 Talking to Clivet/Alomone;2.5 Parler à Clivet/Alomone
+2.6 Searching ice arrow chest;2.6 Fouiller le coffre aux flèches de glace
+2.8 Obtaining the incantation;2.8 Obtenir l'incantation
+2.8.1 Pulling the first lever;2.8.1 Tirer le premier levier
+21.5 Talking to Ali the Mayor;21.5 Parler à Ali the Mayor
+22.1 Talking to Ali the Mayor;22.1 Parler à Ali the Mayor
+3 Asking Drezel about Ivandis;3 Poser des questions à Drezel à propos d'Ivandis
+3 During the Merchant's Trial;3 Pendant le Merchant's Trial
+3 Joining the Carnillean side;3 Rejoindre le côté Carnillean
+3 Questioning the inhabitants;3 Interroger les habitants
+3 Returning with three planks;3 Revenir avec trois planches
+3.1 Talking to Wizard Persten;3.1 Parler à Wizard Persten
+3.17 Mixing the hangover cure;3.17 Mélanger le remède contre la gueule de bois
+3.18 Mounting the bloody head;3.18 Monter la tête ensanglantée
+3.2 Checking in at Paterdomus;3.2 Enregistrement à Paterdomus
+3.2 Search Well stacked rocks;3.2 Fouiller les rochers bien empilés
+3.2 Searching the stone table;3.2 Fouiller la table de pierre
+3.2 Talking to the door guard;3.2 Parler au garde de la porte
+3.20 Using chisel on the wall;3.20 Utiliser un ciseau sur le mur
+3.3 Talking to the Apothecary;3.3 Parler à l'apothicaire
+3.3 Talking to Wizard Persten;3.3 Parler à Wizard Persten
+3.3.1 After building the boat;3.3.1 Après avoir construit le bateau
+3.4 Dying the steel full helm;3.4 Teindre le steel full helm
+3.4 Informing the High Priest;3.4 Informer le Grand Prêtre
+3.4 Investigating the crevice;3.4 Enquêter sur la crevasse
+3.4 Talking to Billy Rehnison;3.4 Parler à Billy Rehnison
+3.4 Talking to Brother Cedric;3.4 Parler à Brother Cedric
+3.4 Talking to Claus the Chef;3.4 Parler à Claus the Chef
+3.4 Talking to the Gem trader;3.4 Parler au marchand de gemmes
+3.5 Talking to enclave guards;3.5 Parler aux gardes de l'enclave
+3.6.1 Random dialogue options;3.6.1 Options de dialogue aléatoires
+3.7 Returning to Queen Sigrid;3.7 De retour auprès de Queen Sigrid
+3.9 Before cooking the shrimp;3.9 Avant de cuire les crevettes
+4 Returning with a bronze bar;4 Revenir avec une barre de bronze
+4 Testing the suit at the zoo;4 Tester la combinaison au zoo
+4.1 Handing the magnet to Ava;4.1 Remettre l'aimant à Ava
+4.1 Searching the stone table;4.1 Fouiller la table de pierre
+4.2 Attack of the abomination;4.2 Attaque de l'abomination
+4.2 Killing a confusion beast;4.2 Tuer une bête de confusion
+4.2.1 Talking to either again;4.2.1 Parler à nouveau à l'un ou l'autre
+4.3 Making the steak sandwich;4.3 Préparer le sandwich au steak
+4.3 Speaking with the Chemist;4.3 Parler avec le chimiste
+4.3 Talking to Redbeard Frank;4.3 Parler à Redbeard Frank
+4.5 Taking the Sourhog's foot;4.5 Prendre le pied du Sourhog
+4.6.1 Random dialogue options;4.6.1 Options de dialogue aléatoires
+4.7 Combining the ingredients;4.7 Combiner les ingrédients
+4.7 Search Ancient metal gate;4.7 Fouiller l'ancienne porte métallique
+4.7 Talking to the Apothecary;4.7 Parler à l'apothicaire
+5 Returning with molten glass;5 Revenir avec du verre fondu
+5 Saving Drezel and the world;5 Sauver Drezel et le monde
+5 Searching Glough's cupboard;5 Fouiller le placard de Glough
+5 Visiting south-east Varrock;5 Visiter le sud-est de Varrock
+5 Visiting the Varrock Museum;5 Visiter le Varrock Museum
+5.1 After entering the colony;5.1 Après être entré dans la colonie
+5.1 Joining the maps together;5.1 Assembler les cartes
+5.1 Leaving the mountain camp;5.1 Quitter le camp de montagne
+5.1 Searching the stone table;5.1 Fouiller la table de pierre
+5.1 Talking to the Apothecary;5.1 Parler à l'apothicaire
+5.10 Using fuse on the barrel;5.10 Utiliser une mèche sur le canon
+5.2.7 Getting tips from Carla;5.2.7 Obtenir des conseils de Carla
+5.3.4.1 Without a fishing rod;5.3.4.1 Sans canne à pêche
+5.46 Getting the right number;5.46 Obtenir le bon numéro
+5.6 While in the Shadow Realm;5.6 Dans le Shadow Realm
+5.60.5 Trying to teleport out;5.60.5 Tenter de se téléporter
+5.7 Finding a willing captain;5.7 Trouver un capitaine volontaire
+5.9.1 Falling on a rope swing;5.9.1 Tomber sur une balançoire en corde
+56% of people approve of you.;56 % des gens vous approuvent.
+6.1 Dossier of Solus Dellagar;6.1 Dossier de Solus Dellagar
+6.1 Returning to Dorgesh-Kaan;6.1 Retour à Dorgesh-Kaan
+6.11 Picking a black mushroom;6.11 Cueillir un champignon noir
+6.11 The mystery of the twigs;6.11 Le mystère des brindilles
+6.2 Speaking with King Lathas;6.2 Parler avec King Lathas
+6.2 Using statuette on alcove;6.2 Utiliser la statuette sur l'alcôve
+6.2.5 Taxing the gem merchant;6.2.5 Taxer le marchand de gemmes
+6.2.6 Taxing the fur merchant;6.2.6 Taxer le marchand de fourrures
+6.2.7 Taxing the spice seller;6.2.7 Taxer le vendeur d'épices
+6.3 Disputes of the Mahjarrat;6.3 Différends des Mahjarrat
+7.1 Talking to Zavistic again;7.1 Parler à nouveau à Zavistic
+78% of people approve of you.;78 % des gens vous approuvent.
+8.2 Vanstrom during the fight;8.2 Vanstrom pendant le combat
+87% of people approve of you.;87 % des gens vous approuvent.
+9 Inspecting the goblin stove;9 Inspecter le poêle gobelin
+9 Talking to Wizard Frumscone;9 Parler à Wizard Frumscone
+95% of people approve of you.;95 % des gens vous approuvent.
+96% of people approve of you.;96 % des gens vous approuvent.
+99% of people approve of you.;99 % des gens vous approuvent.
+<col=000000>Ok, thanks.</col>;<col=000000>D'accord, merci.</col>
+<col=000000>What is it?</col>;<col=000000>Qu'est-ce que c'est ?</col>
+[1] I'm in search of a quest.;[1] Je suis à la recherche d'une quête.
+[1] I'm not scared. Let's go!;[1] Je n'ai pas peur. Allons-y !
+[1] I'm ready. Let's do this.;[1] Je suis prêt. Allons-y.
+[1] Oh it was nothing really.;[1] Oh, ce n'était vraiment rien.
+[1] Take the jester's tights.;[1] Prenez les jester's tights.
+[2] I'm here about the mayor.;[2] Je suis ici au sujet du maire.
+[2] Take the jester's tights.;[2] Prenez les collants du bouffon.
+[3] Take the jester's tights.;[3] Prenez les collants du bouffon.
+[PLAYER_NAME], are you ready?;[PLAYER_NAME], êtes-vous prêt ?
+[PLAYER_NAME], where are you?;[PLAYER_NAME], où êtes-vous ?
+[PLAYER_NAME], are you there?;[PLAYER_NAME], êtes-vous là ?
+[PLAYER_NAME], there you are.;[PLAYER_NAME], vous voilà.
+[PLAYER_NAME]... Is that you?;[PLAYER_NAME]... C'est vous ?
+A form? What does this prove?;Un formulaire ? Qu'est-ce que cela prouve ?
+A mouse runs out of the hole.;Une souris sort du trou.
+A reward appears on the stand;Une récompense apparaît sur le présentoir
+A silver sickle? What's that?;Une faucille en argent ? Qu'est-ce que c'est ?
+A terrible noise it made too!;Il a fait un bruit terrible aussi !
+A thingummywut? Where? Where?;Un trucmuche ? Où ? Où ?
+About that job you gave me...;À propos du travail que vous m'avez donné...
+Actually we not know who won.;En fait, nous ne savons pas qui a gagné.
+Actually, I'm not interested.;En fait, cela ne m'intéresse pas.
+Aga deserves better than you.;Aga mérite mieux que vous.
+Ah well, better be off now...;Eh bien, mieux vaut partir maintenant...
+Ah, it's you, how's it going?;Ah, c'est vous, comment ça va ?
+Ah, would you now, would you?;Ah, vous le voudriez, hein ?
+alive! Kill it you must, yes.;vivant ! Il faut le tuer, oui.
+Alright then, what's the job?;Très bien, quel est le travail ?
+Alright, I'll go and see him.;Très bien, je vais aller le voir.
+Alright, I'll meet you there.;Très bien, je vous retrouve là-bas.
+Alright... To Darkmeyer then.;Très bien... À Darkmeyer, alors.
+Also I think I need a hammer.;Je pense aussi que j'ai besoin d'un marteau.
+Ancient rock? What did it do?;Une roche ancienne ? Qu'est-ce qu'elle a fait ?
+and B - I - N - G - O. I win!;et B - I - N - G - O. Je gagne !
+And I lost my specimen brush.;Et j'ai perdu mon pinceau à spécimen.
+And now I've opened it again.;Et maintenant, je l'ai rouvert.
+And once I have the disguise?;Et une fois que j'aurai le déguisement ?
+And once inside, we kill him.;Et une fois à l'intérieur, nous le tuons.
+And then where would they be?;Et alors, où seraient-ils ?
+And what about leaving again?;Et comment repartir ?
+And what truth might that be?;Et quelle vérité cela pourrait-il être ?
+Any hints on getting the eel?;Des conseils pour récupérer l'anguille ?
+Anything I can help you with?;Est-ce que je peux vous aider ?
+Archibald? You named the egg?;Archibald ? Vous avez nommé l'œuf ?
+Are you ready to confess now?;Êtes-vous prêt à avouer maintenant ?
+Are you ready to face Zulrah?;Êtes-vous prêt à affronter Zulrah ?
+Are you sure it's the plague?;Êtes-vous sûr que c'est la peste ?
+Aren't giant eagles mythical?;Les aigles géants ne sont-ils pas mythiques ?
+Arrggghhh, here are some now!;Arrggghhh, en voici maintenant !
+Arrr, who are ye calling old?;Arrr, qui traitez-vous de vieux ?
+Arrr... 'Tis lookin' bleak...;Arrr... Ça a l'air sombre...
+Ash turns their back on Dung.;Ash tourne le dos à Dung.
+Ask about the types of clues.;Renseignez-vous sur les types d'indices.
+Ask the camel about its dung.;Interrogez le chameau sur ses excréments.
+Attach the jaw to the helmet?;Attacher la mâchoire au casque ?
+Aye, ye be on the right tack.;Oui, vous êtes sur la bonne voie.
+Azzanadra. It's been a while.;Azzanadra. Cela fait un moment.
+B-but... Drezel told me to...;M-mais... Drezel m'a dit de...
+Back at the train junction...;De retour au carrefour ferroviaire...
+Because I can still help you.;Parce que je peux encore vous aider.
+Big High War God commands it.;Big High War God le commande.
+Bit of an angry guy isn't he?;Il est un peu colérique, n'est-ce pas ?
+Brilliant! Let's have a look.;Brillant ! Jetons un coup d'œil.
+Bring something from the bank;Apportez quelque chose de la banque
+Brush quickly and with force.;Brossez rapidement et avec force.
+Burntof chose [winning sign].;Burntof a choisi [winning sign].
+But how will a forge help me?;Mais en quoi une forge m'aidera-t-elle ?
+But I already gave it to you.;Mais je vous l'ai déjà donné.
+But I am a friend to ogres...;Mais je suis l'ami des ogres...
+But I can see both your legs!;Mais je vois vos deux jambes !
+But I still don't know where!;Mais je ne sais toujours pas où !
+But I've done what you asked!;Mais j'ai fait ce que vous avez demandé !
+But if not Zamorak, then who?;Mais si ce n'est pas Zamorak, alors qui ?
+But is that who you speak of?;Mais est-ce de cela que vous parlez ?
+But the wizards will all die!;Mais les sorciers vont tous mourir !
+But we really have to get on.;Mais il faut vraiment y aller.
+But what was IN the War Room?;Mais qu'y avait-il DANS la War Room ?
+But...I've already done that!;Mais... je l'ai déjà fait !
+Can I ask you about Hosidius?;Puis-je vous poser des questions sur Hosidius ?
+Can I ask you about Shayzien?;Puis-je vous poser des questions sur Shayzien ?
+Can I ask you something eles?;Puis-je vous demander quelque chose d'autre ?
+Can I borrow a cup of coffee?;Puis-je emprunter une tasse de café ?
+Can I buy a few impling jars?;Puis-je acheter quelques impling jars ?
+Can I catch some eels myself?;Puis-je attraper des anguilles moi-même ?
+Can I come through this gate?;Puis-je passer cette porte ?
+Can I have a cape like yours?;Puis-je avoir une cape comme la vôtre ?
+Can I have some gold instead?;Puis-je avoir de l'or à la place ?
+Can I have those clothes now?;Puis-je avoir ces vêtements maintenant ?
+Can I help you with anything?;Puis-je vous aider en quoi que ce soit ?
+Can I just go grab something?;Puis-je juste aller chercher quelque chose ?
+Can I see your general items?;Puis-je voir vos articles généraux ?
+Can I speak to Bravek anyway?;Puis-je quand même parler à Bravek ?
+Can I switch respawns please?;Puis-je changer de point de réapparition, s'il vous plaît ?
+Can I try the magicks myself?;Puis-je essayer la magie moi-même ?
+Can we talk about ammunition?;Pouvons-nous parler de munitions ?
+Can we talk about skillcapes?;Pouvons-nous parler des skillcapes ?
+Can you decant things for me?;Pouvez-vous décanter des choses pour moi ?
+Can you decipher this please?;Pouvez-vous déchiffrer ceci, s'il vous plaît ?
+Can you ferry me to Rellekka?;Pouvez-vous me transporter à Rellekka ?
+Can you heal me? I'm injured.;Pouvez-vous me soigner ? Je suis blessé.
+Can you make me another sled?;Pouvez-vous me fabriquer un autre traîneau ?
+Can you move my house please?;Pouvez-vous déplacer ma maison, s'il vous plaît ?
+Can you recommend a good bar?;Pouvez-vous me recommander un bon bar ?
+Cannot wake up... Where am I?;Impossible de me réveiller... Où suis-je ?
+Care to be any more specific?;Voulez-vous être plus précis ?
+Change him back this instant!;Rendez-lui sa forme, immédiatement !
+Change the time on the clock?;Changer l'heure sur l'horloge ?
+Change to the Grand Exchange.;Changez pour le Grand Exchange.
+Chosen Commander? She vanish?;Chosen Commander ? Elle a disparu ?
+Clear off! You can't come in!;Dégagez ! Vous ne pouvez pas entrer !
+Congratulations! Here you go.;Félicitations ! Voici.
+Continue through the Barrier?;Continuer à travers la barrière ?
+Could I reclaim some rewards?;Puis-je récupérer des récompenses ?
+Could I take this old pebble?;Puis-je prendre ce vieux caillou ?
+Cried? In your dreams Eluned.;Pleuré ? Dans tes rêves, Eluned.
+Current approval rating: 100%;Taux d'approbation actuel : 100 %
+Darn it! That rock was hot...;Bon sang ! Ce rocher était chaud...
+Defeat the dragon of Crandor.;Battez le dragon de Crandor.
+Did you hear what he shouted?;Avez-vous entendu ce qu'il a crié ?
+Did you turn me into a ghost?;M'avez-vous transformé en fantôme ?
+Discard the dream you set up?;Abandonner le rêve que vous avez créé ?
+Do you have a cabbage for me?;Avez-vous un chou pour moi ?
+Do you have a favourite dish?;Avez-vous un plat préféré ?
+Do you have any more kittens?;Avez-vous d'autres chatons ?
+Do you have anything to sell?;Avez-vous quelque chose à vendre ?
+Do you have something for me?;Avez-vous quelque chose pour moi ?
+Do you know how to spin wool?;Savez-vous filer la laine ?
+Do you know of such a spirit?;Connaissez-vous un tel esprit ?
+Do you know why ghosts exist?;Savez-vous pourquoi les fantômes existent ?
+Do you mind if I have a look?;Cela vous dérange-t-il si je jette un œil ?
+Do you mind if I look around?;Cela vous dérange-t-il si je regarde autour de moi ?
+Do you recognise this thread?;Reconnaissez-vous ce fil ?
+Do you see any other options?;Voyez-vous d'autres options ?
+Do you still want to proceed?;Voulez-vous quand même continuer ?
+Do you want some rope or not?;Voulez-vous de la corde ou pas ?
+Do you want this cape or not?;Voulez-vous cette cape ou pas ?
+Do you wish to fly right now?;Voulez-vous voler maintenant ?
+Do your best to ignore him...;Faites de votre mieux pour l'ignorer...
+Does she have any weaknesses?;A-t-elle des faiblesses ?
+Don't worry, I will find him!;Ne vous inquiétez pas, je le trouverai !
+Don't worry, I'll be careful.;Ne vous inquiétez pas, je ferai attention.
+Don't worry, you can do this!;Ne vous inquiétez pas, vous pouvez le faire !
+Don't worry, you'll find him.;Ne vous inquiétez pas, vous le trouverez.
+Don't you want another quest?;Vous ne voulez pas une autre quête ?
+Dung turns their back on Ash.;Dung tourne le dos à Ash.
+Easy-peasy! I'll get started.;Facile ! Je m'y mets.
+Elena it's me, [PLAYER_NAME].;Elena, c'est moi, [PLAYER_NAME].
+Elena leaves for the meeting.;Elena part pour la réunion.
+Er no reason! Just wondering.;Euh, aucune raison ! Je me demandais, c'est tout.
+Erm, no. I'm all set, thanks.;Euh, non. J'ai tout ce qu'il me faut, merci.
+Erm... so that's a yes, then?;Euh... donc c'est un oui, alors ?
+Err I'd better be off really.;Euh, je ferais mieux d'y aller, en fait.
+Errr...keep up the good work.;Euh... continuez votre bon travail.
+Ever made any cursed voyages?;Avez-vous déjà fait des voyages maudits ?
+Everything make YOU look fat!;Tout VOUS fait paraître gros !
+Everything! Besides, it's 13!;Tout ! Et puis, c'est 13 !
+Excellent! I think I have it!;Excellent ! Je pense que je l'ai !
+Excellent, hand it over then.;Excellent, remettez-le-moi alors.
+Except she's not seaworthy...;Sauf qu'il n'est pas en état de naviguer...
+Except the Captain obviously.;Sauf le Capitaine, évidemment.
+Executed? That's pretty dark.;Exécuté ? C'est plutôt sombre.
+Felix gives you the lost bag.;Felix vous donne le sac perdu.
+Fetch a plaster and ointment.;Allez chercher un pansement et une pommade.
+Find anything, [PLAYER_NAME]?;Vous avez trouvé quelque chose, [PLAYER_NAME] ?
+Fine thank you. And yourself?;Très bien merci. Et vous-même ?
+Fine, wander blindly on then!;Très bien, continuez à errer aveuglément alors !
+Fine. Take the decree and go.;Bien. Prenez le décret et partez.
+Fine. What are you proposing?;Bien. Que proposez-vous ?
+For all other spring platform;Pour toutes les autres plateformes à ressort
+Frogs? What are you on about?;Des grenouilles ? De quoi parlez-vous ?
+From the Island of Obscurity.;De l'Island of Obscurity.
+Go and buy teleport crystals.;Allez acheter des teleport crystals.
+Goblins conquer all of world!;Les gobelins conquièrent le monde entier !
+Gold bar: Really put it down?;Lingot d'or : vraiment le poser ?
+Good day, High Tree Guardian.;Bonjour, High Tree Guardian.
+Good day. What are you doing?;Bonjour. Que faites-vous ?
+Good day. What are you up to?;Bonjour. Qu'est-ce que vous faites ?
+Good thank you, and yourself?;Bien merci, et vous-même ?
+Good! Good! Now we can party!;Bien ! Bien ! Maintenant on peut faire la fête !
+Goodbye. Thanks for the chat.;Au revoir. Merci pour la discussion.
+Gosh! Sorry, please continue.;Mon Dieu ! Désolé, veuillez continuer.
+Got anything strong to drink?;Vous avez quelque chose de fort à boire ?
+Green armour? Are you stupid?;Une armure verte ? Es-tu stupide ?
+Guard, who is this outlander?;Garde, qui est cet étranger ?
+Hang on, what's in it for me?;Attendez, qu'est-ce que j'y gagne ?
+Hang on... did you hear that?;Attendez... vous avez entendu ça ?
+Has he splatted some ratsies?;A-t-il écrasé des petits rats ?
+Have we seen this one before?;Avons-nous déjà vu celui-ci ?
+Have you found our relic yet?;Avez-vous déjà trouvé notre relique ?
+Have you found that book yet?;Avez-vous déjà trouvé ce livre ?
+Have you got any suggestions?;Avez-vous des suggestions ?
+Have you got the anti-poison?;Avez-vous l'antipoison ?
+Have you opened the door yet?;Avez-vous déjà ouvert la porte ?
+Have you seen my poor Fluffs?;Avez-vous vu mon pauvre Fluffs ?
+He is. I told him about Rose.;Il l'est. Je lui ai parlé de Rose.
+He send commander to lead us.;Il envoie un commandant pour nous diriger.
+He's that chicken over there.;C'est ce poulet là-bas.
+Heh heh heh, that you should.;Hé hé hé, vous devriez, en effet.
+Hello again, how is it going?;Bonjour à nouveau, comment ça va ?
+Hello there! Are you alright?;Bonjour ! Est-ce que vous allez bien ?
+Hello there! Can you help me?;Bonjour ! Pouvez-vous m'aider ?
+Hello there. How goes things?;Bonjour. Comment vont les choses ?
+Hello to you too, adventurer.;Bonjour à vous aussi, aventurier.
+Hello! What can I do for you?;Bonjour ! Que puis-je faire pour vous ?
+Hello, human. Can I help you?;Bonjour, humain. Puis-je vous aider ?
+Hello, what's in those boxes?;Bonjour, qu'est-ce qu'il y a dans ces caisses ?
+Hello. Did you find anything?;Bonjour. Avez-vous trouvé quelque chose ?
+Hello. Do you need something?;Bonjour. Avez-vous besoin de quelque chose ?
+Hello. What can I do for you?;Bonjour. Que puis-je faire pour vous ?
+Here, look at my lovely gems.;Tenez, regardez mes jolies pierres précieuses.
+Hewey is dead because of you!;Hewey est mort à cause de vous !
+Hey Carla, how are you doing?;Hé Carla, comment allez-vous ?
+Hey guys! I've got an idea...;Hé, les gars ! J'ai une idée...
+Hey Pete what you doing here?;Hé Pete, qu'est-ce que vous faites ici ?
+Hey, look! I'm a distraction!;Hé, regardez ! Je suis une distraction !
+Hey, you deal with this okay.;Hé, occupez-vous de ça, d'accord.
+Hi there. How can I help you?;Bonjour. Comment puis-je vous aider ?
+Hi, I'm looking for a jinx...;Bonjour, je cherche une malédiction...
+Hi. Now... about this jinx...;Bonjour. Maintenant... à propos de cette malédiction...
+His clothes? How do you mean?;Ses vêtements ? Comment voulez-vous dire ?
+His loyalty? What's going on?;Sa loyauté ? Que se passe-t-il ?
+Hmm, how much are we talking?;Hmm, de combien parlons-nous ?
+Hmm, yep you've got me there.;Hmm, oui, vous m'avez eu là.
+Hmm... I will see about that.;Hmm... je vais voir ça.
+Hmm... It seems to be locked.;Hmm... il semble être verrouillé.
+Hmm... That gives me an idea.;Hmm... cela me donne une idée.
+Hmm... this seems familiar...;Hmm... cela me semble familier...
+Hmm.... What could this mean?;Hmm... qu'est-ce que cela peut signifier ?
+Hmm...this is very irregular.;Hmm... c'est très irrégulier.
+Honestly, kids these days... ;Honnêtement, les jeunes de nos jours...
+Honey, money, woman and wine!;Du miel, de l'argent, une femme et du vin !
+How am I supposed to do that?;Comment suis-je censé faire ça ?
+How are things going up here?;Comment ça se passe, ici ?
+How could this have happened?;Comment cela a-t-il pu arriver ?
+How did Dave come to be evil?;Comment Dave est-il devenu méchant ?
+How did you end up down here?;Comment êtes-vous arrivé ici ?
+How did you end up in a sack?;Comment avez-vous fini dans un sac ?
+How do I find Lady Trahaearn?;Comment puis-je trouver Lady Trahaearn ?
+How do I grow the Yommi tree?;Comment faire pousser l'arbre Yommi ?
+How do you mean 'suspicious'?;Comment voulez-vous dire « suspect » ?
+How do you think I found you?;Comment pensez-vous que je vous ai trouvé ?
+How much did you hear, human?;Qu'avez-vous entendu, humain ?
+How much loot have I claimed?;Combien de butin ai-je réclamé ?
+How'd that work out for them?;Comment ça s'est passé pour eux ?
+Huh... now that is a problem.;Hein... là, c'est un problème.
+Human, we have a job for you.;Humain, nous avons un travail pour vous.
+Hurrah for the frog princess!;Hourra pour la princesse grenouille !
+I agree, it's very important.;Je suis d'accord, c'est très important.
+I already have the seed here.;J'ai déjà la graine ici.
+I am looking for a pineapple.;Je cherche un ananas.
+I am ready for the next exam.;Je suis prêt pour le prochain examen.
+I am. Where's the Councillor?;Oui. Où est le conseiller ?
+I can take you to Paterdomus.;Je peux vous emmener à Paterdomus.
+I didn't get the picture yet.;Je n'ai pas encore eu la photo.
+I do not speak to outlanders.;Je ne parle pas aux étrangers.
+I don't have any of them yet.;Je n'en ai encore aucun.
+I don't have that much money!;Je n'ai pas autant d'argent !
+I don't have that much on me.;Je n'ai pas autant sur moi.
+I don't know what you mean...;Je ne sais pas ce que vous voulez dire...
+I don't need another reminder;Je n'ai pas besoin d'un autre rappel
+I don't sell to outerlanders.;Je ne vends pas aux étrangers.
+I don't take orders from you!;Je ne prends pas d'ordres de vous !
+I don't think that will help.;Je ne pense pas que cela aidera.
+I don't want my eyes anymore!;Je ne veux plus de mes yeux !
+I don't want to travel there.;Je ne veux pas y aller.
+I doubt she'd help willingly.;Je doute qu'elle aide volontiers.
+I dunno. It looks fine to me.;Je ne sais pas. Ça me semble bien.
+I found these old arrowheads.;J'ai trouvé ces vieilles pointes de flèches.
+I found this pretty necklace.;J'ai trouvé ce joli collier.
+I gave the man Daconia rocks.;J'ai donné des pierres Daconia à cet homme.
+I guess that makes two of us.;Je suppose que ça fait deux.
+I have an imprint of the key.;J'ai une empreinte de la clé.
+I have been told that before.;On me l'a déjà dit.
+I have indeed, want to trade?;Oui, en effet. Vous voulez échanger ?
+I have it right here for you.;Je l'ai ici, pour vous.
+I have no idea what you mean.;Je n'ai aucune idée de ce que vous voulez dire.
+I have no idea where that is.;Je n'ai aucune idée d'où c'est.
+I have replaced all the cogs!;J'ai remplacé tous les rouages !
+I have some blue armour here.;J'ai une armure bleue ici.
+I have something fun for you.;J'ai quelque chose d'amusant pour vous.
+I have the orb of protection.;J'ai l'orb of protection.
+I have the things you wanted!;J'ai les choses que vous vouliez !
+I haven't heard of your sort.;Je n'ai pas entendu parler de votre genre.
+I hope that's what he wanted.;J'espère que c'est ce qu'il voulait.
+I just told you, I'm Not Bob.;Je viens de vous le dire, je suis Not Bob.
+I keep tellin you, he's fine!;Je n'arrête pas de vous le dire, il va bien !
+I know how to use the shield!;Je sais comment utiliser le bouclier !
+I know you're here! Come out!;Je sais que vous êtes là ! Sortez !
+I lost the trade agreement...;J'ai perdu l'accord commercial...
+I managed to find a lockpick.;J'ai réussi à trouver un crochet.
+I might - what's the problem?;Je pourrais - quel est le problème ?
+I might just do that, thanks.;Je pourrais bien le faire, merci.
+I might just do that. Thanks!;Je pourrais bien faire ça. Merci !
+I must get back to work, sir.;Je dois retourner au travail, monsieur.
+I must leave you now, sirrah!;Je dois vous quitter maintenant, monsieur !
+I need more Yommi tree seeds.;J'ai besoin de plus de Yommi tree seeds.
+I need to do something first.;Je dois d'abord faire quelque chose.
+I need to service your chest.;Je dois entretenir votre coffre.
+I need to service your chest?;Je dois entretenir votre coffre ?
+I read that book you gave me.;J'ai lu le livre que vous m'avez donné.
+I really don't know any more.;Je n'en sais vraiment pas plus.
+I really need a cooked trout.;J'ai vraiment besoin d'une truite cuite.
+I really need a leather body.;J'ai vraiment besoin d'un leather body.
+I really need an iron dagger.;J'ai vraiment besoin d'une dague en fer.
+I see you already have a net.;Je vois que vous avez déjà un filet.
+I see. So how do I take part?;Je vois. Alors, comment puis-je participer ?
+I see. So, to Cam Torum then?;Je vois. Alors, à Cam Torum ?
+I see. Sorry for my distrust.;Je vois. Désolé pour ma méfiance.
+I see. Well, I'd best be off.;Je vois. Eh bien, je ferais mieux de m'en aller.
+I see. Where should we start?;Je vois. Par où devrions-nous commencer ?
+I think I might have an idea!;Je pense que j'ai peut-être une idée !
+I think I'll leave you alone.;Je pense que je vais vous laisser tranquille.
+I think I'll leave you to it.;Je pense que je vais vous laisser faire.
+I think my ears are bleeding.;Je pense que mes oreilles saignent.
+I think you're seeing double.;Je pense que vous voyez double.
+I thought you wanted to help.;Je pensais que vous vouliez aider.
+I want to collect some items.;Je veux récupérer quelques objets.
+I want to use your whetstone.;Je veux utiliser votre pierre à aiguiser.
+I was just admiring the view.;J'admirais simplement la vue.
+I wasn't after vinegar today.;Je ne cherchais pas de vinaigre aujourd'hui.
+I will meet you there, human.;Je vous retrouverai là-bas, humain.
+I will. Where should I begin?;Je le ferai. Par où dois-je commencer ?
+I wish to return to Rellekka.;Je souhaite retourner à Rellekka.
+I would never desert my lord!;Je n'abandonnerai jamais mon seigneur !
+I would prefer not to, sorry.;Je préférerais ne pas le faire, désolé.
+I'd like a Khali brew please.;Je voudrais une Khali brew, s'il vous plaît.
+I'd like a Khali Brew please.;Je voudrais un Khali Brew, s'il vous plaît.
+I'd like information, please.;Je voudrais des informations, s'il vous plaît.
+I'd like to customise a boat.;Je voudrais personnaliser un bateau.
+I'd like to customise it now.;Je voudrais le personnaliser maintenant.
+I'd like to go to Rimmington.;Je voudrais aller à Rimmington.
+I'd rather become a frog too!;Je préférerais moi aussi devenir une grenouille !
+I'll bet she is!  Wooooooooo!;Je parie qu'elle l'est !  Wooooooooo !
+I'll follow up with her then.;Je la relancerai alors.
+I'll have to think some more.;Il va falloir que je réfléchisse encore.
+I'll head over there at once.;J'y vais immédiatement.
+I'll pray for you little man.;Je prierai pour vous, petit homme.
+I'll see what I can do again.;Je vais encore voir ce que je peux faire.
+I'll take it from here, Gurt.;Je vais m'en occuper à partir d'ici, Gurt.
+I'm going to keep hold of it.;Je vais le garder.
+I'm here to help, you know...;Je suis là pour aider, vous savez...
+I'm here to speak to Movario.;Je suis ici pour parler à Movario.
+I'm just happy to be of help.;Je suis simplement content d'être utile.
+I'm looking for a councillor.;Je cherche un conseiller.
+I'm looking for the Sin Seer.;Je cherche le Sin Seer.
+I'm not falling for that one!;Je ne me laisserai pas avoir !
+I'm not leaving you out here!;Je ne vous laisse pas dehors !
+I'm on the case, no problems.;Je suis sur le dossier, pas de problème.
+I'm open to that, given time.;Je suis ouvert à cela, avec le temps.
+I'm sure I can track it down.;Je suis sûr de pouvoir le retrouver.
+I'm sure we can arrange that.;Je suis sûr que nous pouvons arranger ça.
+I'm yet to discover anything.;Je n'ai encore rien découvert.
+I've breached the stronghold.;J'ai pénétré dans la forteresse.
+I've fixed all the machinery.;J'ai réparé toutes les machines.
+I've got a boss assignment...;J'ai une mission de boss...
+I've got a gas mask though...;Mais j'ai un gas mask...
+I've got some of them with me;J'en ai quelques-uns avec moi
+I've lost the climbing boots.;J'ai perdu les climbing boots.
+I've lost the secret way map.;J'ai perdu la Secret way map.
+I've made a head out of clay.;J'ai fait une tête en argile.
+I've no time for that, sorry.;Je n'ai pas le temps pour ça, désolé.
+I've not really explored yet.;Je n'ai pas encore vraiment exploré.
+I've returned with good news.;Je suis revenu avec de bonnes nouvelles.
+I... I'm fine. What happened?;Je... je vais bien. Que s'est-il passé ?
+Iban's dead, I destroyed him.;Iban est mort, je l'ai détruit.
+If Captain Siad is distracted;Si le capitaine Siad est distrait
+If distracting Sandy succeeds;Si l'on parvient à distraire Sandy
+If his sapling is in the bank;Si son jeune arbre est à la banque
+If player doesn't have a beer;Si le joueur n'a pas de bière
+If the combination is correct;Si la combinaison est correcte
+If the item is Greenman's ale;Si l'objet est une Greenman's ale
+If the nearby guards are dead;Si les gardes à proximité sont morts
+If the plant has the trousers;Si la plante a le pantalon
+If the player chose Ka-Lu-Min;Si le joueur a choisi Ka-Lu-Min
+If the player did see Scorpio;Si le joueur a bien vu Scorpio
+If the player has 18 Crafting;Si le joueur possède 18 Crafting
+If the player has 20 Crafting;Si le joueur possède 20 Crafting
+If the player has 99 Strength;Si le joueur a 99 en Strength
+If the player has a tinderbox;Si le joueur a un briquet
+If the player has an iron bar;Si le joueur a une barre de fer
+If the player has given 20 kg;Si le joueur a donné 20 kg
+If the player has given 32 kg;Si le joueur a donné 32 kg
+If the player has no railings;Si le joueur n'a pas de garde-corps
+If the player has the package;Si le joueur possède le colis
+If the player helped the cult;Si le joueur a aidé la secte
+If the player hits their shot;Si le joueur réussit son tir
+If the player inventory space;Si l'espace d'inventaire du joueur
+If the player is an outlander;Si le joueur est un étranger
+If the player is wearing them;Si le joueur les porte
+If the player lost the amulet;Si le joueur a perdu l'amulette
+If the player lost the parrot;Si le joueur a perdu le perroquet
+If the player lost the potion;Si le joueur a perdu la potion
+If the player lost the thread;Si le joueur a perdu le fil
+If the player lost the treaty;Si le joueur a perdu le traité
+If the reward is a birds nest;Si la récompense est un bird's nest
+Impossible to say I'm afraid.;Impossible à dire, j'en ai peur.
+Indeed it is. Try it and see.;En effet. Essayez pour voir.
+Interesting, let's hear them.;Intéressant, écoutons-les.
+Is Al Zaba Bhasim very tough?;Al Zaba Bhasim est-il très coriace ?
+Is it OK if I use your anvil?;Puis-je utiliser votre enclume ?
+Is someone gonna fix it then?;Est-ce que quelqu'un va le réparer, alors ?
+Is that all? It will be easy!;C'est tout ? Ce sera facile !
+Is there any way you could...;Y a-t-il un moyen pour que vous puissiez...
+Is there no way we can check?;N'y a-t-il aucun moyen de vérifier ?
+Is your party ready to fight?;Votre groupe est-il prêt à se battre ?
+It appears we have a visitor!;Il semble que nous ayons un visiteur !
+It can be mined in Lovakengj.;Il peut être extrait à Lovakengj.
+It can't be that hard can it?;Ça ne peut pas être si difficile, n'est-ce pas ?
+It dark. Very dark. And cold.;Il fait noir. Très noir. Et froid.
+It shouldn't be, don't worry.;Cela ne devrait pas être le cas, ne vous inquiétez pas.
+It sounds like you need help.;On dirait que vous avez besoin d'aide.
+It was worth a try. Anyway...;Cela valait la peine d'essayer. Bref...
+It's a lovely little country.;C'est un charmant petit pays.
+It's an easy mistake to make!;C'est une erreur facile à commettre !
+It's brought it! On your way.;Il l'a apporté ! En route.
+It's just me, no one special.;Ce n'est que moi, personne de spécial.
+It's more of a boat really...;C'est plutôt un bateau, en fait...
+It's not a wall! It's a rock!;Ce n'est pas un mur ! C'est un rocher !
+It's okay, the demon is dead!;C'est bon, le démon est mort !
+It's pronounced 'Marchbanks'!;Ça se prononce « Marchbanks » !
+It's quite a sight to behold.;C'est tout un spectacle.
+Jamila shows you a gold ring.;Jamila vous montre une bague en or.
+Join an unofficial tournament;Rejoignez un tournoi non officiel
+Jovkai! What's going on here?;Jovkai ! Que se passe-t-il ici ?
+Just passing through, thanks.;Juste de passage, merci.
+King Nardone, I need to talk!;King Nardone, j'ai besoin de vous parler !
+King Narnode, I need to talk!;King Narnode, j'ai besoin de vous parler !
+Kovac drink from waterfall...;Kovac boit à la cascade...
+Leather is rather weak stuff.;Le cuir est une matière plutôt fragile.
+Leave it to me, I'll find it.;Laissez-moi faire, je le trouverai.
+Let me drink my tea in peace.;Laissez-moi boire mon thé en paix.
+Let me look at the book then.;Laissez-moi regarder le livre, alors.
+Let's talk about my training.;Parlons de mon entraînement.
+Let's talk about the weapons.;Parlons des armes.
+look like we put thing on it.;on dirait qu'on a mis quelque chose dessus.
+Looks like I'm on my own now.;On dirait que je suis seul maintenant.
+Make them I did, with magics.;Je les ai fabriqués, avec de la magie.
+May I claim my tokens please?;Puis-je réclamer mes jetons, s'il vous plaît ?
+Maybe I should let him sleep.;Peut-être que je devrais le laisser dormir.
+Maybe I should talk to him...;Peut-être que je devrais lui parler...
+Maybe you could join my crew?;Peut-être pourriez-vous rejoindre mon équipage ?
+Men! Kill this filthy vermin.;Hommes ! Tuez cette sale vermine.
+mirrors to find the diamonds.;miroirs pour trouver les diamants.
+Mmm, mmm... that's delicious.;Mmm, mmm... c'est délicieux.
+More studying for you my boy.;Plus d'études pour vous, mon garçon.
+Musa Point cocktail delivery.;Livraison de cocktails de Musa Point.
+My name is Regath, traveller.;Je m'appelle Regath, voyageur.
+Nailed shut and waterproofed?;Cloué et imperméabilisé ?
+Never mind. Have another one.;Peu importe. Prenez-en un autre.
+No sounds of a struggle then?;Pas de bruit de lutte, alors ?
+No way am I agreeing to that.;Il n'est pas question que j'accepte ça.
+No way am I paying that much.;Il n'est pas question que je paie autant.
+No way, that's too expensive!;Pas question, c'est trop cher !
+No, but thanks for your time.;Non, mais merci pour votre temps.
+No, but we have our theories.;Non, mais nous avons nos théories.
+No, Davey, this is about YOU!;Non, Davey, il s'agit de VOUS !
+No, I can stand here all day.;Non, je peux rester ici toute la journée.
+No, I don't know that either.;Non, je ne le sais pas non plus.
+No, I don't want Strength XP.;Non, je ne veux pas d'XP en Strength.
+No, I meant treasures for ME.;Non, je voulais dire des trésors pour MOI.
+No, I'll keep my Blood shard.;Non, je garde mon Blood shard.
+No, I'm a bit claustrophobic.;Non, je suis un peu claustrophobe.
+No, I'm not ready to do that.;Non, je ne suis pas prêt à faire ça.
+No, just take it to the bank.;Non, apportez-le simplement à la banque.
+No, keep the existing layout.;Non, conservez la disposition existante.
+No, the crate isn't full yet.;Non, la caisse n'est pas encore pleine.
+No. I can stand here all day.;Non, je peux rester ici toute la journée.
+No... I just... misplaced it.;Non... je l'ai juste... égaré.
+No....no...what have I done!?;Non... non... qu'est-ce que j'ai fait !?
+Noooo! How could you beat me?;Nooon ! Comment avez-vous pu me battre ?
+Not now little one, I'm busy.;Pas maintenant, petit, je suis occupé.
+Not quite what I had in mind.;Pas tout à fait ce que j'avais en tête.
+Not right now, [PLAYER_NAME].;Pas pour le moment, [PLAYER_NAME].
+Not very well to be honest...;Pas très bien, pour être honnête...
+Not yet. I'll go and prepare.;Pas encore. Je vais aller me préparer.
+Not yet. I'll go and see him.;Pas encore. Je vais aller le voir.
+Nothing at all! So, shall we?;Rien du tout ! Alors, on y va ?
+Nothing at the moment thanks.;Rien pour le moment, merci.
+Nothing's worse than a troll.;Rien n'est pire qu'un troll.
+Nothing, I just came to chat.;Rien, je suis juste venu discuter.
+Nothing, I will be on my way.;Rien, je vais partir.
+Nothing. I'm just being nosy.;Rien. Je suis juste curieux.
+Now we're doing it his way...;Maintenant, on le fait à sa façon...
+Now why would you think that?;Pourquoi donc penseriez-vous cela ?
+Now, can I get you something?;Puis-je vous apporter quelque chose ?
+Now, Cyrisus. Please tell me.;Maintenant, Cyrisus. Dites-moi, je vous prie.
+Now, just give me a moment...;Maintenant, laissez-moi un instant...
+Now, was there anything more?;Maintenant, y avait-il autre chose ?
+Nuffin' interesting happened.;Rien d'intéressant ne s'est passé.
+O-oh, he seems cheesed off...;O-oh, il a l'air agacé...
+Off you go then, break a leg!;Allez-y, bonne chance !
+Oh dear... This is a problem.;Oh là là... C'est un problème.
+Oh I'm going to enjoy this...;Oh, je vais savourer ce moment...
+Oh ignore him, he's clueless.;Oh, ignorez-le, il n'y comprend rien.
+Oh ok. Didn't want it anyway!;Oh d'accord. Je n'en voulais pas de toute façon !
+Oh really? Watch and learn...;Oh vraiment ? Regardez et apprenez...
+Oh well. Thanks for the help.;Tant pis. Merci pour l'aide.
+Oh yeah, how didn't I notice.;Oh ouais, comment ai-je pu ne pas le remarquer ?
+Oh yes, I'd better go to him.;Oh oui, je ferais mieux d'aller le voir.
+Oh, but why? I could pay you!;Oh, mais pourquoi ? Je pourrais vous payer !
+Oh, hello again. How are you?;Oh, rebonjour. Comment allez-vous ?
+Oh, I hadn't noticed I was...;Oh, je n'avais pas remarqué que j'étais...
+Oh, it has wonderful weather.;Oh, il fait un temps magnifique.
+Oh, you know about that then?;Oh, vous êtes au courant, alors ?
+Oh. Please take it to Glough!;Oh. S'il vous plaît, apportez-le à Glough !
+Oh... I'm sorry to hear that.;Oh... je suis désolé d'entendre ça.
+Oh... uhm... no. It's for me?;Oh... euh... non. C'est pour moi ?
+Oh... well, why are you here?;Oh... eh bien, pourquoi êtes-vous ici ?
+Ohhh great! A message....wow!;Ohhh super ! Un message... wow !
+Oi! I need another lens, boy.;Hé ! J'ai besoin d'un autre objectif, mon garçon.
+Ok, I'll go and see him then.;Ok, je vais aller le voir, alors.
+OK, I'll see what I can find.;OK, je vais voir ce que je peux trouver.
+Ok, Ok, I can understand you!;Ok, ok, je peux vous comprendre !
+Okay, can I have them then...;D'accord, puis-je les avoir, alors...
+Okay, I'll see what I can do.;D'accord, je vais voir ce que je peux faire.
+Okay, tell me about the news.;D'accord, parlez-moi des nouvelles.
+Okay, thank you for the help.;D'accord, merci pour l'aide.
+Okay, thanks for the warning.;D'accord, merci pour l'avertissement.
+Perhaps I can repair the axe?;Peut-être puis-je réparer la hache ?
+Perhaps it unlocks something.;Peut-être que cela débloque quelque chose.
+Persten hands you the amulet.;Persten vous tend l'amulette.
+Pin settings interface opens.;L'interface des paramètres du PIN s'ouvre.
+PIN settings interface opens.;L'interface des paramètres du PIN s'ouvre.
+Please specify a search term.;Veuillez spécifier un terme de recherche.
+Please, sir, can you help me.;S'il vous plaît, monsieur, pouvez-vous m'aider ?
+Port Piscarilius tern bounty.;Prime à la sterne de Port Piscarilius.
+Pour it on the Doors of Dinh.;Versez-le sur les Doors of Dinh.
+Pour the poison into the pot?;Verser le poison dans le pot ?
+Quick! Get to the party room!;Vite ! Rendez-vous à la salle des fêtes !
+Really? He didn't mention it.;Vraiment ? Il n'en a pas parlé.
+Really? Is now the best time?;Vraiment ? Est-ce le meilleur moment ?
+Really? That is amazing news.;Vraiment ? C'est une nouvelle incroyable.
+Really? What happened to him?;Vraiment ? Que lui est-il arrivé ?
+Release your Tecu Salamander?;Relâcher votre Tecu Salamander ?
+Release! Thank you stranger..;Relâchez ! Merci, étranger..
+Remove the statue's right arm;Retirez le bras droit de la statue
+Remove the statue's right leg;Retirez la jambe droite de la statue
+Remove your default teleport?;Supprimer votre téléportation par défaut ?
+Resign and leave the Theatre.;Démissionnez et quittez le Théâtre.
+Respect the souls, traveller.;Respectez les âmes, voyageur.
+Right, just give me a moment.;Bon, laissez-moi un instant.
+Right, over to you Baxtorian.;Bon, à vous, Baxtorian.
+Right, that's him dealt with.;Bon, celui-là est réglé.
+Right. Kill it. Simple. Okay.;Bon. Tuez-le. Simple. D'accord.
+Right...okay...if you insist.;Bon... d'accord... si vous insistez.
+River spirits, what are they?;Les esprits des rivières, qu'est-ce que c'est ?
+Rose. What do we do with her?;Rose. Que fait-on d'elle ?
+Sedridor hands you a package.;Sedridor vous remet un colis.
+Select a port task to cancel.;Sélectionnez une tâche de port à annuler.
+She say she Chosen Commander!;Elle dit qu'elle est la Chosen Commander !
+She'll always find something.;Elle trouvera toujours quelque chose.
+Should I not be in Al Kharid?;Ne devrais-je pas être à Al Kharid ?
+Sir! Can we do some training?;Monsieur ! Pouvons-nous nous entraîner ?
+So how come you are so agile?;Alors, comment se fait-il que vous soyez si agile ?
+So how's the poisoning going?;Alors, comment se passe l'empoisonnement ?
+So I can't sell you one then!;Je ne peux donc pas vous en vendre un, alors !
+So mine the fallen guardians?;Alors, on mine les gardiens déchus ?
+So Not Bob, why are you here?;Alors, Not Bob, pourquoi êtes-vous ici ?
+So this is the Mother Mallum?;Alors, c'est Mother Mallum ?
+So what are you selling then?;Alors, que vendez-vous ?
+So what do we do with it now?;Alors, qu'est-ce qu'on en fait maintenant ?
+So what do we need to do now?;Alors, que devons-nous faire maintenant ?
+So what do you need me to do?;Alors, que dois-je faire ?
+So what do you say? Partners?;Alors, qu'en dites-vous ? Partenaires ?
+So what do you want me to do?;Alors, que voulez-vous que je fasse ?
+So where would I get a staff?;Alors, où puis-je trouver un bâton ?
+So who's word would you take?;À la parole de qui vous fieriez-vous ?
+So you can't help the Colony?;Donc vous ne pouvez pas aider la Colonie ?
+So you know where he is then?;Alors, vous savez où il est ?
+So you will help me find him?;Alors, vous m'aiderez à le retrouver ?
+SO! I've found you, YOU JINX!;AH ! Je t'ai trouvé, ESPÈCE DE POISSE !
+So, all ready to take a dive?;Alors, prêts à plonger ?
+So, how's your mission going?;Alors, comment se passe votre mission ?
+So, let me get this straight.;Alors, laissez-moi bien comprendre.
+So, what can I help you with?;Alors, en quoi puis-je vous aider ?
+So, you're doing laundry, eh?;Alors, vous faites la lessive, hein ?
+So... how are you holding up?;Alors... comment allez-vous ?
+So... what do you need doing?;Alors... que faut-il faire ?
+So... you mentioned a reward?;Alors... vous avez parlé d'une récompense ?
+Sold to the vyre at the back!;Vendu au vyre du fond !
+Some kind of local specialty.;Une sorte de spécialité locale.
+Someone's having a big party!;Quelqu'un organise une grande fête !
+Sorry, I don't have the time.;Désolé, je n'ai pas le temps.
+Sorry, I don't have time now.;Désolé, je n'ai pas le temps maintenant.
+Sorry, I don't want anything.;Désolé, je ne veux rien.
+Sorry, that's too much money.;Désolé, c'est trop cher.
+Sorry. It's my job, you know?;Désolé. C'est mon travail, vous savez ?
+Spare us what? Your betrayal?;Nous épargner quoi ? Votre trahison ?
+Speak about the Wanted! Quest;Parler de la quête Wanted !
+Start the Demon Slayer quest?;Commencer la quête Demon Slayer ?
+Start the Dream Mentor quest?;Commencer la quête Dream Mentor ?
+Start the Dwarf Cannon quest?;Commencer la quête Dwarf Cannon ?
+Start the Eagles' Peak quest?;Commencer la quête Eagles' Peak ?
+Start the Family Crest quest?;Commencer la quête Family Crest ?
+Start the Haunted Mine quest?;Commencer la quête Haunted Mine ?
+Start The Ides of Milk quest?;Commencer la quête The Ides of Milk ?
+Start the Prying Times quest?;Commencer la quête Prying Times ?
+Start the Roving Elves quest?;Commencer la quête Roving Elves ?
+Start the Sheep Herder quest?;Commencer la quête Sheep Herder ?
+Start The Tourist Trap quest?;Commencer la quête The Tourist Trap ?
+Start The Tribal Totem quest?;Commencer la quête The Tribal Totem ?
+Start the Tribal Totem quest?;Commencer la quête Tribal Totem ?
+Stay and collect the rewards.;Restez et récupérez les récompenses.
+Still looking at that statue?;Vous regardez toujours cette statue ?
+STOP! Please... spare my son.;ARRÊTEZ ! S'il vous plaît... épargnez mon fils.
+Stradius! What if it's blood?;Stradius ! Et si c'était du sang ?
+Sure thing, what do you need?;Bien sûr, de quoi avez-vous besoin ?
+Sure, I like exploring mazes.;Bien sûr, j'aime explorer les labyrinthes.
+Swap it for the human emblem.;Échangez-le contre l'emblème humain.
+Take a look at this talisman.;Jetez un œil à ce talisman.
+Take a piece of pure essence.;Prenez un morceau de pure essence.
+Take another medium contract.;Prenez un autre contrat moyen.
+Talk about Monkey Madness II.;Parlez de Monkey Madness II.
+Talk about the dragon threat.;Parlez de la menace des dragons.
+Te Davy-Jones locker with ye!;Que le casier de Davy Jones t'emporte !
+Teleport into the wilderness?;Se téléporter dans la Wilderness ?
+Tell me a bit about yourself.;Parlez-moi un peu de vous.
+Tell me about different fish.;Parlez-moi de différents poissons.
+Tell me about normal leather.;Parlez-moi du cuir normal.
+Tell me about smelting again.;Parlez-moi encore de la fonte.
+Tell me about Smithing again.;Parlez-moi encore de Smithing.
+Tell me about the Final Dawn.;Parlez-moi de Final Dawn.
+Tell me about the Menaphites.;Parlez-moi des Menaphites.
+Tell me about the Wilderness.;Parlez-moi de la Wilderness.
+Tell me about the Wintertodt.;Parlez-moi du Wintertodt.
+Tell me where King Arthur is.;Dites-moi où se trouve King Arthur.
+Tell you what. I'll help you!;Je vais vous dire une chose. Je vais vous aider !
+Temple Knights? Who are they?;Des chevaliers du Temple ? Qui sont-ils ?
+Thakkrad, which tasks remain?;Thakkrad, quelles tâches restent à faire ?
+Thank you! I chose it myself!;Merci ! Je l'ai choisi moi-même !
+Thank you, I'll be on my way.;Merci, je vais partir.
+Thank you, I'm very honoured.;Merci, je suis très honoré.
+Thank you. I'd better go now.;Merci. Je ferais mieux d'y aller maintenant.
+Thank you. I'm very honoured.;Merci. Je suis très honoré.
+Thanks a lot, I'll get going.;Merci beaucoup, je vais y aller.
+Thanks for your help, Horace!;Merci pour votre aide, Horace !
+Thanks for your help, Regath!;Merci pour votre aide, Regath !
+Thanks for your time, Bardur.;Merci pour votre temps, Bardur.
+Thanks, I'll bear it in mind.;Merci, j'en tiendrai compte.
+Thanks, that was informative.;Merci, c'était instructif.
+That approach works, does it?;Cette approche fonctionne, n'est-ce pas ?
+That doesn't sound very evil?;Cela ne semble pas très méchant ?
+That one of the commandments.;C'est l'un des commandements.
+That seems about right to me.;Cela me semble juste.
+That should not be a problem.;Cela ne devrait pas poser de problème.
+That sounds like a good idea.;Cela semble être une bonne idée.
+That sounds pretty dangerous.;Cela semble assez dangereux.
+That was lovely. I'm touched!;C'était charmant. Je suis touché !
+That was one of its babies...;C'était l'un de ses bébés...
+That wasn't so bad. Now what?;Ce n'était pas si mal. Et maintenant ?
+That would help to be honest.;Cela aiderait, pour être honnête.
+That'll be five coins please.;Cela fera cinq pièces, s'il vous plaît.
+That's all I know, I promise!;C'est tout ce que je sais, promis !
+That's an interesting statue.;C'est une statue intéressante.
+That's exactly what I said...;C'est exactement ce que j'ai dit...
+That's for you to figure out.;C'est à vous de comprendre.
+That's not very enterprising.;Ce n'est pas très entreprenant.
+That's ok, I'll use my shirt.;C'est bon, je vais utiliser ma chemise.
+That's one way of putting it.;C'est une façon de le dire.
+That's reassuring. Thank you.;C'est rassurant. Merci.
+That's right, and you are...?;C'est vrai, et vous êtes... ?
+That's right. Go right ahead.;C'est exact. Allez-y.
+That's right. There were six.;C'est exact. Il y en avait six.
+That's right. Why do you ask?;C'est exact. Pourquoi demandez-vous ?
+That's Scorpio, the scorpion.;C'est Scorpio, le scorpion.
+That's the boat all finished.;Voilà le bateau terminé.
+That's the second one gone...;C'est le deuxième qui disparaît...
+The bell rang with a tolling,;La cloche sonna d'un glas,
+The Black Guard, what's that?;La Garde Noire, qu'est-ce que c'est ?
+The Black Guard? What's that?;La Garde Noire ? Qu'est-ce que c'est ?
+The crate is full of bananas.;La caisse est pleine de bananes.
+The decision is already made.;La décision est déjà prise.
+The demon must be defeated...;Le démon doit être vaincu...
+The head of the god Icthlarin;La tête du dieu Icthlarin
+The humans are not attacking!;Les humains n'attaquent pas !
+The Imcando dwarves, you say?;Les nains Imcando, dites-vous ?
+The Kendal attacks the player;Le Kendal attaque le joueur
+The lesser gods? It can't be!;Les dieux inférieurs ? Ce n'est pas possible !
+The local gives you [reward].;L'habitant vous donne [reward].
+The lost arts? What are they?;Les arts perdus ? Quels sont-ils ?
+The meadow is looking lovely!;La prairie a l'air magnifique !
+The others leave the meeting.;Les autres quittent la réunion.
+The player enters Ah Za Rhoon;Le joueur entre dans Ah Za Rhoon
+The player receives blue dye.;Le joueur reçoit du colorant bleu.
+The powers of an icyene, yes.;Les pouvoirs d'un icyene, oui.
+The princess looks pleased...;La princesse a l'air contente...
+The Sphinx gives you a token.;Le Sphinx vous donne un jeton.
+The spoils of wars are grand.;Les butins de guerre sont grands.
+The voyage is clearly cursed!;Le voyage est clairement maudit !
+The Wise Old Man collapses...;Le Wise Old Man s'effondre...
+The Wise Old Man teleports in;Le Wise Old Man se téléporte.
+The work must be completed...;Le travail doit être achevé...
+Then Big High War God return!;Alors Big High War God revient !
+Then I'll have another drink!;Alors, je prendrai un autre verre !
+Then why haven't you used it?;Alors pourquoi ne l'avez-vous pas utilisé ?
+Then why not destroy the map?;Alors pourquoi ne pas détruire la carte ?
+There, there, could be worse!;Là, là, ça pourrait être pire !
+They came to us. Two of them.;Ils sont venus vers nous. Deux d'entre eux.
+They caused the plagues? Why?;Ils ont causé les épidémies ? Pourquoi ?
+They're not my Slayer target.;Ce n'est pas ma cible de Slayer.
+Third question. True or false;Troisième question. Vrai ou faux
+This court is now in session.;Le tribunal siège maintenant.
+This door is securely locked.;Cette porte est bien verrouillée.
+This is Daldar, your majesty.;Voici Daldar, votre majesté.
+This is Darlah, your majesty.;Voici Darlah, votre majesté.
+This is Denlak, your majesty.;Voici Denlak, votre majesté.
+This is for Smokwut, not you.;C'est pour Smokwut, pas pour vous.
+This seems like a bad idea...;Cela semble être une mauvaise idée...
+This will consume the scroll.;Cela consumera le parchemin.
+This... This is VERY strange!;C'est... C'est TRÈS étrange !
+Through the power of alchemy.;Grâce au pouvoir de l'alchimie.
+Tiny human brave. Dad squish!;Petit humain courageux. Papa écrase !
+To be honest I'm wasted here.;Pour être honnête, je perds mon temps ici.
+To each their own, I suppose.;À chacun son truc, je suppose.
+Trip hammer power by water...;La puissance du marteau-pilon par l'eau...
+Ugh! A leg? That's revolting!;Pouah ! Une jambe ? C'est révoltant !
+Uh... I'll take that as a no.;Euh... je prends ça comme un non.
+Uh... No, everything is fine.;Euh... Non, tout va bien.
+Uh...greetings [PLAYER_NAME]!;Euh... salutations [PLAYER_NAME] !
+Umm... it's for personal use?;Euh... c'est pour un usage personnel ?
+Undercover? What do you mean?;En infiltration ? Que voulez-vous dire ?
+Use mould jig behind you...  ;Utilisez le mould jig derrière vous...
+V sailed his mighty longship,;V a navigué sur son puissant drakkar,
+Veliaf told me about Ivandis.;Veliaf m'a parlé d'Ivandis.
+Very fair, I'll buy that rod!;Très juste, je vais acheter cette canne !
+Very well. Good luck, slayer.;Très bien. Bonne chance, slayer.
+Very well. One moment please.;Très bien. Un instant, s'il vous plaît.
+Wait a second... He built it?;Attendez une seconde... Il l'a construit ?
+Wait! Did you hear something?;Attendez ! Vous avez entendu quelque chose ?
+Wait! If you help me, then...;Attendez ! Si vous m'aidez, alors...
+We meet again, [PLAYER_NAME]!;Nous nous retrouvons, [PLAYER_NAME] !
+We naturally mighty warriors.;Nous sommes naturellement de puissants guerriers.
+We strive to become the best.;Nous nous efforçons de devenir les meilleurs.
+We will be here once you are.;Nous serons là quand vous le serez.
+We'll wait for you to return.;Nous attendrons votre retour.
+Well Done! The next number is;Bien joué ! Le numéro suivant est
+Well hang on just a moment...;Eh bien, attendez un instant...
+Well I have one here for you.;Eh bien, j'en ai un ici pour vous.
+Well I hope you find it soon.;Eh bien, j'espère que vous le trouverez bientôt.
+Well that was... interesting.;Eh bien, c'était... intéressant.
+Well this is... unexpected...;Eh bien, c'est... inattendu...
+Well we craft them of course.;Eh bien, nous les fabriquons bien sûr.
+Well what are you doing here?;Eh bien, que faites-vous ici ?
+Well you can't let them in...;Eh bien, vous ne pouvez pas les laisser entrer...
+Well, best of luck with that.;Eh bien, bonne chance avec ça.
+Well, I wouldn't count on it.;Eh bien, je ne compterais pas là-dessus.
+Well, I'll see what I can do.;Eh bien, je vais voir ce que je peux faire.
+Well, it certainly will help!;Eh bien, cela aidera certainement !
+Well, that just sounds swell!;Eh bien, ça a l'air génial !
+Well, that was interesting...;Eh bien, c'était intéressant...
+Well, that would be why then.;Eh bien, voilà pourquoi, alors.
+Well, this is a waking sleep.;Eh bien, c'est un sommeil éveillé.
+Well,I don't really know yet.;Eh bien, je ne sais pas vraiment encore.
+Well.... bits might drop off.;Eh bien... des morceaux pourraient tomber.
+Were you just toying with me?;Vous vous moquiez juste de moi ?
+Were you sent into exile too?;Avez-vous également été envoyé en exil ?
+What am I supposed to do now?;Que suis-je censé faire maintenant ?
+What are more advanced clues?;Quels sont les indices plus avancés ?
+What are the Tears of Guthix?;Que sont les Tears of Guthix ?
+What are you camped here for?;Pourquoi campez-vous ici ?
+What are you doing back here?;Que faites-vous de retour ici ?
+What are you doing down here?;Que faites-vous ici en bas ?
+What are you going to do now?;Qu'est-ce que vous allez faire maintenant ?
+What can I do for you anyway?;Que puis-je faire pour vous de toute façon ?
+What can I do for you, Bwana?;Que puis-je faire pour vous, Bwana ?
+What can I do for you, human?;Que puis-je faire pour vous, humain ?
+What did I do with all of it?;Qu'est-ce que j'ai fait de tout ça ?
+What did you say I should do?;Qu'est-ce que vous avez dit que je devrais faire ?
+What do you keep in this box?;Que gardez-vous dans cette boîte ?
+What do you know of our kind?;Que savez-vous de notre espèce ?
+What do you make of all this?;Que pensez-vous de tout cela ?
+What do you need us for then?;Pourquoi avez-vous besoin de nous alors ?
+What do you want outerlander?;Que voulez-vous, étranger ?
+What do you want, adventurer?;Que voulez-vous, aventurier ?
+What do you want, cursed one?;Que voulez-vous, maudit ?
+What do you want, little man?;Que voulez-vous, petit homme ?
+What does the icosahedron do?;À quoi sert l'icosaèdre ?
+What is it you wish to learn?;Qu'est-ce que vous souhaitez apprendre ?
+What is that noticeboard for?;À quoi sert ce panneau d'affichage ?
+What is the Chosen Commander?;Qu'est-ce que le Chosen Commander ?
+What it was, infact, was a...;Ce que c'était, en fait, c'était un...
+What monsters should I fight?;Quels monstres dois-je combattre ?
+What other choice do we have?;Quel autre choix avons-nous ?
+What seems to be the problem?;Quel semble être le problème ?
+What should I be doing again?;Que dois-je faire, déjà ?
+What was dat you said to him?;Qu'est-ce que vous lui avez dit ?
+What were you thinking about?;À quoi pensiez-vous ?
+What will you do with it all?;Que ferez-vous de tout cela ?
+What would you like me to do?;Que voudriez-vous que je fasse ?
+What would you like to craft?;Qu'aimeriez-vous fabriquer ?
+What would you like to trade?;Que souhaiteriez-vous échanger ?
+What! Can't you see I'm busy?;Quoi ! Vous ne voyez pas que je suis occupé ?
+What's all this really about?;De quoi s'agit-il réellement ?
+What's going on in Morytania?;Que se passe-t-il en Morytania ?
+What's going on in this city?;Que se passe-t-il dans cette ville ?
+What's happening around here?;Que se passe-t-il par ici ?
+What's it got to do with you?;Qu'est-ce que ça a à voir avec vous ?
+What's it like being a ghost?;Qu'est-ce que ça fait d'être un fantôme ?
+What's my current commission?;Quelle est ma commission actuelle ?
+What's so funny, [Sir/Madam]?;Qu'y a-t-il de si drôle, [Sir/Madam] ?
+What's that supposed to mean?;Qu'est-ce que ça veut dire ?
+What's that? The giant light?;Qu'est-ce que c'est ? La lumière géante ?
+What's the name of the fruit?;Quel est le nom du fruit ?
+What's wrong, [darling/dear]?;Qu'est-ce qui ne va pas, [darling/dear] ?
+What's your latest plan then?;Alors, quel est votre dernier plan ?
+What? Can't you see I'm busy?;Quoi ? Vous ne voyez pas que je suis occupé ?
+What? No! These are my robes!;Quoi ? Non ! Ce sont mes robes !
+When given the correct answer;Lorsque la bonne réponse est donnée
+Where am I meant to be going?;Où suis-je censé aller ?
+Where and what should I fish?;Où et quoi pêcher ?
+Where are that darn key?[sic];Où est cette foutue clé ?[sic]
+Where can I find Silverlight?;Où puis-je trouver Silverlight ?
+Where can I find Sir Galahad?;Où puis-je trouver Sir Galahad ?
+Where can I find this Laheeb?;Où puis-je trouver ce Laheeb ?
+Where can I get one of those?;Où puis-je en obtenir un ?
+Where can I get some of that?;Où puis-je en obtenir un peu ?
+Where is Thalzar's map piece?;Où est le morceau de carte de Thalzar ?
+Where should I start looking?;Par où dois-je commencer à chercher ?
+Which is why it falls to you.;C'est pourquoi cela vous incombe.
+Which role do you wish to be?;Quel rôle souhaitez-vous jouer ?
+Which would you like to fill?;Lequel souhaiteriez-vous remplir ?
+Which would you like to take?;Lequel aimeriez-vous prendre ?
+Which would you like to view?;Lequel souhaiteriez-vous voir ?
+Who are the knights with her?;Qui sont les chevaliers qui l'accompagnent ?
+Who exactly is this Filliman?;Qui est exactement ce Filliman ?
+Who makes these clothes then?;Alors, qui fabrique ces vêtements ?
+Who were they fighting again?;Contre qui combattaient-ils, déjà ?
+Who, or what, are you anyway?;Qui, ou quoi, êtes-vous de toute façon ?
+Why are all these souls here?;Pourquoi toutes ces âmes sont-elles ici ?
+Why do you hate Lord Arceuus?;Pourquoi détestez-vous Lord Arceuus ?
+Why do you hate them so much?;Pourquoi les détestez-vous autant ?
+Why do you hate your brother?;Pourquoi détestez-vous votre frère ?
+Why do you want Dessous dead?;Pourquoi voulez-vous la mort de Dessous ?
+Why hello, how are you today?;Eh bien, bonjour, comment allez-vous aujourd'hui ?
+Why were they punished again?;Pourquoi ont-ils été punis de nouveau ?
+Why, I'm Dondakan, of course!;Eh bien, je suis Dondakan, bien sûr !
+Why? did they not please you?;Pourquoi ? Ne vous ont-ils pas plu ?
+Why? What was life like here?;Pourquoi ? Comment était la vie ici ?
+Will do, mister. Goodbye now.;Entendu, monsieur. Au revoir.
+Will that damage the imprint?;Est-ce que cela endommagera l'empreinte ?
+With the aid of 5 fire runes.;À l'aide de 5 runes de feu.
+Wonderful! Let's have a look.;Merveilleux ! Jetons un coup d'œil.
+Would you like to buy my fur?;Voulez-vous acheter ma fourrure ?
+Wow, that looks pretty heavy.;Wow, ça a l'air assez lourd.
+Ye tried to trick old Donnie!;Vous avez essayé de tromper le vieux Donnie !
+Yeah, it must be very useful.;Ouais, ça doit être très utile.
+Yep, here's your chompy Bird!;Ouais, voici votre Chompy Bird !
+Yes you are and that's final!;Oui, vous l'êtes, et c'est définitif !
+Yes! I've found another note.;Oui ! J'ai trouvé une autre note.
+Yes! Long live the Blue Opal!;Oui ! Vive la Blue Opal !
+Yes! Now get out of my sight!;Oui ! Maintenant, hors de ma vue !
+Yes, and don't warn me again.;Oui, et ne me prévenez plus.
+Yes, bank all ensouled heads.;Oui, mettez tous les ensouled heads en banque.
+Yes, but what about our deal?;Oui, mais qu'en est-il de notre accord ?
+Yes, I am here for the stuff.;Oui, je suis là pour les choses.
+Yes, I know how to spin wool.;Oui, je sais filer la laine.
+Yes, okay. I'll let her know.;Oui, d'accord. Je lui ferai savoir.
+Yes, she is safe at home now.;Oui, elle est en sécurité à la maison maintenant.
+Yes, that's right. The giant.;Oui, c'est vrai. Le géant.
+Yes, the cure. Is it working?;Oui, le remède. Est-ce que ça marche ?
+Yes. I will do as I promised.;Oui. Je ferai ce que j'ai promis.
+You already have a tinderbox.;Vous possédez déjà un briquet.
+You and My Arm sail to Weiss.;Vous et My Arm naviguez vers Weiss.
+You certainly are determined!;Vous êtes certainement déterminé !
+You certainly took your time.;Vous avez certainement pris votre temps.
+You climb down into the cave.;Vous descendez dans la grotte.
+You climb down into the hole.;Vous descendez dans le trou.
+You could try and climb down.;Vous pourriez essayer de descendre.
+You do not have enough nails.;Vous n'avez pas assez de clous.
+You don't even know her name!;Vous ne connaissez même pas son nom !
+You don't know what to write.;Vous ne savez pas quoi écrire.
+You fail to grab the feather.;Vous ne parvenez pas à attraper la plume.
+You feel your eyes closing...;Vous sentez vos yeux se fermer...
+You find nothing useful here.;Vous ne trouvez rien d'utile ici.
+You find the letter you lost.;Vous retrouvez la lettre que vous avez perdue.
+You get a portrait of Sithik.;Vous obtenez un portrait de Sithik.
+You give a beer to Dr Harlow.;Vous donnez une bière au Dr Harlow.
+You give Harold his winnings.;Vous donnez à Harold ses gains.
+You give the armour to Ceril.;Vous donnez l'armure à Ceril.
+You got beaten up by a troll!;Vous vous êtes fait tabasser par un troll !
+You have got to be kidding...;Vous plaisantez...
+You have no yak-hide to cure.;Vous n'avez aucune yak-hide à tanner.
+You have to have a favourite.;Il faut bien avoir un favori.
+You have to offer some money.;Vous devez offrir de l'argent.
+You knew this day would come?;Vous saviez que ce jour viendrait ?
+You mean sick. What happened?;Vous voulez dire malade. Que s'est-il passé ?
+You mean there's an easy way?;Vous voulez dire qu'il existe un moyen simple ?
+You mean we're still leaving?;Vous voulez dire qu'on part toujours ?
+You must be pretty rich then.;Vous devez donc être plutôt riche.
+You must waste a lot of time?;Vous devez perdre beaucoup de temps ?
+You never said what you were!;Vous n'avez jamais dit ce que vous étiez !
+You pick up an old rusty key.;Vous ramassez une vieille clé rouillée.
+You puny human. Come to Glod!;Espèce d'humain chétif. Viens à Glod !
+You should stick to knitting.;Tu devrais t'en tenir au tricot.
+You show Jethick the picture.;Vous montrez la photo à Jethick.
+You show the bones to Gordon.;Vous montrez les os à Gordon.
+You show the wizard the head.;Vous montrez la tête au sorcier.
+You show Trufitus the corpse.;Vous montrez le cadavre à Trufitus.
+You take an old watering can.;Vous prenez un vieil arrosoir.
+You told me when you came in.;Vous me l'avez dit en entrant.
+You trade the parts for food.;Vous échangez les pièces contre de la nourriture.
+You try to operate the winch.;Vous essayez de faire fonctionner le treuil.
+You want us to join the cult?;Vous voulez que nous rejoignions la secte ?
+You will pilot it, won't you?;Vous le piloterez, n'est-ce pas ?
+You will regret following me!;Vous allez regretter de me suivre !
+You wish to try my challenge?;Vous souhaitez tenter mon défi ?
+You! I remember you. Zorgoth.;Vous ! Je me souviens de vous. Zorgoth.
+You! What are you doing here?;Vous ! Que faites-vous ici ?
+You're not all there are you?;Vous n'avez pas toute votre tête, n'est-ce pas ?
+You're welcome, your Majesty.;De rien, Votre Majesté.
+Your assistant's called WHAT?;Votre assistant s'appelle QUOI ?
+Your mum sent me to find you.;Ta mère m'a envoyé te chercher.
+Your presence is not desired.;Votre présence n'est pas souhaitée.
+Your task has been cancelled.;Votre tâche a été annulée.
+Yup, could be. Could well be.;Ouais, c'est possible. Ça pourrait bien l'être.
+Yup, I brought some of those.;Ouais, j'en ai apporté quelques-uns.
+Yup, I've got the relic here.;Ouais, j'ai la relique ici.
+ I don't have three Red Topaz!; Je n'ai pas trois Red Topaz !
+ Now what do you want to know.; Maintenant, que voulez-vous savoir ?
+'The Empty Lord'? Who is that?;« The Empty Lord » ? Qui est-ce ?
+(House style interface opens.);(L'interface de style maison s'ouvre.)
+(If A Soul's Bane is completed;(Si A Soul's Bane est terminé
+(If Death Plateau is completed;(Si Death Plateau est terminé
+(If Devious Minds is completed;(Si Devious Minds est terminé
+(If Doric's Quest is completed;(Si Doric's Quest est terminé
+(If Eadgar's Ruse is completed;(Si Eadgar's Ruse est terminé
+(If Getting Ahead is completed;(Si Getting Ahead est terminé
+(If Heroes' Quest is completed;(Si Heroes' Quest est terminé
+(If Jungle Potion is completed;(Si Jungle Potion est terminé
+(If King's Ransom is completed;(Si King's Ransom est terminé
+(If Monk's Friend is completed;(Si Monk's Friend est terminé
+(If Royal Trouble is completed;(Si Royal Trouble est terminé
+(If Sheep Shearer is completed;(Si Sheep Shearer est terminé
+(If Shilo Village is completed;(Si Shilo Village est terminé
+(If the player helped the cult;(Si le joueur a aidé la secte
+(If Tower of Life is completed;(Si Tower of Life est terminé
+(If Troll Romance is completed;(Si Troll Romance est terminé
+(If Witch's House is completed;(Si Witch's House est terminé
+(Player chops down the stalk.);(Le joueur coupe la tige.)
+(Player performs Dance emote.);(Le joueur exécute l'émote Danse.)
+(Player performs Laugh emote.);(Le joueur exécute l'émote Rire.)
+(Player receives a black cog.);(Le joueur reçoit un black cog.)
+(Player receives anger spear.);(Le joueur reçoit anger spear.)
+(Player receives anger sword.);(Le joueur reçoit anger sword.)
+(Player receives Bark sample.);(Le joueur reçoit un Bark sample.)
+(Player receives Bert's rota.);(Le joueur reçoit Bert's rota.)
+(Player receives Brown apron.);(Le joueur reçoit un Brown apron.)
+(Player receives damp planks.);(Le joueur reçoit des damp planks.)
+(Player receives Kgp id card.);(Le joueur reçoit une Kgp id card.)
+(Player receives Magic beans.);(Le joueur reçoit des Magic beans.)
+(The Devourer teleports away.);(The Devourer se téléporte.)
+(the player receives pet rock);(le joueur reçoit un pet rock)
+) Remove the statue's left arm;) Retirez le bras gauche de la statue
+) Remove the statue's left leg;) Retirez la jambe gauche de la statue
+...and then you dye it orange!;...et puis vous le teignez en orange !
+...but it didn't fit properly.;...mais ça ne s'ajustait pas correctement.
+1 Reading The Journey of Souls;1 Lire The Journey of Souls
+1.1 Searching the notice board;1.1 Fouiller le tableau d'affichage
+1.1 Talking to Dwarven Boatman;1.1 Parler au Dwarven Boatman
+1.1 Talking to Grubfoot/Mistag;1.1 Parler à Grubfoot/Mistag
+1.1 Talking to the Guildmaster;1.1 Parler au Guildmaster
+1.1.5 Using other items on Ava;1.1.5 Utiliser d'autres objets sur Ava
+1.13 Talking to Assistant Lori;1.13 Parler à Assistant Lori
+1.2 After having paid Banisoch;1.2 Après avoir payé Banisoch
+1.24 Interacting with the pipe;1.24 Interagir avec le tuyau
+1.5 Talking to Asteros Arceuus;1.5 Parler à Asteros Arceuus
+10 Giving Ulsquire the remains;10 Donner les restes à Ulsquire
+10.2 Giving bones to Malignius;10.2 Donner des os à Malignius
+11 Making the observatory lens;11 Fabriquer l'observatory lens
+11 Talking to a Master Crafter;11 Parler à un Master Crafter
+11 Talking with Ulsquire again;11 Parler à nouveau avec Ulsquire
+12.5 Searching the Mayor's Bed;12.5 Fouiller le lit du maire
+14 After viewing the telescope;14 Après avoir regardé le télescope
+14.2 The Seal of the Forgotten;14.2 Le sceau des Oubliés
+15.2 Talking to Ali the Barman;15.2 Parler à Ali the Barman
+17 Scanning the sixth location;17 Scanner le sixième emplacement
+2 Investigating the crossroads;2 Enquêter à la croisée des chemins
+2 Investigating the GPDT Depot;2 Enquêter sur le GPDT Depot
+2 Using Serum 207 on Afflicted;2 Utiliser le Serum 207 sur les Afflicted
+2 Using the gate near 50% Luke;2 Utiliser la porte près de 50% Luke
+2.1 After talking to Sir Pysin;2.1 Après avoir parlé à Sir Pysin
+2.1 Talking to a GPDT employee;2.1 Parler à un employé du GPDT
+2.1 Talking to the mercenaries;2.1 Parler aux mercenaires
+2.10.1 Inspecting an empty urn;2.10.1 Inspecter une urne vide
+2.12 Placing sigil in the door;2.12 Placer le sigil dans la porte
+2.13 Talking to Asgarnia Smith;2.13 Parler à Asgarnia Smith
+2.16.3 Searching the Sculpture;2.16.3 Fouiller la sculpture
+2.2 Before returning any parts;2.2 Avant de rendre des pièces
+2.2 Talking to Bert afterwards;2.2 Parler à Bert ensuite
+2.2 Talking to Burntmeat again;2.2 Parler à nouveau à Burntmeat
+2.20.2 Removing the uncut gems;2.20.2 Retirer les gemmes non taillées
+2.20.6 After fixing the lights;2.20.6 Après avoir réparé les lumières
+2.3 Finding desert-grown grain;2.3 Trouver du grain cultivé dans le désert
+2.3 Searching the armour chest;2.3 Fouiller le coffre d'armure
+2.3 With a fully built hideout;2.3 Avec une cachette entièrement construite
+2.3.1 Searching near the tower;2.3.1 Chercher près de la tour
+2.3.1 Without the crystal seed;2.3.1 Sans crystal seed
+2.35 Dropping the Stone-plaque;2.35 Lâcher le Stone-plaque
+2.4 Investigating the skeleton;2.4 Enquêter sur le squelette
+2.4 Taking the griffin feather;2.4 Prendre la plume de griffon
+2.4 Talking to a Street urchin;2.4 Parler à un Street urchin
+2.5 Drinking from the cauldron;2.5 Boire au chaudron
+2.5 Talking to the High Priest;2.5 Parler au High Priest
+2.5 Walking past black knights;2.5 Passer devant les black knights
+2.6 Reporting back to Safalaan;2.6 Faire rapport à Safalaan
+2.6 Talking to General Khazard;2.6 Parler à General Khazard
+2.8.3 Pulling the second lever;2.8.3 Tirer le deuxième levier
+2.9 Talking to Captain Bentley;2.9 Parler à Captain Bentley
+22.2 Talking to Ali the Barman;22.2 Parler à Ali the Barman
+3 Handing in any balls of wool;3 Remettre les pelotes de laine
+3 Using Serum 208 on Afflicted;3 Utiliser le Serum 208 sur les Afflicted
+3.1 Entering the Tower of Life;3.1 Entrer dans le Tower of Life
+3.1 Interacting with the vines;3.1 Interagir avec les vignes
+3.1 Investigating pile of rope;3.1 Enquêter sur un tas de corde
+3.1.1 Talking to Jardric again;3.1.1 Parler à nouveau à Jardric
+3.10.1 Before Dragon slayer II;3.10.1 Avant Dragon Slayer II
+3.16 Completing Brian's favour;3.16 Accomplir la faveur de Brian
+3.2 Inspecting trashed patches;3.2 Inspecter les parcelles saccagées
+3.2 Talking to General Khazard;3.2 Parler à General Khazard
+3.23 Upon killing the scorpion;3.23 En tuant le scorpion
+3.25 After polishing it enough;3.25 Après l'avoir suffisamment poli
+3.3 Inspecting Blindweed patch;3.3 Inspecter une parcelle de Blindweed
+3.3 Investigating the skeleton;3.3 Enquêter sur le squelette
+3.3 Talking to Historian Duffy;3.3 Parler à Historian Duffy
+3.3 Talking to the barge guard;3.3 Parler au garde de la barge
+3.3 Talking to the spirit tree;3.3 Parler à l'arbre spirituel
+3.5 Returning to Lord Hosidius;3.5 Retourner auprès de Lord Hosidius
+3.5 Talking to Martha Rehnison;3.5 Parler à Martha Rehnison
+3.5 Use chisel on Sword pommel;3.5 Utiliser un ciseau sur le Sword pommel
+3.6 =Using the mud on the tree;3.6 =Utiliser la boue sur l'arbre
+3.6 If Alomone is killed first;3.6 Si Alomone est tué en premier
+3.6 Talking to Wizard Traiborn;3.6 Parler à Wizard Traiborn
+3.7.2.1 Talking to Felix again;3.7.2.1 Parler à nouveau à Felix
+3.8 Completing Sanfew's favour;3.8 Accomplir la faveur de Sanfew
+3.8 Using runes on the pillars;3.8 Utiliser des runes sur les piliers
+3.9 Climbing up Rupert's beard;3.9 Grimper sur la barbe de Rupert
+4 Fight with the Menaphite Akh;4 Combattre le Menaphite Akh
+4 Obtaining the Lunar clothing;4 Obtenir les Lunar clothing
+4.1 Reporting to Lord Shayzien;4.1 Faire rapport à Lord Shayzien
+4.1 Speaking with Lord Iowerth;4.1 Parler à Lord Iowerth
+4.1 Talking to Bert afterwards;4.1 Parler à Bert ensuite
+4.1 Talking to Father Lawrence;4.1 Parler à Father Lawrence
+4.11 Using bones on Tomb doors;4.11 Utiliser des os sur les portes de tombe
+4.16 Use bone key on tomb exit;4.16 Utiliser la bone key sur la sortie de la tombe
+4.3 Interrogating the Prisoner;4.3 Interroger le prisonnier
+4.3 Reporting back to Arianwyn;4.3 Faire rapport à Arianwyn
+4.3 Returning to Lord Shayzien;4.3 Retourner auprès de Lord Shayzien
+4.3 Using drunk parrot on rack;4.3 Utiliser le perroquet ivre sur le râtelier
+4.5 Confronting the alchemists;4.5 Affronter les alchimistes
+4.5 Talking to Princess Astrid;4.5 Parler à Princess Astrid
+4.5.2 'Currency' the Alchemist;4.5.2 'Currency' l'Alchimiste
+4.6 Temple of the Eye cutscene;4.6 Cinématique du Temple of the Eye
+4.8 Drinking the shrink potion;4.8 Boire la potion de rétrécissement
+5 Meet the Ardougne Resistance;5 Rencontrer l'Ardougne Resistance
+5 Visiting the Poison Salesman;5 Rendre visite au Poison Salesman
+5.1 Pouring water in the drain;5.1 Verser de l'eau dans le drain
+5.2 Reporting to Lord Iorwerth;5.2 Faire rapport à Lord Iorwerth
+5.2 Talking to Father Lawrence;5.2 Parler à Father Lawrence
+5.2 Using the key on the Chest;5.2 Utiliser la clé sur le coffre
+5.3 Talking to Princess Astrid;5.3 Parler à Princess Astrid
+5.47 Finishing the dice puzzle;5.47 Terminer le puzzle de dés
+5.5 Returning through the gate;5.5 Revenir par la porte
+5.7 After obtaining the phrase;5.7 Après avoir obtenu la phrase
+50, and that's my final price.;50, et c'est mon dernier prix.
+6 Searching for the lens mould;6 Chercher le lens mould
+6.10 Four valves set correctly;6.10 Quatre vannes correctement réglées
+6.2.1 Prior to 9 November 2022;6.2.1 Avant le 9 novembre 2022
+6.2.1 Taxing the silk merchant;6.2.1 Taxer le marchand de soie
+6.2.10 Taxing the estate agent;6.2.10 Taxer l'agent immobilier
+6.2.2 Taxing the western Baker;6.2.2 Taxer le Baker occidental
+6.2.3 Taxing the eastern Baker;6.2.3 Taxer le Baker oriental
+6.4.1 Attempt to talk to Hewey;6.4.1 Essayer de parler à Hewey
+6.6 Obtaining entry permission;6.6 Obtenir l'autorisation d'entrée
+6.9 Three valves set correctly;6.9 Trois vannes correctement réglées
+7.1.2 After unlocking the door;7.1.2 Après avoir déverrouillé la porte
+7.11 Defeating the Evil Spirit;7.11 Vaincre l'Evil Spirit
+8 Preparing for the expedition;8 Préparer l'expédition
+8.3 Talking to a Street urchin;8.3 Parler à un Street urchin
+8.3 When eating a bloated toad;8.3 En mangeant un crapaud gonflé
+9.1 Talking to a Street urchin;9.1 Parler à un Street urchin
+9.2 Entering the Chasm of Fire;9.2 Entrer dans le Chasm of Fire
+9.2 Talking to Frumscone again;9.2 Parler à nouveau à Frumscone
+9.3 Activating the magical orb;9.3 Activer l'orbe magique
+<col=000000>Fair enough!</col>;<col=000000>Très bien !</col>
+<col=000000>Hello there.</col>;<col=000000>Bonjour.</col>
+<col=000000>Many thanks!</col>;<col=000000>Merci beaucoup !</col>
+<col=000000>What's that?</col>;<col=000000>Qu'est-ce que c'est ?</col>
+<col=000080>Very well, Master.;<col=000080>Très bien, Maître.
+[1] Attempt to open the chest.;[1] Essayer d'ouvrir le coffre.
+[1] I'd like a haircut please.;[1] J'aimerais une coupe de cheveux, s'il vous plaît.
+[1] I'm here about Necrovarus.;[1] Je suis ici à propos de Necrovarus.
+[1] Please clean all my herbs.;[1] Veuillez nettoyer toutes mes herbes.
+[1] Yes, I'm as hard as nails.;[1] Oui, je suis solide comme un roc.
+[2] Any thoughts on Perseriya?;[2] Des idées sur Perseriya ?
+[2] I have proof of foul play.;[2] J'ai la preuve d'un acte criminel.
+[2] I've charted the currents!;[2] J'ai cartographié les courants !
+[2] Okay then, I'll have a go.;[2] D'accord, je vais essayer.
+[3] I am a wandering wayfarer.;[3] Je suis un voyageur errant.
+[3] I have proof of foul play.;[3] J'ai la preuve d'un acte criminel.
+[PLAYER_NAME]! Have you heard?;[PLAYER_NAME] ! Avez-vous entendu ?
+A ladder mysteriously appears.;Une échelle apparaît mystérieusement.
+A Pyromancer? Do you know who?;Un Pyromancer ? Savez-vous qui ?
+A roughly permit sized favour?;Une faveur à peu près de la taille d'un permis ?
+A shield? What kind of shield?;Un bouclier ? Quel genre de bouclier ?
+Abandon the rewards and leave.;Abandonnez les récompenses et partez.
+aboard the ship, and set sail.;à bord du navire, et mettez les voiles.
+Actually I have it right here.;En fait, je l'ai ici même.
+Actually, I have no questions.;En fait, je n'ai aucune question.
+Actually, I'll give it a miss.;En fait, je vais laisser tomber.
+Ah right, the potion! Great...;Ah oui, la potion ! Super...
+Ah! But he is not here, is he?;Ah ! Mais il n'est pas là, n'est-ce pas ?
+Ah, so you were always a fool?;Ah, alors tu as toujours été un imbécile ?
+Ah, well they take many forms.;Ah, eh bien, ils prennent plusieurs formes.
+Ahh, you came to the right man;Ahh, tu es tombé sur la bonne personne
+All right, I'll be back later.;Très bien, je reviens plus tard.
+Alright, I'll get right on it.;Très bien, je m'y mets tout de suite.
+Alright, I'll lend him a hand.;Très bien, je vais lui donner un coup de main.
+Alright, no need to rub it in.;Très bien, inutile de remuer le couteau dans la plaie.
+Alright, what do I need to do?;Très bien, que dois-je faire ?
+An imposter? What do you mean?;Un imposteur ? Que voulez-vous dire ?
+And a glass of greenman's ale.;Et un verre de Greenman's ale.
+And can anyone vouch for that?;Et quelqu'un peut-il en témoigner ?
+And he'll have Arrav with him.;Et il aura Arrav avec lui.
+And how am I meant to do that?;Et comment suis-je censé faire ça ?
+And I thought snow was soft...;Et je pensais que la neige était douce...
+And none of those things grew?;Et aucune de ces choses n'a poussé ?
+And sometimes not even then...;Et parfois même pas...
+And this is a good thing, how?;Et en quoi est-ce une bonne chose ?
+And you. So where do we start?;Et vous. Alors, on commence par où ?
+Another one will be of no use.;Un autre ne servira à rien.
+Any advice for convincing him?;Un conseil pour le convaincre ?
+Any luck with those ships yet?;Avez-vous déjà eu de la chance avec ces navires ?
+Anything different about them?;Y a-t-il quelque chose de différent à leur sujet ?
+Anything in particular though?;Mais quelque chose de particulier ?
+Anything interesting in there?;Y a-t-il quelque chose d'intéressant là-dedans ?
+Anyway, did you want to trade?;Quoi qu'il en soit, vouliez-vous échanger ?
+Anyway, what can I do for you?;Quoi qu'il en soit, que puis-je faire pour vous ?
+Anyway, what were we on about?;De toute façon, de quoi parlions-nous ?
+Anyway, where was I? Oh yes...;D'ailleurs, où en étais-je ? Oh oui...
+Are you asking for free stuff?;Vous demandez des choses gratuites ?
+Are you coming, [PLAYER_NAME]?;Venez-vous, [PLAYER_NAME] ?
+Are you in need of some runes?;Avez-vous besoin de runes ?
+Are you not a hunter by trade?;N'êtes-vous pas chasseur de métier ?
+Are you related to King Roald?;Êtes-vous apparenté à King Roald ?
+Are you sure you want to exit?;Êtes-vous sûr de vouloir quitter ?
+Arr! That be what I told them!;Arr ! C'est ce que je leur ai dit !
+Arr, it be progressin' well...;Arr, ça avance bien...
+Ask about becoming a Fremennik;Demander comment devenir Fremennik
+Ask about more advanced clues.;Demander des indices plus avancés.
+Ask about the Merchant's trial;Demander à propos de l'épreuve du marchand
+Ask it to stop gathering junk?;Lui demander d'arrêter de collecter des déchets ?
+At last! Our work is complete!;Enfin ! Notre travail est terminé !
+Because I can tell the future.;Parce que je peux prédire l'avenir.
+Bloodbear? What's a bloodbear?;Bloodbear ? Qu'est-ce qu'un Bloodbear ?
+But a coincidence is unlikely.;Mais une coïncidence est peu probable.
+But Bob has no memory of this!;Mais Bob n'en a aucun souvenir !
+But I've filled the mine cart.;Mais j'ai rempli le wagonnet de mine.
+But it wouldn't be very funny.;Mais ce ne serait pas très drôle.
+But who are we to decide that?;Mais qui sommes-nous pour décider de cela ?
+But you don't even use a bank.;Mais vous n'utilisez même pas de banque.
+But you've never heard of her?;Mais vous n'avez jamais entendu parler d'elle ?
+But... I've already done that!;Mais... je l'ai déjà fait !
+Buy another whistle blueprint?;Acheter un autre plan de sifflet ?
+Bwana, do you speak the truth?;Bwana, dites-vous la vérité ?
+calcium and phosphate from it.;du calcium et du phosphate qui en proviennent.
+Called them off? Any idea why?;Vous les avez rappelés ? Savez-vous pourquoi ?
+Can I ask why I would do that?;Puis-je demander pourquoi je ferais cela ?
+Can I ask you about Lovakengj?;Puis-je vous poser des questions sur Lovakengj ?
+Can I buy some Climbing boots?;Puis-je acheter des Climbing boots ?
+Can I have a PK skull, please?;Puis-je avoir un PK skull, s'il vous plaît ?
+Can I have some more headgear?;Puis-je avoir d'autres couvre-chefs ?
+Can I help with anything else?;Puis-je aider avec autre chose ?
+Can I help you with something?;Puis-je vous aider avec quelque chose ?
+Can I see what you're selling?;Puis-je voir ce que vous vendez ?
+Can I switch respawns, please?;Puis-je changer de point de réapparition, s'il vous plaît ?
+Can I trade some of my points?;Puis-je échanger certains de mes points ?
+Can we sail to Lunar Isle now?;Pouvons-nous naviguer vers Lunar Isle maintenant ?
+Can you explain what happened?;Pouvez-vous expliquer ce qui s'est passé ?
+Can you ferry me to Neitiznot?;Pouvez-vous me transporter à Neitiznot ?
+Can you get everyone together?;Pouvez-vous réunir tout le monde ?
+Can you give me any free food?;Pouvez-vous me donner de la nourriture gratuite ?
+Can you go to an altar for me?;Pouvez-vous aller à un autel pour moi ?
+Can you help me meet the king?;Pouvez-vous m'aider à rencontrer le roi ?
+Can you remind me where it is?;Pouvez-vous me rappeler où il se trouve ?
+Can you take me on the glider?;Pouvez-vous m'emmener sur le planeur ?
+Can you teach me about canoes?;Pouvez-vous m'apprendre les canoës ?
+Can you turn me into a goblin?;Peux-tu me transformer en gobelin ?
+Captain Rovin hands you a key.;Captain Rovin vous remet une clé.
+Care to explain this, Xocotla?;Tu veux m'expliquer ça, Xocotla ?
+Ceril was stabbed from behind.;Ceril a été poignardé par derrière.
+Certainly, I'll be right back!;Bien sûr, je reviens tout de suite !
+Change valuable item threshold;Modifier le seuil des objets de valeur
+Check my account, Count Check!;Vérifiez mon compte, Count Check !
+Ciao. Oh, and [PLAYER_NAME]...;Ciao. Oh, et [PLAYER_NAME]...
+Come next door and talk to me.;Viens à côté et parle-moi.
+Come on, give him a good kick.;Allez, donne-lui un bon coup de pied.
+Continues with light dialogue.;Continue avec un dialogue léger.
+Continues with regular options;Continue avec les options régulières
+Could I have some stew please?;Puis-je avoir du ragoût s'il vous plaît ?
+Could I see that puzzle again?;Pourrais-je revoir ce puzzle ?
+Councillors? What do you mean?;Des conseillers ? Que veux-tu dire?
+Crandor? You're joking, right?;Crandor ? Vous plaisantez, n'est-ce pas ?
+Create perfect killing edge...;Créez un tranchant parfait...
+Current - Helm and sails (H1).;Actuel - Gouvernail et voiles (H1).
+death in the brave ranger way.;la mort à la manière courageuse des rangers.
+Deeper into the forest! Quick!;Plus profondément dans la forêt ! Vite !
+Did I mention we wait quietly?;Ai-je mentionné que nous attendons tranquillement ?
+Did you go to Land of Goblins?;Êtes-vous allé à Land of Goblins ?
+Did you send word to the king?;Avez-vous envoyé un mot au roi ?
+Didn't see anyone leave early?;Vous n'avez vu personne partir plus tôt ?
+Dismantle and rebuild my trap.;Démonter et reconstruire mon piège.
+Dismantle your Xeric Talisman?;Démonter votre Xeric Talisman ?
+Do I know you? I'm in a hurry!;Je vous connais ? Je suis pressé !
+Do you have a sieve I can use?;Avez-vous un tamis que je peux utiliser ?
+Do you have anything to trade?;Avez-vous quelque chose à échanger ?
+Do you have something in mind?;Avez-vous quelque chose en tête ?
+Do you help people find books?;Aidez-vous les gens à trouver des livres ?
+Do you know about the Myreque?;Connaissez-vous les Myreque ?
+Do you know anything about it.;Vous en savez quelque chose.
+Do you know where you lost it?;Savez-vous où vous l'avez perdu ?
+Do you know you look very ill?;Sais-tu que tu as l'air très malade ?
+Do you think he's still alive?;Pensez-vous qu'il est toujours en vie ?
+Do you want the poison or not?;Tu veux le poison ou pas ?
+Do you want to buy some runes?;Voulez-vous acheter des runes ?
+Do you want to take a cabbage?;Tu veux prendre un chou ?
+Do... do not... flig... fight.;Ne... ne... ba... bats-toi.
+Doctor... are you still there?;Docteur... vous êtes toujours là ?
+Don't ask me, it was his idea.;Ne me demandez pas, c'était son idée.
+Don't ask me, it's your dream!;Ne me demandez pas, c'est votre rêve !
+Don't be so hard on yourself! ;Ne soyez pas si dur avec vous-même !
+Don't mention it. I mean that.;Je vous en prie. Je le pense vraiment.
+Don't stop - keep on training!;Ne vous arrêtez pas, continuez à vous entraîner !
+Don't worry. I'll investigate.;Ne t'inquiète pas. Je vais enquêter.
+Don't worry. I'll work it out.;Je vais trouver une solution.
+Dragonkin? I've heard of them.;Dragonkin ? J'en ai entendu parler.
+Dragons happened, that's what.;Des dragons, voilà ce qui est arrivé.
+Drat, that complicates things.;Merde, ça complique les choses.
+Edmond inspects your disguise.;Edmond inspecte votre déguisement.
+Embarrassing? How do you mean?;Embarrassant ? Que veux-tu dire ?
+Enchant your teleport crystal?;Enchanter votre cristal de téléportation ?
+Enough! Do not push me, dwarf!;Assez! Ne me pousse pas, nain !
+Erm, I've lost the mattress...;Euh, j'ai perdu le matelas...
+Erm... No. How could you tell?;Euh... Non. Comment l'as-tu su ?
+Ernest the Chicken is started.;Ernest the Chicken est commencée.
+Err, how did you know my name?;Euh, comment connais-tu mon nom ?
+Err...yes, that's what I said.;Euh... oui, c'est ce que j'ai dit.
+Eugh! I don't feel too good...;Beurk ! Je ne me sens pas très bien...
+EVIL. I mean, how fascinating.;MAL. Je veux dire, comme c'est fascinant.
+Exactly how BIG was this bird?;Exactement, quelle TAILLE faisait cet oiseau ?
+Excellent work, [PLAYER_NAME].;Excellent travail, [PLAYER_NAME].
+Excuse me, what is this place?;Excusez-moi, c'est quoi cet endroit ?
+Fade out as the guard runs off;Fondu au noir tandis que le garde s'enfuit
+Fair enough. Now let's be off.;D'accord. Maintenant, partons.
+Fool... meet my little friend!;Imbécile... voici mon petit compagnon !
+For you friend, Artur is fine.;Pour toi, mon ami, Artur suffit.
+Frumscone gave you bone seeds?;Frumscone vous a donné des graines d'os ?
+Funny man Ranulph is learning!;Le drôle d'homme Ranulph apprend !
+Get away from there food sack.;Éloignez-vous de ce sac de nourriture.
+Give it to me to look at then.;Donnez-le-moi, que je le regarde.
+Go and check out that passage!;Allez vérifier ce passage !
+Go away human, me's busy here!;Va-t'en humain, je suis occupé ici !
+Good day, Your Royal Highness.;Bonjour, Votre Altesse Royale.
+Good idea. I will remain here.;Bonne idée. Je resterai ici.
+Good idea. I'll begin at once.;Bonne idée. Je vais commencer tout de suite.
+Good of you to stop by, human.;C'est gentil à toi d'être passé, humain.
+Good. Arrange them as follows:;Bien. Disposez-les comme suit :
+Got any tips that may help me?;Avez-vous des conseils qui pourraient m'aider ?
+Great! I'll see you soon then.;Super! Je te verrai bientôt alors.
+Great! Let's have a look then.;Super ! Jetons un coup d'œil alors.
+Great! So can I have a reward?;Super! Alors puis-je avoir une récompense ?
+Great, I have everything here.;Super, j'ai tout ici.
+Great, thanks for your advice.;Super, merci pour vos conseils.
+Great... Wait, trade for what?;Super... Attendez, échanger contre quoi ?
+Greetings, fellow gang member.;Salutations, camarade membre du gang.
+Greetings. How goes thy quest?;Salutations. Comment se passe ta quête ?
+Guess I'm off to chase an egg.;Je suppose que je pars chasser un œuf.
+Ha ha! Me knew me guess right!;Ha ha ! Je savais que j'avais raison !
+Ha! Wishful thinking, perhaps?;Ha! Un vœu pieux, peut-être ?
+Hah! I should eat you instead!;Hah ! Je devrais te manger à la place !
+Hah! I'm one step ahead of ye!;Hah ! J'ai une longueur d'avance sur toi !
+Haha, that still cracks me up!;Haha, ça me fait encore rire !
+Halt! Don't take another step!;Halte ! Ne faites pas un autre pas !
+Have you any interesting news?;Avez-vous des nouvelles intéressantes ?
+Have you brought me any bones?;M'as-tu apporté des os ?
+Have you crafted that orb yet?;Avez-vous déjà fabriqué cet orbe ?
+Have you fixed the device yet?;Avez-vous déjà réparé l'appareil ?
+Have you got the sandwich yet?;Avez-vous déjà obtenu le sandwich ?
+Have you gotten the materials?;Avez-vous obtenu les matériaux ?
+Have you solved the curse yet?;Avez-vous déjà résolu la malédiction ?
+Have you sorted my slaves out?;Vous êtes-vous occupé de mes esclaves ?
+Have you tried soap and water?;Avez-vous essayé le savon et l'eau ?
+Have you used that potion yet?;Avez-vous déjà utilisé cette potion ?
+He chose us for other quality.;Il nous a choisis pour une autre qualité.
+He did. How did you know that?;Il l’a fait. Comment le savais-tu ?
+He is afraid. He is not ready.;Il a peur. Il n'est pas prêt.
+He's a guard at the Arboretum.;Il est gardien à l'Arboretum.
+He's definitely not a mermaid.;Ce n'est certainement pas une sirène.
+He's not a problem any longer.;Il n'est plus un problème.
+He's still your family though.;Il reste ta famille, quand même.
+Health? What are you on about?;Santé? De quoi parles-tu ?
+Hello citizen, how can I help?;Bonjour citoyen, comment puis-je aider ?
+Hello there. What do you need?;Bonjour. De quoi avez-vous besoin ?
+Hello traveller, how's things?;Bonjour voyageur, comment ça va ?
+Hello! Are you Hooknosed Jack?;Bonjour ! Êtes-vous Hooknosed Jack ?
+Hello! How go the peace talks?;Bonjour! Comment se déroulent les pourparlers de paix ?
+Hello! I'm here to tie you up!;Bonjour! Je suis là pour t'attacher !
+Hello, Golrie. How's it going?;Bonjour Golrie. Comment ça va ?
+Hello, I know you can hear me.;Bonjour, je sais que vous m'entendez.
+Here's that flower you wanted.;Voici la fleur que vous vouliez.
+Here, I wrote it down for you.;Voilà, je l'ai écrit pour vous.
+Here, take a look at our menu.;Tenez, jetez un œil à notre menu.
+Hey [PLAYER_NAME], talk to me.;Hé [PLAYER_NAME], parle-moi.
+Hey Elena. What are you up to?;Salut Elena. Qu'est-ce que tu fais?
+Hey get me out of here please!;Hé, sors-moi d'ici s'il te plaît !
+Hey Pete, what you doing here?;Hé Pete, qu'est-ce que tu fais ici ?
+Hey you're a witch aren't you?;Hé, tu es une sorcière, n'est-ce pas ?
+Hey you, move away from there!;Hé toi, éloigne-toi de là !
+Hey! Get your hands off there!;Hé ! Retirez vos mains de là !
+Hey! I don't need to help you!;Hé! Je n'ai pas besoin de t'aider !
+Hey! Stay away from our stuff!;Hé! Éloignez-vous de nos affaires !
+Hey! Who's telling this story?;Hé! Qui raconte cette histoire ?
+Hey, this is pretty evil stew!;Hé, c'est un ragoût plutôt diabolique !
+Hey. How do I get out of here?;Hé. Comment puis-je sortir d'ici ?
+Hi there. So much to see here!;Salut. Tant de choses à voir ici!
+Hi, this really is impressive.;Salut, c'est vraiment impressionnant.
+Hi, what ales are you serving?;Salut, quelles bières servez-vous ?
+Hi. Did you find the jinx yet?;Salut. Avez-vous déjà trouvé le mauvais sort ?
+Hi. Who are you guarding here?;Salut. Qui gardez-vous ici ?
+Hmm, not especially I think...;Hmm, pas spécialement je pense...
+Hmm, why don't we go find out?;Hmm, pourquoi n'irions-nous pas le découvrir ?
+Hmm. Oh, yes. We are Maledict.;Hmm. Oh oui. Nous sommes Maledict.
+Hmm... Alright, you've got me.;Hmm... Très bien, vous m'avez eu.
+Hmm... I think I'll pass then.;Hmm... Je pense que je vais passer mon tour alors.
+Hmm... just another nightmare.;Hmm... juste un autre cauchemar.
+Hmm... No... This isn't right.;Hmm... Non... Ce n'est pas correct.
+Hmmm, oh yes, what can you do?;Hmmm, oh oui, que peux-tu faire ?
+Hmmm. That doesn't seem right.;Hmmm. Cela ne semble pas correct.
+Hmmmm? And what would that be?;Hummm ? Et qu'est-ce que ce serait ?
+Hmph! Sage of Sanguinesti, eh?;Hum ! Sage de Sanguinesti, hein ?
+How are you doing, by the way?;Au fait, comment vas-tu ?
+How did the 10th squad travel?;Comment s’est déplacée la 10e escouade ?
+How do I find Grimgnash again?;Comment retrouver Grimgnash ?
+How do I get to Zanaris again?;Comment puis-je retourner à Zanaris ?
+How do I know I can trust you?;Comment puis-je savoir que je peux te faire confiance ?
+How do I pay a gravestone fee?;Comment puis-je payer les frais de pierre tombale ?
+How do I use the bone grinder?;Comment utiliser le broyeur à os ?
+How do we get the bridge down?;Comment faire tomber le pont ?
+How do we make the totem pole?;Comment fabrique-t-on le mât totémique ?
+How does he manage a monopoly?;Comment gère-t-il un monopole ?
+How does the area system work?;Comment fonctionne le système de zones ?
+How goes thy quest adventurer?;Comment se passe ta quête, aventurier ?
+How's it going, [PLAYER_NAME]?;Comment ça va, [PLAYER_NAME] ?
+How's my farming coming along?;Comment se porte mon exploitation agricole ?
+How's the treasure hunt going?;Comment se passe la chasse au trésor ?
+How's your expedition citizen?;Comment va ton expédition, citoyen ?
+How's your magic coming along?;Comment avance votre Magic ?
+Huh. It looking a bit tatty...;Hein. Ça a l'air un peu défraîchi...
+Hunter Aco reporting for duty!;Hunter Aco au rapport !
+I already have Carol's bottle.;J'ai déjà la bouteille de Carol.
+I already told you, he's dead!;Je te l'ai déjà dit, il est mort !
+I always wanted to be a Nurse!;J'ai toujours voulu être infirmière !
+I am one of the palace guards.;Je suis l'un des gardes du palais.
+I bet you have wonderful paws.;Je parie que tu as des pattes merveilleuses.
+I can almost taste the riches!;Je peux presque goûter les richesses !
+I can dig wherever I want now!;Je peux creuser où je veux maintenant !
+I can't mine a block that big!;Je ne peux pas exploiter un bloc aussi gros !
+I can't see anyone behind you.;Je ne vois personne derrière toi.
+I could help collect the bait.;Je pourrais aider à récupérer l'appât.
+I could just kill you instead?;Je pourrais juste te tuer à la place ?
+I did it! I confronted myself!;Je l'ai fait ! Je me suis affronté !
+I didn't want that key anyway.;De toute façon, je ne voulais pas de cette clé.
+I don't care about your story.;Je me fiche de votre histoire.
+I don't have to answer to you!;Je n'ai pas à te répondre !
+I don't know why I did that...;Je ne sais pas pourquoi j'ai fait ça...
+I don't want to lose my brain!;Je ne veux pas perdre mon cerveau !
+I don't want to talk about it!;Je ne veux pas en parler !
+I dunno... I don't think so...;Je ne sais pas... je ne pense pas...
+I found something interesting.;J'ai trouvé quelque chose d'intéressant.
+I have a bronze bar. What now?;J'ai une barre de bronze. Et maintenant ?
+I have a cat related question.;J'ai une question concernant les chats.
+I have a question for Apmeken.;J'ai une question pour Apmeken.
+I have a question for Crondis.;J'ai une question pour Crondis.
+I have all the required items.;J'ai tous les objets requis.
+I have no need for your money.;Je n'ai pas besoin de votre argent.
+I have some brown armour here.;J'ai une armure marron ici.
+I haven't found it yet either.;Je ne l'ai pas encore trouvé non plus.
+I haven't spoken with him yet.;Je ne lui ai pas encore parlé.
+I heard about four diamonds...;J'ai entendu parler de quatre diamants...
+I honestly believe he's sorry.;Je crois honnêtement qu'il est désolé.
+I hope that's not too far off.;J'espère que ce n'est pas trop loin.
+I hope that's what you wanted!;J'espère que c'est ce que tu voulais !
+I just need to visit the bank.;Je dois juste me rendre à la banque.
+I just stopped to say 'hello'.;Je me suis juste arrêté pour dire « bonjour ».
+I just talked to your brother.;Je viens de parler à ton frère.
+I know you've faked the curse.;Je sais que tu as simulé la malédiction.
+I laugh in the face of danger!;Je ris face au danger !
+I lost that crate you gave me.;J'ai perdu la caisse que tu m'as donnée.
+I lost the letter you gave me.;J'ai perdu la lettre que tu m'as donnée.
+I lost the statue's right leg.;J'ai perdu la jambe droite de la statue.
+I mean Drezel. How can I help?;Je veux dire Drezel. Comment puis-je aider ?
+I need a plain clay-fired bowl;J'ai besoin d'un bol simple en argile cuite.
+I noticed it's a bit run down.;J'ai remarqué que c'est un peu délabré.
+I promise not to let you down.;Je promets de ne pas te laisser tomber.
+I promised not to tell anyone.;J'ai promis de ne le dire à personne.
+I see that you have. Well done;Je vois que c'est le cas. Bien joué
+I see you made it back safely.;Je vois que tu es revenu sain et sauf.
+I see, I'm sorry to hear that.;Je vois, je suis désolé d'entendre ça.
+I see, thanks for the warning.;Je vois, merci pour l'avertissement.
+I should have seen that comin';J'aurais dû voir ça venir
+I suppose that's what kids do.;Je suppose que c'est ce que font les enfants.
+I suppose. Knock yourself out.;Je suppose. Faites-vous plaisir.
+I take it this is the crrrate?;Je suppose que c'est la caisse ?
+I think I feel a little ill...;Je pense que je me sens un peu malade...
+I think this is fine as it is.;Je pense que c'est bien comme ça.
+I think you're completely mad!;Je pense que tu es complètement fou !
+I visit the abyss all the time;Je visite l'Abyss tout le temps.
+I want to talk about the quest;Je veux parler de la quête
+I wanted to ask you something.;Je voulais te demander quelque chose.
+I was a dead man either way...;De toute façon, j'étais un homme mort...
+I was but I gave it to Veliaf.;Je l'étais mais je l'ai donné à Veliaf.
+I was thinking the same thing!;Je pensais la même chose !
+I was... looking to be healed.;Je... cherchais à être guéri.
+I will not allow you to leave!;Je ne te permettrai pas de partir !
+I will see what I can do then.;Je verrai ce que je peux faire alors.
+I wonder if you could help me?;Je me demande si vous pourriez m'aider ?
+I wonder what these are for...;Je me demande à quoi ça sert...
+I wonder what this is about...;Je me demande de quoi il s'agit...
+I'd like a Wooden shelf built.;J'aimerais faire construire une Wooden shelf.
+I'd like to work on your farm.;J'aimerais travailler dans votre ferme.
+I'd rather go to Crandor Isle.;Je préfère aller à Crandor Isle.
+I'll be on deck if ye need me.;Je serai sur le pont si tu as besoin de moi.
+I'll believe it when I see it.;Je le croirai quand je le verrai.
+I'll do it for half the price.;Je le ferai à moitié prix.
+I'll get back to you in a bit.;Je reviens vers vous dans un instant.
+I'll get on with the fighting.;Je vais continuer le combat.
+I'll go and have another look.;Je vais aller voir à nouveau.
+I'll go and see what he knows.;Je vais aller voir ce qu'il sait.
+I'll help you look for Glough.;Je vais t'aider à chercher Glough.
+I'll keep an eye out for them.;Je vais les surveiller.
+I'll let you finish this time.;Je te laisse finir cette fois.
+I'll pass, maybe another time.;Je vais passer mon tour, peut-être une autre fois.
+I'll see you at the graveyard.;Je te verrai au cimetière.
+I'll show you the way back up.;Je vais vous montrer le chemin pour remonter.
+I'm a very trustworthy person.;Je suis une personne très digne de confiance.
+I'm asking the questions here!;C'est moi qui pose les questions ici !
+I'm going to stop you, Glough!;Je vais t'arrêter, Glough !
+I'm here to arrest Zugginator.;Je suis ici pour arrêter Zugginator.
+I'm looking for Sophia Hughes.;Je cherche Sophia Hughes.
+I'm quite fond of it myself...;Je l'aime beaucoup moi-même...
+I'm ready to go back on shore.;Je suis prêt à retourner à terre.
+I'm ready to go back to shore.;Je suis prêt à retourner à terre.
+I'm sorry! Please let me help.;Je suis désolé! S'il vous plaît, laissez-moi vous aider.
+I'm sorry, but I don't know...;Je suis désolé, mais je ne sais pas...
+I'm sorry, but Kaleef is dead.;Je suis désolé, mais Kaleef est mort.
+I'm sure you get my meaning...;Je suis sûr que vous comprenez ce que je veux dire...
+I've fixed all 5 bits of wall.;J'ai réparé les 5 morceaux de mur.
+I've fixed the bridge for you!;J'ai réparé le pont pour vous !
+I've got some of them with me.;J'en ai quelques-uns avec moi.
+I've got those trolls handled.;Je m'occupe de ces trolls.
+I've got to get out of here...;Je dois sortir d'ici...
+I've just spent so much money!;Je viens de dépenser tellement d'argent !
+I've lost the IOU you gave me.;J'ai perdu l'IOU que vous m'avez donné.
+I've lost the key you gave me!;J'ai perdu la clé que tu m'as donnée !
+I've lost the monkey amulet...;J'ai perdu l'amulette du singe...
+I've not built the coffin yet.;Je n'ai pas encore construit le cercueil.
+I've only been trying to help.;J'ai seulement essayé d'aider.
+I've taken care of that nagua.;J'ai pris soin de ce nagua.
+I... don't think that's right.;Je... ne pense pas que ce soit vrai.
+If not wearing the full outfit;Si vous ne portez pas la tenue complète
+IF that's even your REAL name.;SI c'est même votre VRAI nom.
+If the artefact is an axe head;Si l'artefact est une tête de hache
+If the item is Fremennik cloak;Si l'objet est une cape Fremennik
+If the item is Giant frog legs;Si l'objet est Giant frog legs
+If the nearby guards are alive;Si les gardes à proximité sont vivants
+If the player already has bark;Si le joueur a déjà de l'écorce
+If the player bangs their head;Si le joueur se cogne la tête
+If the player did see Aquarius;Si le joueur a vu Aquarius
+If the player has a noted bowl;Si le joueur a un bol noté
+If the player has an empty pot;Si le joueur a un pot vide
+If the player has at least 75%;Si le joueur possède au moins 75%
+If the player has enough coins;Si le joueur a suffisamment de pièces
+If the player has enough rocks;Si le joueur a suffisamment de pierres
+If the player has enough space;Si le joueur dispose de suffisamment d'espace
+If the player has helped Svidi;Si le joueur a aidé Svidi
+If the player has Karamjan rum;Si le joueur a du rhum Karamjan
+If the player has liquid honey;Si le joueur a du miel liquide
+If the player has molten glass;Si le joueur a du verre fondu
+If the player has no fragments;Si le joueur n'a pas de fragments
+If the player has read the IOU;Si le joueur a lu l'IOU
+If the player has the talisman;Si le joueur possède le talisman
+If the player is missing bread;Si le joueur n'a pas de pain
+If the player is missing items;Si le joueur n'a pas les objets
+If the player is missing trout;Si le joueur n'a pas de truite
+If the player is not disguised;Si le joueur n'est pas déguisé
+If the player lost the camulet;Si le joueur a perdu la camulet
+If the player lost the message;Si le joueur a perdu le message
+If the player lost the package;Si le joueur a perdu le colis
+If the player lost the pendant;Si le joueur a perdu le pendentif
+If the player lost the toolkit;Si le joueur a perdu la boîte à outils
+If the player misses the enemy;Si le joueur rate l'ennemi
+If the player only has red dye;Si le joueur n'a que du colorant rouge
+If the player opposed the cult;Si le joueur s'est opposé au culte
+If the player used an air rune;Si le joueur a utilisé une rune de l'air
+If the player user cooked meat;Si le joueur a utilisé de la viande cuite
+If the player's gender is male;Si le joueur est de sexe masculin
+If the reward is a clue casket;Si la récompense est un coffret d'indices
+If the reward is anything else;Si la récompense est autre chose
+If there is no inventory space;S'il n'y a pas d'espace d'inventaire
+If there is nothing to collect;S'il n'y a rien à récupérer
+If you pick with us a fight...;Si vous cherchez la bagarre avec nous...
+If you'd just try this milk...;Si tu voulais bien goûter ce lait...
+In a cave up in the mountains.;Dans une grotte dans les montagnes.
+In for a penny in for a pound.;Quand on y est, on y reste.
+Information? What information?;Des informations ? Quelles informations ?
+Interesting, very interesting.;Intéressant, très intéressant.
+Is there any way I could help?;Y a-t-il un moyen de vous aider ?
+Is there anything to do there?;Y a-t-il quelque chose à faire là-bas ?
+Is there no way I can see him?;N'y a-t-il aucun moyen que je puisse le voir ?
+Is this going to be a problem?;Est-ce que cela va poser un problème ?
+It certainly is a challenge...;C'est certainement un défi...
+It did seem rather suspicious.;Cela semblait plutôt suspect.
+It is an Amulet of Ghostspeak.;C'est un Amulet of Ghostspeak.
+It is so dull being a ghost...;C'est tellement ennuyeux d'être un fantôme...
+It is, but there is a problem.;C'est vrai, mais il y a un problème.
+It pays better than back home.;Cela paie mieux que chez moi.
+It's over - it's finally over.;C'est fini - c'est enfin fini.
+It's... a very strange weapon?;C'est... une arme très étrange ?
+Just no swim in the hot juice.;Pas de baignade dans le jus chaud.
+Just... plants... and stuff...;Juste... des plantes... et tout ça...
+Knowing you, I guess I didn't.;Vous connaissant, je suppose que non.
+Kovac need a Flat Broad sword.;Kovac a besoin d'une Flat Broad sword.
+Kroy, tell him what you found.;Kroy, dis-lui ce que tu as trouvé.
+Kuani! We will depart at once.;Kuani ! Nous partirons immédiatement.
+Let me take a look at it then.;Laissez-moi y jeter un œil alors.
+Let's get them, [PLAYER_NAME]!;Allons les chercher, [PLAYER_NAME] !
+Let's see what you're selling.;Voyons ce que vous vendez.
+Liam... tell me it isn't true.;Liam... dis-moi que ce n'est pas vrai.
+Look what I have been awarded.;Regardez ce que j'ai reçu.
+Magic, in the Warrior's Guild?;La magie, dans le Warrior's Guild ?
+Make goblins fight each other.;Faites que les gobelins se battent entre eux.
+Managed to steal anything yet?;Vous avez déjà réussi à voler quelque chose ?
+Many greetings esteemed thief.;Salutations, estimé voleur.
+Many have touched this device.;Beaucoup ont touché cet appareil.
+Maybe I could buy one off you?;Peut-être que je pourrais t'en acheter un ?
+Maybe I could kill it somehow?;Peut-être que je pourrais le tuer d'une manière ou d'une autre ?
+me message to the wrong fella.;mon message au mauvais type.
+members of the secret council.;membres du conseil secret.
+might find one of those rings.;pourrais trouver une de ces bagues.
+Mind rune: Really put it down?;Rune de l'esprit : Vraiment la poser ?
+Mmm, let me have another look.;Mmm, laissez-moi jeter un autre coup d'œil.
+Money has been tight lately...;L'argent est serré ces derniers temps...
+Mosol gives you a Wampum belt.;Mosol vous donne un Wampum belt.
+Mosol Rei, that's a nice name.;Mosol Rei, c'est un joli nom.
+Need help finding anyone else?;Besoin d'aide pour trouver quelqu'un d'autre ?
+Neither - I'm a polite person.;Ni l'un ni l'autre - je suis une personne polie.
+Never you mind! It's a secret!;Peu importe ! C'est un secret !
+No suspicion of anything else?;Aucun soupçon d'autre chose ?
+No thanks, I'm not interested.;Non merci, je ne suis pas intéressé.
+No, I don't think I know it...;Non, je ne pense pas le savoir...
+No, I fear the unknown perils.;Non, je crains les périls inconnus.
+No, I have them all here. Why?;Non, je les ai tous ici. Pourquoi ?
+No, I only have space for one.;Non, je n'ai de la place que pour un.
+No, I want to hear this story.;Non, je veux entendre cette histoire.
+No, I'd like to keep my cargo.;Non, j'aimerais garder ma cargaison.
+No, I'm going to stay a while.;Non, je vais rester un moment.
+No, I'm still working on that.;Non, je travaille toujours là-dessus.
+No, it sounds a bit dangerous.;Non, cela semble un peu dangereux.
+No. I think you've had enough.;Non. Je pense que tu en as assez.
+No. They will already be dead.;Non, ils seront déjà morts.
+No. You're wrong. Now go away.;Non. Vous avez tort. Maintenant, partez.
+Nope. Just thought I'd say hi.;Non. Je voulais juste dire bonjour.
+North, past those old barrows.;Au nord, après ces vieux tumulus.
+Not quite as hot as back home.;Pas tout à fait aussi chaud qu'à la maison.
+Not to doubt Big High War God!;Il ne faut pas douter du Grand Dieu de la Grande Guerre !
+Not yet, but I'm sure he will.;Pas encore, mais je suis sûr qu'il le fera.
+Not yet. I'll get right to it.;Pas encore. Je m'y mets tout de suite.
+Not yet. I'll go and get them.;Pas encore. Je vais les chercher.
+Nothing seems to be happening.;Rien ne semble se passer.
+Now bring me the raw pheasant.;Maintenant, apporte-moi le faisan cru.
+Now where is that fool priest?;Maintenant, où est ce prêtre idiot ?
+Now, flee before I attack you!;Maintenant, fuyez avant que je vous attaque !
+Of course, I'll do what I can.;Bien sûr, je ferai ce que je peux.
+Official 1v1 Tournaments group;Groupe officiel des tournois 1v1
+Oh ... no, that's not true ...;Oh... non, ce n'est pas vrai...
+Oh dear...you seem to be dead.;Oh là là... tu sembles être mort.
+Oh HA HA. Thanks for the help!;Oh HA HA. Merci pour l'aide !
+Oh no, not another hypothesis!;Ah non, pas une autre hypothèse !
+Oh no, the kitten has run off!;Oh non, le chaton s'est enfui !
+Oh OK, I'll leave them thanks.;Oh OK, je les laisse, merci.
+Oh wow, you did it! Well done!;Oh wow, tu l'as fait ! Bien joué !
+Oh yes and what might that be?;Ah oui et qu'est-ce que ça pourrait être ?
+Oh yes. If you'd be so kind...;Oh oui. Si vous êtes si aimable...
+Oh, did the General live here?;Oh, le général vivait-il ici ?
+Oh, don't be so simple-minded!;Oh, ne sois pas si simple d'esprit !
+Oh, I shouldn't have told you.;Oh, je n'aurais pas dû te le dire.
+Oh, I'm not sure about that...;Oh, je n'en suis pas sûr...
+Oh, just go talk to the sheep.;Oh, va donc parler aux moutons.
+Oh, sorry I was too excited...;Oh, désolé, j'étais trop enthousiaste...
+Oh, this is exciting isn't it!;Oh, c'est excitant, n'est-ce pas !
+Oh, well thank you, I suppose.;Oh, eh bien, merci, je suppose.
+Oh, you know... your ALIBI?!?!;Oh, tu sais... ton ALIBI ?!?!
+Oh, you're good. Exactly that!;Oh, tu es bon. Exactement ça !
+Oh. Well, here's your message.;Oh. Eh bien, voici votre message.
+Oi matey, leave my beer alone!;Hé mon pote, laisse ma bière tranquille !
+Ok thanks, I'll go and get it.;Ok merci, je vais le chercher.
+Ok, and your speciality is...?;Ok, et ta spécialité est... ?
+Ok, I will bring you some rum.;Ok, je vais t'apporter du rhum.
+Ok, I will see you there then!;Ok, je te verrai là-bas alors !
+Ok, I'll go and look for them.;Ok, je vais aller les chercher.
+Ok, let me know when you have.;Ok, fais-moi savoir quand tu l'auras.
+Ok, ok, it's up on the roof...;Ok, ok, c'est sur le toit...
+Ok, what do you want me to do?;Ok, que veux-tu que je fasse ?
+Okay, here you go - you thief.;OK, voilà, espèce de voleur.
+Okay, I'll head back to Marlo.;D'accord, je retourne voir Marlo.
+Okay, I'll see you in Varrock.;D'accord, je te verrai à Varrock.
+Okay, I'm up for an adventure.;Ok, je suis partant pour l'aventure.
+Okay, okay, I get the picture!;D'accord, d'accord, j'ai compris !
+Okay, thank you for your help.;D'accord, merci pour votre aide.
+Okay. Sounds like a challenge.;D'accord. Cela ressemble à un défi.
+Okay... So what is the answer?;D'accord... Alors, quelle est la réponse ?
+On second thoughts, maybe not.;À la réflexion, peut-être pas.
+Once more you stand before me.;Une fois de plus, tu te tiens devant moi.
+One of them? What do you mean?;L'un d'eux ? Que veux-tu dire ?
+Overall everything seems fine.;Dans l'ensemble, tout semble bien.
+Pathetic fool! Prepare to die!;Imbécile pathétique ! Préparez-vous à mourir !
+Pay 3 baskets of strawberries?;Payer 3 paniers de fraises ?
+Peach? But, aren't you...male?;Pêche ? Mais... n'es-tu pas... un homme ?
+Perfect! Thanks for your help.;Parfait ! Merci pour votre aide.
+Perfect. I'll go look for him.;Parfait. Je vais aller le chercher.
+Perhaps some other time, then.;Peut-être une autre fois, alors.
+Plants. Tail. Poultice. On it.;Plantes. Queue. Cataplasme. Je m'en occupe.
+Player completes the bog event;Le joueur termine l'événement de la tourbière
+Player performs the Cry emote.;Le joueur exécute l'emote Cry.
+Please let me in Dorgesh-city!;S'il vous plaît, laissez-moi entrer dans Dorgesh-city !
+Please! It's really important.;S'il vous plaît ! C'est vraiment important.
+Port Sarim jewellery delivery.;Livraison de bijoux à Port Sarim.
+Post on social media about it.;Publiez à ce sujet sur les réseaux sociaux.
+Pour the potion into the slot?;Verser la potion dans la fente ?
+Press the red button! Quickly!;Appuyez sur le bouton rouge ! Vite !
+Protecting the Lumbridge Guide;Protéger le Lumbridge Guide
+Put him into a pot for dinner.;Mettez-le dans une casserole pour le dîner.
+Rabid Jack! That name again...;Rabid Jack ! Encore ce nom...
+Rag and Bone Man I is started.;Rag and Bone Man I est lancé.
+Ran into him? How do you mean?;Vous êtes tombé sur lui ? Que voulez-vous dire ?
+Really, Ali, there is no need.;Vraiment, Ali, ce n'est pas nécessaire.
+Really? Good work, landlubber!;Vraiment ? Beau travail, marin d'eau douce !
+Really? Well? Who are we then?;Vraiment ? Eh bien ? Qui sommes-nous alors ?
+Really? What kind of benefits?;Vraiment ? Quels types d'avantages ?
+Release! Thank you stranger...;Libérez-moi ! Merci, étranger...
+Return to the Temple of Light?;Retourner au Temple of Light ?
+Right... I think I'm with you.;Bon... je crois que je te suis.
+Romeo spots the Cadava potion.;Romeo repère la potion Cadava.
+Sea trolls emerge from the sea;Les trolls des mers émergent de la mer
+See the plaque on it? It reads;Vous voyez la plaque dessus ? Il est écrit
+See you back here soon I hope!;À bientôt ici, j'espère !
+Seems pretty straight forward!;Cela semble assez simple !
+Sell ALL your archaic emblems?;Vendre TOUS vos emblèmes archaïques ?
+Shall I get them back for you?;Dois-je les récupérer pour vous ?
+She was like a daughter to me!;Elle était comme une fille pour moi !
+Sir Draul notices the message!;Sir Draul remarque le message !
+Skullrot laughed at the gnome.;Skullrot se moqua du gnome.
+Slash Bash spawns and attacks.;Slash Bash apparaît et attaque.
+Smuggled? Sounds a bit shifty.;De la contrebande ? Cela semble un peu louche.
+So boy, what have you learned?;Alors, mon garçon, qu'as-tu appris ?
+So could you imbue my sceptre?;Alors, pourriez-vous imprégner mon sceptre ?
+So did you discover the Abyss?;Alors, avez-vous découvert l'Abyss ?
+So DO you know where they are?;Alors, savez-vous où ils sont ?
+So how can I break this curse?;Alors, comment puis-je briser cette malédiction ?
+So how did Wally kill Delrith?;Alors, comment Wally a-t-il tué Delrith ?
+So how do these rat pits work?;Alors, comment fonctionnent ces fosses à rats ?
+So I can ask one thing of you?;Alors je peux te demander une chose ?
+So I shouldn't trust you then?;Alors je ne devrais pas te faire confiance ?
+So there is nothing we can do?;Donc on ne peut rien faire ?
+So we have the eggs. Now what?;Nous avons donc les œufs. Et maintenant ?
+So what are you doing up here?;Alors qu'est-ce que tu fais ici ?
+So what are you here for then?;Alors pourquoi es-tu ici ?
+So what do you plan to do now?;Alors, que comptez-vous faire maintenant ?
+So what have you found so far?;Alors qu'avez-vous trouvé jusqu'à présent ?
+So what is Nomad really up to?;Alors, que fait vraiment Nomad ?
+So what is she the goddess of?;Alors de quoi est-elle la déesse ?
+So where can I find Excalibur?;Alors, où puis-je trouver Excalibur ?
+So who did it to you? And why?;Alors, qui t'a fait ça ? Et pourquoi ?
+So why didn't you ever get it?;Alors pourquoi ne l'as-tu jamais eu ?
+So why is it important to you?;Alors pourquoi est-ce important pour vous ?
+So you and the Sphinx tell me.;C'est ce que vous me dites, vous et le Sphinx.
+So you don't support the plan?;Donc vous ne soutenez pas le plan ?
+So you're a wise old man, huh?;Alors, tu es un vieil homme sage, hein ?
+So you're not angry at Veliaf?;Donc tu n'es pas en colère contre Veliaf ?
+So, a bunch of marigolds then?;Alors, un bouquet de soucis, alors ?
+So, are you selling something?;Alors, tu vends quelque chose ?
+So, can I have the beans then?;Alors, je peux avoir les haricots ?
+So, how do I make a bird hide?;Alors, comment fabriquer un affût à oiseaux ?
+So, let me get this straight. ;Alors, laissez-moi bien comprendre.
+So, what do you need me to do?;Alors, qu'est-ce que tu veux que je fasse ?
+So, what do you want me to do?;Alors, que veux-tu que je fasse ?
+So... Got the logs for me yet?;Alors... Tu as les bûches pour moi ?
+Solus commands you to die now!;Solus vous ordonne de mourir maintenant !
+Sophia Hughes? The councillor?;Sophia Hughes ? La conseillère ?
+Sorry but your mother and I...;Désolé, mais ta mère et moi...
+Sorry, but I need to head off.;Désolé, mais je dois y aller.
+Sorry, but I'm busy right now.;Désolé, mais je suis occupé en ce moment.
+Sorry, but I'm not interested.;Désolé, mais je ne suis pas intéressé.
+Sorry, I can't stop to talk...;Désolé, je ne peux pas m'arrêter pour parler...
+Sorry, that's too much for me.;Désolé, c'est trop pour moi.
+Sorry, thought this was a zoo.;Désolé, je pensais que c'était un zoo.
+Sorry, you can't come in here.;Désolé, vous ne pouvez pas entrer ici.
+Sorry. Nobody springs to mind.;Désolé. Personne ne me vient à l'esprit.
+Sounds good, what should I do?;Ça a l'air bien, que dois-je faire ?
+Sounds like a plan. Good luck.;Ça ressemble à un plan. Bonne chance.
+Sounds like a very noble goal!;Cela ressemble à un objectif très noble !
+Start the A Soul's Bane quest?;Démarrer la quête A Soul's Bane ?
+Start the Death Plateau quest?;Démarrer la quête Death Plateau ?
+Start the Devious Minds quest?;Démarrer la quête Devious Minds ?
+Start the Eadgar's Ruse quest?;Démarrer la quête Eadgar's Ruse ?
+Start the Getting Ahead quest?;Démarrer la quête Getting Ahead ?
+Start the Jungle Potion quest?;Démarrer la quête Jungle Potion ?
+Start the King's Ransom quest?;Démarrer la quête King's Ransom ?
+Start the Monk's Friend quest?;Démarrer la quête Monk's Friend ?
+Start the Nature Spirit quest?;Démarrer la quête Nature Spirit ?
+Start the Royal Trouble quest?;Démarrer la quête Royal Trouble ?
+Start the Sheep Shearer quest?;Démarrer la quête Sheep Shearer ?
+Start the Shilo Village quest?;Démarrer la quête Shilo Village ?
+Start the Tower of Life quest?;Démarrer la quête Tower of Life ?
+Start the Troll Romance quest?;Démarrer la quête Troll Romance ?
+Start the Witch's House quest?;Démarrer la quête Witch's House ?
+State thy allegiance stranger.;Déclarez votre allégeance, étranger.
+stock 15 Battlestaves per day.;Stockez 15 Battlestaves par jour.
+stock 30 Battlestaves per day.;Stockez 30 Battlestaves par jour.
+Stupid clouds make Glod angry!;Des nuages stupides mettent Glod en colère !
+Submit to the almighty Zulrah.;Soumettez-vous au tout-puissant Zulrah.
+Sure thing, what did you want?;Bien sûr, qu'est-ce que tu voulais ?
+Sure, I'd be honoured to join.;Bien sûr, je serais honoré de me joindre à vous.
+Swap it for the baboon emblem.;Échangez-le contre l'emblème du babouin.
+Swap it for the scarab emblem.;Échangez-le contre l'emblème du scarabée.
+Talk about A Tail of Two Cats.;Parlez d'A Tail of Two Cats.
+Talk about Assistant Le Smith.;Parlez de l'Assistant Le Smith.
+Tamara hands you the talisman.;Tamara vous tend le talisman.
+Tamayu, first son of Timfraku!;Tamayu, premier fils de Timfraku !
+Tamayu, try using this weapon.;Tamayu, essaie d'utiliser cette arme.
+Tell me about crafting armour.;Parlez-moi de la fabrication d'armures.
+Tell me about Doric the dwarf.;Parlez-moi de Doric le nain.
+Tell me about my skills again.;Parlez-moi encore de mes compétences.
+Tell me about natural history.;Parlez-moi d'histoire naturelle.
+Tell me about Pies and Pizzas.;Parlez-moi des tartes et des pizzas.
+Tell me about the Pyromancers.;Parlez-moi des Pyromancers.
+Tell me about the sacred eels.;Parlez-moi des anguilles sacrées.
+Tell me again why you're here.;Redites-moi pourquoi vous êtes ici.
+Tell me more about the Shades.;Parlez-moi encore des Shades.
+Tell me more about these jars.;Parlez-moi encore de ces pots.
+Tell me more of the Shaikahan.;Parlez-moi encore du Shaikahan.
+Ten! Can't ye count that high?;Dix ! Tu ne sais pas compter aussi haut ?
+Thank goodness you've arrived!;Dieu merci, vous êtes arrivé !
+Thank Guthix for your arrival!;Merci à Guthix pour votre arrivée !
+Thank you for letting me know.;Merci de me l'avoir fait savoir.
+Thank you for rescuing Ernest.;Merci d'avoir sauvé Ernest.
+Thank you for the information.;Merci pour l'information.
+Thank you. I need [1-50] more.;Merci. J'ai besoin de [1-50] de plus.
+Thank you. I'll give it a try!;Merci. Je vais essayer !
+Thanks man-thing. Ug so happy!;Merci, chose-humaine. Ug est si heureux !
+Thanks, maybe some other time.;Merci, peut-être une autre fois.
+That is not for us to discuss.;Ce n'est pas à nous d'en discuter.
+That is one very sad creature.;C'est une créature très triste.
+That lectern is rather pretty.;Ce pupitre est plutôt joli.
+That monster wasn't even real!;Ce monstre n'était même pas réel !
+That sounds far too dangerous.;Cela semble beaucoup trop dangereux.
+That sounds like a great idea.;Cela semble être une excellente idée.
+That still only counts as one!;Cela ne compte toujours que pour un !
+That wench must have taken it!;Cette fille a dû le prendre !
+That will be three gold coins.;Cela fera trois pièces d'or.
+That's a pity, I'm not a hero.;C'est dommage, je ne suis pas un héros.
+That's a strange thing to say.;C'est une chose étrange à dire.
+That's correct! Next question.;C'est exact ! Question suivante.
+That's fair enough, I suppose.;C'est assez juste, je suppose.
+That's in level 15 Wilderness!;C'est au niveau 15 de la Wilderness !
+That's in level 17 Wilderness!;C'est au niveau 17 de la Wilderness !
+That's in level 41 Wilderness!;C'est au niveau 41 de la Wilderness !
+That's perfect! Thanks, Reldo.;C'est parfait ! Merci, Reldo.
+That's why I became a guard...;C'est pourquoi je suis devenu garde...
+The assassin captured Jhallan!;L'assassin a capturé Jhallan !
+The balance has been restored.;L'équilibre a été rétabli.
+The Bandit attacks the player.;Le Bandit attaque le joueur.
+The Big High War God happened.;Le Big High War God est apparu.
+The colour is starting to fade;La couleur commence à s'estomper
+The combination seems correct!;La combinaison semble correcte !
+The death? I heard about that.;La mort ? J'en ai entendu parler.
+The Duke shows you a talisman.;Le duc vous montre un talisman.
+The finest store in the world!;La meilleure boutique du monde !
+The human makes a valid point.;L'humain fait valoir un argument valable.
+The last surviving White Tree!;Le dernier White Tree survivant !
+The northernmost urn is empty.;L'urne la plus au nord est vide.
+The player destroys the tables;Le joueur détruit les tables
+The player fights the Hespori.;Le joueur combat l'Hespori.
+The player is dealt 20 damage.;Le joueur subit 20 dégâts.
+The player's screen rumbles...;L'écran du joueur gronde...
+The preform need to be warm...;La préforme doit être chaude...
+The relic! This is a disaster!;La relique ! C'est un désastre !
+The rest of you are dismissed.;Les autres, vous pouvez disposer.
+The salesman stops for breath.;Le vendeur s'arrête pour reprendre son souffle.
+The totem! I... What happened?;Le totem ! Je... Que s'est-il passé ?
+The vyrewatch wants an answer!;La Vyrewatch veut une réponse !
+Then flee again, ignoble hero!;Alors fuyez encore, ignoble héros !
+Then I wish you luck, brother.;Alors je te souhaite bonne chance, mon frère.
+Then it must have been stolen!;Alors il a dû être volé !
+Then speak to me once you are.;Alors reparlez-moi quand vous serez prêt.
+Then we shows them some magic!;Ensuite, nous leur montrons un peu de magie !
+Then you leave me no choice...;Alors tu ne me laisses pas le choix...
+There is a stone quarry nearby;Il y a une carrière de pierre à proximité
+There's always an alternative!;Il y a toujours une alternative !
+They're making a break for it!;Ils tentent de s'échapper !
+This balance is what we serve.;Cet équilibre est ce que nous servons.
+This chest is full of plunder.;Ce coffre est plein de butin.
+This combination is incorrect.;Cette combinaison est incorrecte.
+This is for CHAIvTEA, not you.;C'est pour CHAIvTEA, pas pour vous.
+This is getting very tiresome!;Cela devient très fatigant !
+This is not a good day for me.;Ce n'est pas une bonne journée pour moi.
+This is Thorkir, your majesty.;Voici Thorkir, Votre Majesté.
+This isn't so scary after all!;Ce n'est pas si effrayant après tout !
+This time, try not to drop it.;Cette fois, essayez de ne pas le laisser tomber.
+This will consume the whistle.;Cela consommera le sifflet.
+to avoid the killer scorpions!;pour éviter les scorpions tueurs !
+to observe gnomes, not humans.;pour observer les gnomes, pas les humains.
+to use the Rune Essence mines.;pour utiliser les mines de Rune Essence.
+Training? How do I train them?;Entraînement ? Comment puis-je les former ?
+Trying to enter the Arboretum.;J'essaie d'entrer dans l'Arboretum.
+Understood. [PLAYER_NAME] out.;Compris. [PLAYER_NAME] terminé.
+Urrrgh! My Arm feeling sick...;Urrrgh ! My Arm se sent malade...
+Want a lift to Port Phasmatys?;Vous voulez qu'on vous emmène à Port Phasmatys ?
+Want... no, need... your help.;Je veux... non, j'ai besoin... de votre aide.
+Was there anything you wanted?;Y avait-il quelque chose que vous vouliez ?
+We are indefatigable Gnomes...;Nous sommes des Gnomes infatigables...
+We do not employ outerlanders.;Nous n'employons pas d'étrangers.
+We don't have any thanks! Bye!;Nous n'en avons pas, merci ! Au revoir !
+We taught selves to be mighty!;Nous avons appris à être puissants !
+We'd be throwing lives away...;Nous gâcherions des vies...
+Welcome to our humble village.;Bienvenue dans notre humble village.
+Welcome to the Burrow, hunter.;Bienvenue dans le Burrow, chasseur.
+Well done, matey! Here you go!;Bravo, mon pote ! Tiens, voilà !
+Well done, that's very clever.;Bravo, c'est très intelligent.
+Well hand them over here then.;Eh bien, remettez-les ici alors.
+Well I'll be a monkey's uncle!;Eh bien, je veux être pendu !
+Well I'm not backing down now.;Eh bien, je ne recule pas maintenant.
+Well it's worth a look anyway.;Eh bien, ça vaut le coup d'œil quand même.
+Well those are some big doors.;Eh bien, ce sont de grandes portes.
+Well, come back when you have.;Eh bien, revenez quand vous l'aurez fait.
+Well, he's clearly a busy man.;Eh bien, c'est clairement un homme occupé.
+Well, I hope it helps, iknami.;Eh bien, j'espère que ça aide, iknami.
+Well, I hope you find it soon.;Eh bien, j'espère que vous le trouverez bientôt.
+Well, some gold would be nice.;Eh bien, un peu d'or serait bien.
+Well, that sounds easy enough!;Eh bien, cela semble assez simple !
+Well, that's a stroke of luck.;Eh bien, c'est un coup de chance.
+Well, that's quite the honour.;Eh bien, c'est tout un honneur.
+Well, the solution is obvious.;Eh bien, la solution est évidente.
+What about a different colour?;Et pourquoi pas une couleur différente ?
+What are the ingredients then?;Quels sont alors les ingrédients ?
+What are these mines used for?;À quoi servent ces mines ?
+What are you doing on my land?;Que faites-vous sur mon terrain ?
+What are you still doing here?;Que faites-vous encore ici ?
+What are you two on about now?;De quoi parlez-vous tous les deux, encore ?
+What are you waiting here for?;Qu'attendez-vous ici ?
+What brings you to the castle?;Qu'est-ce qui vous amène au château ?
+What can I do to help an ogre?;Que puis-je faire pour aider un ogre ?
+What can I help you with then?;En quoi puis-je vous aider alors ?
+What can I say, I'm impressed.;Que puis-je dire, je suis impressionné.
+What can you see in the crate?;Que voyez-vous dans la caisse ?
+What did I do to deserve this?;Qu'ai-je fait pour mériter ça ?
+What did you think, Grimgnash?;Qu'en avez-vous pensé, Grimgnash ?
+What do I need to weave sacks?;De quoi ai-je besoin pour tisser des sacs ?
+What do I usually eat for tea?;Qu'est-ce que je mange habituellement pour le thé ?
+What do you know of this mage?;Que savez-vous de ce mage ?
+What do you want me to do now?;Que voulez-vous que je fasse maintenant ?
+What do you want, small t'ing?;Que veux-tu, petite chose ?
+What do you want? Information?;Que voulez-vous ? Des informations ?
+What do you want? Leave us be!;Que voulez-vous ? Laissez-nous tranquilles !
+What do you wish to ask about?;Sur quoi souhaitez-vous poser des questions ?
+What does the inscription say?;Que dit l'inscription ?
+What exactly is a jinx anyway?;Qu'est-ce qu'un mauvais sort, au juste ?
+What if I offered you a drink?;Et si je vous offrais un verre ?
+What is it that you're mining?;Qu'est-ce que vous extrayez ?
+What is that supposed to mean?;Qu'est-ce que ça veut dire ?
+What is that thing? A commorb?;C'est quoi ce truc ? Un commorb ?
+What is the Achievement Diary?;Qu'est-ce que le Journal des réalisations ?
+What is this strange fountain?;Quelle est cette étrange fontaine ?
+What is your favourite scroll?;Quel est votre parchemin préféré ?
+What is your opinion, Murowoi?;Quelle est votre opinion, Murowoi ?
+What kind of help do you need?;De quel type d'aide avez-vous besoin ?
+What manner of beings are you?;Quelle sorte d'êtres êtes-vous ?
+What materials would you need?;De quels matériaux auriez-vous besoin ?
+What sort of password is that?;Quel genre de mot de passe est-ce ?
+What the - what was that for?!;Qu'est-ce que... c'était pour quoi, ça ?!
+What the... You're not Kaleef!;Qu'est-ce que... Vous n'êtes pas Kaleef !
+What was the name of your god?;Quel était le nom de votre dieu ?
+What we do now, [PLAYER_NAME]?;Que faisons-nous maintenant, [PLAYER_NAME] ?
+What will happen if you don't?;Que se passera-t-il si vous ne le faites pas ?
+What will happen with Amascut?;Que va-t-il se passer avec Amascut ?
+What will I be doing in there?;Qu'est-ce que je vais faire là-dedans ?
+What's going on, your Majesty?;Que se passe-t-il, Votre Majesté ?
+What's the best way to travel?;Quelle est la meilleure façon de voyager ?
+What's the Creature Graveyard?;Qu'est-ce que le Creature Graveyard ?
+What's the Enchanting Chamber?;Qu'est-ce que l'Enchanting Chamber ?
+What's the problem with Jimmy?;Quel est le problème avec Jimmy ?
+What, on your ship! No thanks!;Quoi, sur votre bateau ! Non merci !
+What, you actually killed him?;Quoi, vous l'avez vraiment tué ?
+What? Can't you see I'm busy?!;Quoi ? Vous ne voyez pas que je suis occupé ?!
+What? Seriously? Zombie monks?;Quoi ? Sérieusement ? Des moines zombies ?
+What? Sorry? Please calm down!;Quoi ? Pardon ? S'il vous plaît, calmez-vous !
+What? We didn't take anything!;Quoi ? Nous n'avons rien pris !
+What?! Glough?! With a demon?!;Quoi ?! Glough ?! Avec un démon ?!
+Whata are you-a talking about?;De quoi tu parles ?
+Where are Neitiznot's militia?;Où est la milice de Neitiznot ?
+Where are you going with this?;Où voulez-vous en venir ?
+Where can I find Outer Fortis?;Où puis-je trouver Outer Fortis ?
+Where can I find these beings?;Où puis-je trouver ces êtres ?
+Where can I find this boatman?;Où puis-je trouver ce batelier ?
+Where can I get these berries?;Où puis-je me procurer ces baies ?
+Where do I find this... Jimmy?;Où puis-je trouver ce... Jimmy ?
+Where do I get all this stuff?;Où puis-je trouver tout ça ?
+Where do I get an eye of newt?;Où puis-je trouver un œil de triton ?
+Where do I get ectoplasm from?;D'où puis-je obtenir de l'ectoplasme ?
+Where do I obtain these bones?;Où puis-je me procurer ces os ?
+Where is the fleet, currently?;Où est la flotte, actuellement ?
+Who are (Dramatic pause) THEY?;Qui sont (pause dramatique) ILS ?
+Who goes there? Friend or foe?;Qui va là ? Ami ou ennemi ?
+Why are you making this weird?;Pourquoi rendez-vous cela bizarre ?
+Why are you not still sailing?;Pourquoi ne naviguez-vous plus ?
+Why are you still here though?;Mais pourquoi êtes-vous encore là ?
+Why are you talking like that?;Pourquoi parlez-vous comme ça ?
+Why can't you get it yourself?;Pourquoi ne pouvez-vous pas l'obtenir vous-même ?
+Why don't you like it anymore?;Pourquoi ne l'aimez-vous plus ?
+Why have you summoned us here?;Pourquoi nous avez-vous convoqués ici ?
+Why not tell her how you feel?;Pourquoi ne pas lui dire ce que vous ressentez ?
+Why was it called Ah Za Rhoon?;Pourquoi s'appelait-il Ah Za Rhoon ?
+Why were there punished again?;Pourquoi ont-ils été à nouveau punis ?
+Why would you want to do that?;Pourquoi voudriez-vous faire ça ?
+Why? So you can run off again?;Pourquoi ? Pour que vous puissiez vous enfuir à nouveau ?
+Will you pack your things now?;Allez-vous préparer vos affaires maintenant ?
+Will you take me to the atoll?;Voulez-vous m'emmener à l'atoll ?
+With at least one Vet'ion kill;Avec au moins un Vet'ion tué
+Won't a gold plated helmet do?;Un casque plaqué or ne fera-t-il pas l'affaire ?
+Would you like a redberry pie?;Voulez-vous une tarte aux baies rouges ?
+Would you like to buy a drink?;Souhaitez-vous acheter un verre ?
+Would you like to take a look?;Souhaitez-vous y jeter un œil ?
+Wow, trying a guilt trip much?;Wow, tu essaies de me faire culpabiliser ?
+Xamphur approaches the player.;Xamphur s'approche du joueur.
+Yeah, but what does that mean?;Ouais, mais qu'est-ce que ça veut dire ?
+Yeah, I'll give it another go.;Ouais, je vais réessayer.
+Yep, could be looking all day!;Oui, on pourrait chercher toute la journée !
+Yes - Aunty gave me a new toy!;Oui - tante m'a donné un nouveau jouet !
+Yes actually, what's involved?;Oui, en fait, qu'est-ce que ça implique ?
+Yes actually, what've you got?;Oui, en fait, qu'est-ce que vous avez ?
+Yes if you pay for it with GP.;Oui, si vous le payez en GP.
+Yes! A pet human called Frank.;Oui ! Un humain de compagnie appelé Frank.
+Yes! The helm... and the hook!;Oui ! Le gouvernail... et le crochet !
+Yes, a gift fit for my prince!;Oui, un cadeau digne de mon prince !
+Yes, can I work out front now?;Oui, puis-je travailler devant maintenant ?
+Yes, choose a new destination.;Oui, choisissez une nouvelle destination.
+Yes, I do as a matter of fact.;Oui, en fait.
+Yes, I have all the materials.;Oui, j'ai tout le matériel.
+Yes, I have seen her actually!;Oui, je l'ai vue, en fait !
+Yes, I have two sets of robes!;Oui, j'ai deux ensembles de robes !
+Yes, I like the sound of this!;Oui, ça me plaît !
+Yes, I think I've heard of it.;Oui, je pense en avoir entendu parler.
+Yes, I will get you materials.;Oui, je vais vous procurer du matériel.
+Yes, I would like my axe back.;Oui, je voudrais récupérer ma hache.
+Yes, I'll go and look for him.;Oui, je vais aller le chercher.
+Yes, I'll take a look at them.;Oui, je vais y jeter un œil.
+Yes, no more trouble from her.;Oui, plus de problèmes de sa part.
+Yes, recover it without cargo.;Oui, récupérez-le sans cargaison.
+Yes, they're getting on great.;Oui, ils s'entendent très bien.
+Yes, yes it is. VERY abnormal.;Oui, oui, ça l'est. TRÈS anormal.
+Yes, yes, yes. Now off you go!;Oui, oui, oui. Maintenant, filez !
+Yes, you probably should have.;Oui, vous auriez probablement dû.
+Yes. Now, let's be on our way.;Oui. Maintenant, mettons-nous en route.
+Yes. They should be here soon.;Oui. Ils devraient être là bientôt.
+You add the stone to the wall.;Vous ajoutez la pierre au mur.
+You already have one of those.;Vous en avez déjà un.
+You are wise for one so young.;Vous êtes sage pour quelqu'un de si jeune.
+You aren't carrying any coins.;Vous n'avez aucune pièce sur vous.
+You arrive safely in Taverley.;Vous arrivez sain et sauf à Taverley.
+You create an origami balloon.;Vous créez un ballon en origami.
+You dig through the compost...;Vous fouillez dans le compost...
+You expect me to believe that?;Vous pensez que je vais croire ça ?
+You find a book on Necromancy.;Vous trouvez un livre sur la nécromancie.
+You find a selection of herbs.;Vous trouvez une sélection d'herbes.
+You got da goutweedy lump yet?;Tu as déjà le morceau de goutweed ?
+You have got to be kidding me?;Vous plaisantez, j'espère ?
+You have returned! Is it done?;Vous êtes de retour ! Est-ce que c'est fait ?
+You manage to cook a fishcake.;Vous parvenez à cuisiner une galette de poisson.
+You missed all the excitement!;Vous avez raté tout le spectacle !
+You need a Prayer level of 47.;Vous avez besoin d'un niveau de Prayer de 47.
+You not been to dreamland yet?;Vous n'êtes pas encore allé au pays des rêves ?
+You put some logs on the pyre.;Vous mettez des bûches sur le bûcher.
+You ready to answer questions?;Êtes-vous prêt à répondre aux questions ?
+You really think he'd do that?;Vous pensez vraiment qu'il ferait ça ?
+You should learn some respect!;Vous devriez apprendre le respect !
+You show Rantz the ogre arrow.;Vous montrez à Rantz la flèche d'ogre.
+You show the tankard to Grish.;Vous montrez la chope à Grish.
+You swim out into the water...;Vous nagez dans l'eau...
+You take a very deep breath...;Vous respirez très profondément...
+You tell-a me your answer, si?;Tu me dis ta réponse, si ?
+You think you're tough do you?;Vous vous croyez fort, hein ?
+You tickle the gnome's feet...;Vous chatouillez les pieds du gnome...
+You trust the human with this?;Vous faites confiance à l'humain pour ça ?
+You walk back out of the tent.;Vous sortez de la tente.
+You will be the greatest bard!;Vous serez le plus grand barde !
+You will respect my authority!;Vous respecterez mon autorité !
+You won't be able to re-enter.;Vous ne pourrez pas rentrer.
+You're ahead of the game then!;Vous avez alors une longueur d'avance !
+You're in serious trouble now!;Vous avez de sérieux ennuis maintenant !
+You're lying. I look dreadful.;Vous mentez. J'ai l'air horrible.
+You've found Glough's Journal!;Vous avez trouvé Glough's Journal !
+You... you've come to free me?;Vous... vous êtes venu pour me libérer ?
+Your arm is pleased to see me?;Votre bras est content de me voir ?
+Your guess is as good as ours.;Votre supposition vaut la nôtre.
+Your hands are covered in mud.;Vos mains sont couvertes de boue.
+Your name is... [PLAYER_NAME]!;Votre nom est... [PLAYER_NAME] !
+Zanik! It's me, [PLAYER_NAME]!;Zanik ! C'est moi, [PLAYER_NAME] !
+Zuma must have done something!;Zuma a dû faire quelque chose !
+'Big Daddy'? Do you mean the K-;« Big Daddy » ? Vous voulez dire le K-
+'The CAT'? She's not 'THE CAT'!;« Le CHAT » ? Elle n'est pas « LE CHAT » !
+(Arhein Store interface opens.);(L'interface d'Arhein Store s'ouvre.)
+(Continues with meat dialogue.);(Le dialogue sur la viande se poursuit.)
+(If Druidic Ritual is completed;(Si Druidic Ritual est terminé
+(If Gertrude's Cat is completed;(Si Gertrude's Cat est terminé
+(If Legends' Quest is completed;(Si Legends' Quest est terminé
+(If Making History is completed;(Si Making History est terminé
+(If Murder Mystery is completed;(Si Murder Mystery est terminé
+(If Romeo & Juliet is completed;(Si Romeo & Juliet est terminé
+(If Rune Mysteries is completed;(Si Rune Mysteries est terminé
+(If Temple of Ikov is completed;(Si Temple of Ikov est terminé
+(If The Grand Tree is completed;(Si The Grand Tree est terminé
+(If The Lost Tribe is completed;(Si The Lost Tribe est terminé
+(If the player is holding a dye;(Si le joueur tient un colorant
+(If the player lost their apron;(Si le joueur a perdu son tablier
+(If Vampyre Slayer is completed;(Si Vampyre Slayer est terminé
+(If Witch's Potion is completed;(Si Witch's Potion est terminé
+(Iwazaru grabs you by the arm) ;(Iwazaru vous attrape par le bras)
+(Pipe machine interface opens.);(L'interface de la machine à tuyaux s'ouvre.)
+(Player receives a dream vial.);(Le joueur reçoit une fiole de rêve.)
+(Player receives a puzzle box.);(Le joueur reçoit une boîte à énigmes.)
+(Player receives Glough's key.);(Le joueur reçoit Glough's key.)
+(Player receives Lumber order.);(Le joueur reçoit Lumber order.)
+(Player receives some red dye.);(Le joueur reçoit du colorant rouge.)
+(Player receives Waterskin(4).);(Le joueur reçoit Waterskin(4).)
+(Player returns to Lunar Isle.);(Le joueur retourne à Lunar Isle.)
+(Solus casts Flames of Zamorak);(Solus lance Flames of Zamorak)
+(The player takes some damage.);(Le joueur subit des dégâts.)
+) I gave the man Daconia rocks.;) J'ai donné à l'homme des pierres Daconia.
+) Remove the statue's right arm;) Retirez le bras droit de la statue
+) Remove the statue's right leg;) Retirez la jambe droite de la statue
+) Swap it for the human emblem.;) Échangez-le contre l'emblème humain.
+) Would you like to buy my fur?;) Souhaitez-vous acheter ma fourrure ?
+... since Glough used to visit.;... puisque Glough venait en visite.
+...and a huge heap of treasure!;...et un énorme tas de trésors !
+...in the middle of the desert.;...au milieu du désert.
+...nothing wrrrrong whatsoever!;...absolument rien de grave !
+...What? I told you to decline!;...Quoi ? Je vous ai dit de refuser !
+1 Using items on the bank camel;1 Utiliser des objets sur le chameau de banque
+1.1 Before having paid Banisoch;1.1 Avant d'avoir payé Banisoch
+1.11.3 Climbing up the mud pile;1.11.3 Grimper sur le tas de boue
+1.2 After Throne of Miscellania;1.2 Après Throne of Miscellania
+1.2 Board rowboat to the island;1.2 Montez à bord d'une barque jusqu'à l'île
+1.2 Searching the smashed table;1.2 Recherche de la table brisée
+1.2 Talking to her in the Nexus;1.2 Lui parler dans le Nexus
+1.2.1 Searching the table again;1.2.1 Fouiller à nouveau la table
+1.4 Entering the Tower of Magic;1.4 Entrer dans la Tower of Magic
+1.5 Reading the mysterious note;1.5 Lire la mystérieuse note
+1.8 Talking to Disciple of Yama;1.8 Parler au Disciple of Yama
+10.1 Failing on the first stage;10.1 Échouer lors de la première étape
+10.3 Failing on the final stage;10.3 Échouer lors de la dernière étape
+10.4 Shooting at the hull again;10.4 Tirer à nouveau sur la coque
+11 Checking the Entrana sandpit;11 Vérifier le bac à sable d'Entrana
+11 Climbing down to the railway;11 Descendre au chemin de fer
+11 Scanning the second location;11 Scanner le deuxième emplacement
+11.2 Gaining the first sanctity;11.2 Acquérir la première sainteté
+13 Now you've stolen the jewels;13 Maintenant, vous avez volé les bijoux
+13 Scanning at Champion's Guild;13 Scanner à la Champion's Guild
+14 Scanning the fourth location;14 Scanner le quatrième emplacement
+14.1 Entering the Grand Library;14.1 Entrer dans le Grand Library
+19.2 Talking to a Street urchin;19.2 Parler à un Street urchin
+2 Aris after starting the quest;2 Aris après avoir commencé la quête
+2 Investigating the disturbance;2 Enquêter sur la perturbation
+2 Obtaining Grimgnash's feather;2 Obtenir la plume de Grimgnash
+2 Talking to Shilop and Wilough;2 Parler à Shilop et Wilough
+2 The various favours are asked;2 Les différentes faveurs sont demandées
+2.1 Attempting to open the gate;2.1 Tenter d'ouvrir le portail
+2.1 Before building the hideout;2.1 Avant de construire la cachette
+2.1 Climbing down the Staircase;2.1 Descendre l'escalier
+2.1 Searching the vanilla plant;2.1 Fouiller le plant de vanille
+2.16.2 Looking at the Sculpture;2.16.2 Regarder la sculpture
+2.2 Searching the leather crate;2.2 Fouiller la caisse en cuir
+2.2 Speaking with Lord Iorwerth;2.2 Parler à Lord Iorwerth
+2.2.1 Speaking to the old crone;2.2.1 Parler à la vieille femme
+2.3 Use spade on Mound of earth;2.3 Utiliser une pelle sur un monticule de terre
+2.3.4 Inspecting the power grid;2.3.4 Inspecter le réseau électrique
+2.4 Talking to Wizard Cromperty;2.4 Parler à Wizard Cromperty
+2.40 Using chisel on bone shard;2.40 Utiliser un ciseau sur un fragment d'os
+2.5 Crossing the stepping stone;2.5 Franchir la pierre de gué
+2.5 Searching outside the house;2.5 Recherche à l'extérieur de la maison
+2.7 Breaking the smashed window;2.7 Briser la vitre cassée
+2.8 Using a magnet on the mouse;2.8 Utiliser un aimant sur la souris
+2.9 Open door to the north-west;2.9 Ouvrir la porte au nord-ouest
+20 Sealing the Underground Pass;20 Sceller l'Underground Pass
+20.1 Meeting with Lord Iorwerth;20.1 Rencontre avec Lord Iorwerth
+21.1 The Fragment freed at last;21.1 Le Fragment enfin libéré
+3 Burntof, master of explosives;3 Burntof, maître des explosifs
+3 Talking to the Restless ghost;3 Parler au Restless Ghost
+3.1 Slashing the wrong painting;3.1 Taillader le mauvais tableau
+3.1 Talking to a cured villager;3.1 Parler à un villageois guéri
+3.1 Talking to the Wise Old Man;3.1 Parler au Wise Old Man
+3.10 After using shrimp on fire;3.10 Après avoir utilisé des crevettes sur le feu
+3.10 Completing Tassie's favour;3.10 Accomplir la faveur de Tassie
+3.12 Completing Horvik's favour;3.12 Accomplir la faveur d'Horvik
+3.13 Pass through Magic barrier;3.13 Traverser la barrière magique
+3.2 Talking to the Wise Old Man;3.2 Parler au Wise Old Man
+3.2 Using rope on the Dead Tree;3.2 Utiliser une corde sur l'arbre mort
+3.2 Using vodka on aviary hatch;3.2 Utiliser de la vodka sur la trappe de la volière
+3.3 Fixing the pressure machine;3.3 Réparer la machine à pression
+3.3 Talking to a Menaphite Thug;3.3 Parler à un Menaphite Thug
+3.4 Studying Thalzar's map part;3.4 Étudier la partie de la carte de Thalzar
+3.4 Talking to Oldak with Zanik;3.4 Parler à Oldak avec Zanik
+3.5 Using a rope on the crevice;3.5 Utiliser une corde sur la crevasse
+3.8.5 Returning with the sample;3.8.5 Revenir avec l'échantillon
+3.9 Talking to the Monkey guard;3.9 Parler au Monkey guard
+4 Delivering the research notes;4 Remettre les research notes
+4 Entering the Brine Rat Cavern;4 Entrer dans la Brine Rat Cavern
+4 Looking for Miazrqa's pendant;4 À la recherche du pendentif de Miazrqa
+4.1 Returning to the alchemists;4.1 Retour aux alchimistes
+4.1 Talking to the Wise Old Man;4.1 Parler au Wise Old Man
+4.10 Talking to the Odd Old Man;4.10 Parler à l'Odd Old Man
+4.2 Defeating the Menaphite Akh;4.2 Vaincre le Menaphite Akh
+4.2.2 Talking to Wizard Persten;4.2.2 Parler à Wizard Persten
+4.3.2 Talking to the cook again;4.3.2 Parler à nouveau au cuisinier
+4.4 After repairing the machine;4.4 Après avoir réparé la machine
+4.4 Returning to the navigators;4.4 Retour aux navigateurs
+4.4 Speaking to Myreque members;4.4 Parler aux membres de Myreque
+4.5 Asking Sigmund about H.A.M.;4.5 Interroger Sigmund à propos de H.A.M.
+4.5.1 'Transmute' the Alchemist;4.5.1 « Transmute » l'alchimiste
+4.9 Talking to Apprentice Felix;4.9 Parler à Apprentice Felix
+5.17 Talking to the guard again;5.17 Parler à nouveau au garde
+5.17.3 Trying to chop his trees;5.17.3 Essayer de couper ses arbres
+5.2 Entering south-east Varrock;5.2 Entrer dans le sud-est de Varrock
+5.2 Talking to a Menaphite Thug;5.2 Parler à un Menaphite Thug
+5.2.8 Getting tips from Jethick;5.2.8 Obtenir des conseils de Jethick
+5.3.1 Talking to Prescott again;5.3.1 Parler à nouveau à Prescott
+5.4 Attempting bank with Arnold;5.4 Tenter d'utiliser la banque avec Arnold
+5.6 Reparing the Lady Lumbridge;5.6 Réparer le Lady Lumbridge
+6 Getting the key from Traiborn;6 Obtenir la clé de Traiborn
+6.10 Taking the phoenix feather;6.10 Prendre la phoenix feather
+6.10.1 Searching Glough's chest;6.10.1 Fouiller le coffre de Glough
+6.10.5 When speaking to Charlie;6.10.5 En parlant à Charlie
+6.2.8 Talking to the town crier;6.2.8 Parler au crieur public
+6.4 Talking to a ghost villager;6.4 Parler à un villageois fantôme
+6.4 Talking to a Menaphite Thug;6.4 Parler à un Menaphite Thug
+6.5 Talking to Ali the Operator;6.5 Parler à Ali the Operator
+6.7 After talking to Sir Prysin;6.7 Après avoir parlé à Sir Prysin
+7.1.1 Using any item on Ramarno;7.1.1 Utiliser n'importe quel objet sur Ramarno
+7.4 Talking to a Menaphite Thug;7.4 Parler à un Menaphite Thug
+7.5 Chopping down the beanstalk;7.5 Couper la tige de haricot
+8 Searching for the secret room;8 À la recherche de la pièce secrète
+8.1 Making the rose tinted lens;8.1 Fabriquer la rose tinted lens
+8.1 Talking to the Wise Old Man;8.1 Parler au Wise Old Man
+8.2 Talking to Ali the Operator;8.2 Parler à Ali the Operator
+8.4 Talking to the Herman again;8.4 Parler à nouveau à Herman
+8.5 Talking to Betty afterwards;8.5 Parler à Betty ensuite
+9.1 Using the ogre bow on Rantz;9.1 Utiliser l'ogre bow sur Rantz
+9.2 Talking to Ali the Operator;9.2 Parler à Ali the Operator
+9.4 Talking to Sandy afterwards;9.4 Parler à Sandy ensuite
+<col=000000>No thank you.</col>;<col=000000>Non merci.</col>
+<col=000000>So, what now?</col>;<col=000000>Et maintenant ?</col>
+<col=000000>That's right.</col>;<col=000000>C'est vrai.</col>
+<col=000000>You ask them!</col>;<col=000000>Vous leur demandez !</col>
+<str>Observe recent party</str>;<str>Observer un groupe récent</str>
+[1] About that job I'm doing...;[1] À propos de ce travail que je fais...
+[2] About the missing people...;[2] À propos des personnes disparues...
+[2] I am a travelling explorer.;[2] Je suis un explorateur itinérant.
+[2] What happened to your head?;[2] Qu'est-il arrivé à votre tête ?
+[2] Why is everyone so hostile?;[2] Pourquoi tout le monde est-il si hostile ?
+[3] I seek the sword Excalibur.;[3] Je cherche l'épée Excalibur.
+[3] Tell me more about the job.;[3] Dites-m'en plus sur le travail.
+[number of banknotes x 5] coins;[number of banknotes x 5] pièces
+[PLAYER_NAME]! Good t' see you!;[PLAYER_NAME] ! Ravi de vous voir !
+A dragon, that sounds like fun!;Un dragon, ça a l'air amusant !
+A dragon, that sounds like fun.;Un dragon, ça a l'air amusant.
+A goblin might have dropped it.;Un gobelin l'aurait peut-être laissé tomber.
+A good deal and I'm sure of it!;Une bonne affaire et j'en suis sûr !
+A human knows ancient greeting?;Un humain connaît les salutations anciennes ?
+A nice thought, but unlikely...;Une belle idée, mais peu probable...
+A royal blouse & skirt, please.;Un chemisier et une jupe royaux, s'il vous plaît.
+A Seal of Passage? What's that?;Un Seal of Passage ? Qu'est-ce que c'est ?
+About that sacred ogre relic...;À propos de cette relique sacrée d'ogre...
+About the people of Rellekka...;À propos des habitants de Rellekka...
+About thirty seconds, I reckon.;Une trentaine de secondes, je pense.
+Accept the warning and proceed?;Accepter l'avertissement et continuer ?
+Access to the city sounds nice.;L'accès à la ville semble agréable.
+Actually he sold you out for...;En fait, il vous a trahi pour...
+Actually I think I did most of-;En fait, je pense que j'ai fait la plupart de-
+Actually I think I'll run away!;En fait, je pense que je vais m'enfuir !
+Actually I'd like to stay here.;En fait, j'aimerais rester ici.
+Actually, I'll leave you alone.;En fait, je vais vous laisser tranquille.
+Actually, I've changed my mind.;En fait, j'ai changé d'avis.
+Ah, [PLAYER_NAME]. You made it.;Ah, [PLAYER_NAME]. Vous avez réussi.
+Ah, of course. Those old ruins.;Ah, bien sûr. Ces vieilles ruines.
+Ah, yes. I helped sort that out;Ah, oui. J'ai aidé à régler ça
+Ah, yes. Shame. Got to go. Bye.;Ah, oui. Dommage. Je dois y aller. Au revoir.
+Ah... well, glad to be of help.;Ah... eh bien, je suis heureux de pouvoir vous aider.
+Ahoy there! All set for a dive?;Ohé ! Prêt pour une plongée ?
+Alright! Ready to make history?;Bien ! Prêt à entrer dans l'histoire ?
+Alright, I've made my decision.;Très bien, j'ai pris ma décision.
+Alright, you talked me into it.;Très bien, vous m'avez convaincu.
+An enhanced blisterwood sickle.;Une blisterwood sickle améliorée.
+An unofficial religious belief!;Une croyance religieuse non officielle !
+And a strength grows within us!;Et une force grandit en nous !
+And eggs? Where are they found?;Et les œufs ? Où les trouve-t-on ?
+And how often does that happen?;Et à quelle fréquence cela arrive-t-il ?
+And I can take whatever I want?;Et je peux prendre ce que je veux ?
+And if she is alive? Then what?;Et si elle est vivante ? Et alors ?
+And my house is situated where?;Et ma maison est située où ?
+And these weapons can help her?;Et ces armes peuvent l'aider ?
+And what a great bard he makes!;Et quel grand barde il fait !
+And what am I making with them?;Et qu'est-ce que je fais avec eux ?
+And what do you gain from this?;Et qu'est-ce que vous y gagnez ?
+And what does this business do?;Et à quoi sert cette entreprise ?
+And what of the Calsidiu stuff?;Et qu'en est-il des trucs de Calsidiu ?
+And where would you like to go?;Et où aimeriez-vous aller ?
+And you don't know who that is?;Et vous ne savez pas qui c'est ?
+And you think they can help us?;Et vous pensez qu'ils peuvent nous aider ?
+And you want me to investigate?;Et vous voulez que j'enquête ?
+Any ideas where I should start?;Des idées sur où commencer ?
+Any tips on finding this thing?;Des conseils pour trouver cette chose ?
+Anything else I can do for you?;Que puis-je faire d'autre pour vous ?
+Anything else you need to know?;Y a-t-il autre chose que vous devez savoir ?
+Anything happening around here?;Il se passe quelque chose par ici ?
+Anything, you just need to ask!;N'importe quoi, il vous suffit de demander !
+Anytime, Rookie. Anything else?;Quand vous voulez, Rookie. Autre chose ?
+Apparently humans are invading!;Apparemment, les humains envahissent !
+Are you Bonafido by any chance?;Êtes-vous Bonafido, par hasard ?
+Are you going to charge me too?;Allez-vous me facturer aussi ?
+Are you ready to go to the Zoo?;Êtes-vous prêt à aller au zoo ?
+Are you suggesting I steal one?;Êtes-vous en train de suggérer que j'en vole un ?
+Are you sure you want to enter?;Êtes-vous sûr de vouloir entrer ?
+Are you sure you want to leave?;Êtes-vous sûr de vouloir partir ?
+Are you sure you wish to enter?;Êtes-vous sûr de vouloir entrer ?
+Are you sure you wish to leave?;Êtes-vous sûr de vouloir partir ?
+Are you sure you wish to travel;Êtes-vous sûr de vouloir voyager
+Are you trying to get me fired?;Essayez-vous de me faire virer ?
+Arr, [lad/lass]! That they are!;Arr, [lad/lass] ! C'est ce qu'ils sont !
+Arr, that he will. I'll tell...;Arr, il le fera. Je vais le dire...
+Ask about the Holy Grail Quest.;Renseignez-vous sur la quête Holy Grail.
+Ask it to start gathering junk?;Lui demander de commencer à collecter des déchets ?
+Aw no... I hate those things...;Oh non... je déteste ces choses...
+Aye! The far off land of Sarim!;Oui ! Le pays lointain de Sarim !
+Aye, 'tis a fair day my friend.;Oui, c'est une belle journée, mon ami.
+Be they heroic, brave and true?;Seront-ils héroïques, courageux et fidèles ?
+Black Knight? Why are you here?;Black Knight ? Pourquoi êtes-vous ici ?
+Blood rune: Really put it down?;Blood rune : Vraiment le déposer ?
+Bob didn't come home this week.;Bob n'est pas rentré cette semaine.
+bombard a small town I'd wager!;bombardez une petite ville, je parierais !
+Bring 'em here and wake 'em up.;Amenez-les ici et réveillez-les.
+But can I do something for you?;Mais puis-je faire quelque chose pour vous ?
+But I didn't accept anything...;Mais je n'ai rien accepté...
+But the council kept control...;Mais le conseil a gardé le contrôle...
+But, but, it fell on the floor!;Mais, mais, il est tombé par terre !
+Buy all the runes for [amount].;Achetez toutes les runes pour [amount].
+Bwana! Have you found Ungadulu?;Bwana ! Avez-vous trouvé Ungadulu ?
+Can I buy a Skillcape of Range?;Puis-je acheter une Skillcape of Range ?
+Can I climb down that hole now?;Puis-je descendre dans ce trou maintenant ?
+Can I fish here instead of you?;Puis-je pêcher ici à votre place ?
+Can I get a fish for this bowl?;Puis-je avoir un poisson pour ce bol ?
+Can I have a new essence pouch?;Puis-je avoir une nouvelle essence pouch ?
+Can I have a newspaper, please?;Puis-je avoir un journal, s'il vous plaît ?
+Can I have access to the chest?;Puis-je avoir accès au coffre ?
+Can I have some Greenman's Ale?;Puis-je avoir de la Greenman's Ale ?
+Can I talk to old high priests?;Puis-je parler aux anciens grands prêtres ?
+Can you dispose of this for me?;Pouvez-vous m'en débarrasser ?
+Can you give me any free money?;Pouvez-vous me donner de l'argent gratuit ?
+Can you help me with item sets?;Pouvez-vous m'aider avec les ensembles d'objets ?
+Can you offer me some training?;Pouvez-vous me proposer un entraînement ?
+Can you repair my items for me?;Pouvez-vous réparer mes objets pour moi ?
+Can you sing me the song again?;Pouvez-vous me chanter à nouveau la chanson ?
+Can you take me somewhere else?;Pouvez-vous m'emmener ailleurs ?
+Can you take them off my hands?;Pouvez-vous me les enlever des mains ?
+Can you teach me how to use it?;Pouvez-vous m'apprendre à l'utiliser ?
+Climb into the secret entrance?;Se glisser dans l'entrée secrète ?
+Colin uses the telescope again.;Colin utilise à nouveau le télescope.
+Come with me and I'll show you.;Venez avec moi et je vous montrerai.
+Comes back when you has enough.;Revenez quand vous en aurez assez.
+Continues with refuel dialogue.;Continuez avec le dialogue de ravitaillement.
+Conveniently, I have some here.;Par chance, j'en ai ici.
+Could I buy those chickens now?;Puis-je acheter ces poulets maintenant ?
+Could you have a look at this..;Pourriez-vous jeter un œil à ceci...
+Could you send me to the mines?;Pourriez-vous m'envoyer dans les mines ?
+Couldn't I just save it myself?;Ne pourrais-je pas simplement le sauver moi-même ?
+Crombwick! You will support me!;Crombwick ! Vous me soutiendrez !
+Dare to take on another rumour?;Oserez-vous affronter une autre rumeur ?
+Dat could help. Off you go now.;Ça pourrait aider. Allez, filez maintenant.
+Definitely sounds worth a look.;Cela vaut vraiment le détour.
+Didn't want to try and help me?;Vous ne vouliez pas essayer de m'aider ?
+Didn't you used to sell poison?;N'aviez-vous pas l'habitude de vendre du poison ?
+Do I have any rewards to claim?;Ai-je des récompenses à réclamer ?
+Do not touch what is not yours!;Ne touchez pas à ce qui ne vous appartient pas !
+Do you have a picture of Elena?;Avez-vous une photo d'Elena ?
+Do you have any wine backstage?;Avez-vous du vin dans les coulisses ?
+Do you have anything for trade?;Avez-vous quelque chose à échanger ?
+Do you have the camel dung yet?;Avez-vous déjà la bouse de chameau ?
+Do you have the items with you?;Avez-vous les objets avec vous ?
+Do you have the parcel citizen?;Avez-vous le colis, citoyen ?
+Do you know what's in the cure?;Savez-vous ce qu'il y a dans le remède ?
+Do you know where it came from?;Savez-vous d'où ça vient ?
+Do you need help with anything?;Avez-vous besoin d'aide pour quoi que ce soit ?
+Do you think she's still alive?;Pensez-vous qu'elle est toujours en vie ?
+Do you think you can save them?;Pensez-vous pouvoir les sauver ?
+Do you understand what he said?;Comprenez-vous ce qu'il a dit ?
+Do you want to use the balloon?;Voulez-vous utiliser le ballon ?
+Do you wish to leave the dream?;Voulez-vous quitter le rêve ?
+Do you wish to return to shore?;Souhaitez-vous retourner à terre ?
+Don't lose heart, I'll be back.;Ne vous découragez pas, je reviendrai.
+Don't mention it. All the best!;Je vous en prie. Tous mes vœux !
+Don't sneak up on me like that!;Ne me surprenez pas comme ça !
+Don't worry, I took care of it.;Ne vous inquiétez pas, je m'en suis occupé.
+Don't worry, it's quite simple!;Ne vous inquiétez pas, c'est assez simple !
+Don't worry, you can't miss it.;Ne vous inquiétez pas, vous ne pouvez pas le manquer.
+E-Mail an Old School RuneScape.;Envoyer un e-mail à Old School RuneScape.
+Each mould part is differing...;Chaque partie du moule est différente...
+Effigy, I need a word with you.;Effigy, j'ai besoin de vous parler.
+Emberlight: Really put it down?;Emberlight : Vraiment le déposer ?
+Enable untradeable item warning;Activer l'avertissement concernant les objets non échangeables
+Er, make you're own 'stabbers'!;Euh, fabriquez vos propres « poignards » !
+Er...That doesn't sound good...;Euh... Ça n'a pas l'air bien...
+Erm, excuse me Mr Progress Hat?;Euh, excusez-moi, M. Progress Hat ?
+Err. No, I don't know actually.;Euh. Non, je ne sais pas, en fait.
+Ever seen a toilet around here?;Avez-vous déjà vu des toilettes par ici ?
+Everyone get to the party room!;Rendez-vous tous à la salle des fêtes !
+Excellent! I like a good story.;Excellent ! J'aime les bonnes histoires.
+Exchange Ensouled abyssal head?;Échanger un Ensouled abyssal head ?
+Fair enough. I'll be back soon.;Très bien. Je serai bientôt de retour.
+Fair enough. I'll be going now.;Très bien. Je vais y aller maintenant.
+Fetch from bank: 26 x Soft clay;Récupérer à la banque : 26 x Soft clay
+Find and destroy the construct.;Trouvez et détruisez la construction.
+Find yourself without no bones!;Vous vous retrouverez sans os !
+Fine. What do you want to know?;Bien. Que voulez-vous savoir ?
+Fine. What should I test it on?;Bien. Sur quoi dois-je le tester ?
+Follow Tamayu on the next hunt?;Suivre Tamayu lors de la prochaine chasse ?
+Four down, only one more to go!;Quatre à terre, il n'en reste plus qu'un !
+Full of scribbles and nonsense?;Plein de gribouillages et d'absurdités ?
+Fully uncharge the Eye of Ayak?;Décharger complètement l'Eye of Ayak ?
+Go back to machete descriptions;Revenir aux descriptions des machettes
+Goblin should not fight goblin.;Un gobelin ne devrait pas combattre un gobelin.
+Good - the robes of Necrovarus.;Bien - les robes de Necrovarus.
+Good luck out there. Stay safe.;Bonne chance là-bas. Soyez prudent.
+Good stuff, my head's spinning!;C'est bon, j'ai la tête qui tourne !
+Good to see you, [PLAYER_NAME].;Ravi de vous voir, [PLAYER_NAME].
+Good. Let's get this cell open.;Bien. Ouvrons cette cellule.
+Good. Now I need [Amount] more.;Bien. Il m'en faut maintenant [Amount] de plus.
+Grand Exchange collection opens;Ouverture de la collecte du Grand Exchange
+Great! Let's have a sniff then.;Super ! Reniflons un peu, alors.
+Great, I'll be getting on then.;Super, je vais y aller alors.
+Great. I'll see you in Varrock.;Super. Je vous verrai à Varrock.
+Ha ha! Puny human scared of me!;Ha ha ! Petit humain qui a peur de moi !
+Ha! That's what the Rum is for!;Ha ! C'est à ça que sert le Rum !
+Haha, that I would like to see!;Haha, ça j'aimerais voir !
+Half a crest? Could that be...?;Un demi-blason ? Serait-ce... ?
+Have ye slayed that dragon yet?;Avez-vous déjà tué ce dragon ?
+Have you any advice to help me?;Avez-vous des conseils pour m'aider ?
+Have you brought the stick yet?;Avez-vous déjà apporté le bâton ?
+Have you ever heard of Camorra?;Avez-vous déjà entendu parler de Camorra ?
+Have you got a spare tinderbox?;Avez-vous un briquet à amadou de rechange ?
+Have you got any black candles?;Avez-vous des bougies noires ?
+Have you got anything to trade?;Avez-vous quelque chose à échanger ?
+Have you had too much to drink?;Avez-vous trop bu ?
+Have you killed that snake yet?;Avez-vous déjà tué ce serpent ?
+He ripped his opponent in half!;Il a déchiré son adversaire en deux !
+He's one of the King's knights.;C'est l'un des chevaliers du roi.
+Hello mortal. What do you seek?;Bonjour, mortel. Que cherchez-vous ?
+Hello there. I'm [PLAYER_NAME].;Bonjour. Je m'appelle [PLAYER_NAME].
+Hello! What are you doing here?;Bonjour ! Que faites-vous ici ?
+Hello! Would you like to trade?;Bonjour ! Souhaitez-vous faire du commerce ?
+Hello, want to cross the river?;Bonjour, voulez-vous traverser la rivière ?
+Hello, what are you doing here?;Bonjour, que faites-vous ici ?
+Hello. Is your name Gadderanks?;Bonjour. Vous vous appelez Gadderanks ?
+Hello. What are you doing here?;Bonjour. Que faites-vous ici ?
+Hello. What you are doing here?;Bonjour. Que faites-vous ici ?
+Here are the beans as promised.;Voici les haricots comme promis.
+Here is the clue he left behind;Voici l'indice qu'il a laissé derrière lui.
+Here you go, what do you think?;Voilà, qu'en pensez-vous ?
+Here you go. Put it to good use;Voici. Faites-en bon usage.
+Here's a copy, you can keep it!;En voici une copie, vous pouvez la conserver !
+Here's a security book for you.;Voici un livret de sécurité pour vous.
+Here's the dossier on the case.;Voici le dossier sur l'affaire.
+Here, take this, it might help.;Tenez, prenez ceci, cela pourrait aider.
+Hey there's no need to be rude!;Hé, il n'y a pas besoin d'être impoli !
+Hey there. Have you seen Frank?;Bonjour. Avez-vous vu Frank ?
+Hey! That's... really annoying.;Hé ! C'est... vraiment ennuyeux.
+Hey! What's going on here then?;Hé ! Que se passe-t-il ici alors ?
+Hey, aren't you Gertrude's cat?;Hé, n'êtes-vous pas le chat de Gertrude ?
+Hi, could you refresh my memory;Bonjour, pourriez-vous me rafraîchir la mémoire ?
+Hi, sailor. How can I help you?;Bonjour, marin. Comment puis-je vous aider ?
+Hi. Know anything about jinxes?;Bonjour. Savez-vous quelque chose sur les maléfices ?
+Hmm... Must have been the wind.;Hmm... Ça devait être le vent.
+Hmmm, well that is interesting.;Hmmm, eh bien, c'est intéressant.
+Honestly? I think it was Carol.;Honnêtement ? Je pense que c'était Carol.
+How are things going, Awowogei?;Comment allez-vous, Awowogei ?
+How are things looking Vertida?;Comment vont les choses, Vertida ?
+How are you doing there, Surok?;Comment allez-vous, Surok ?
+How can I blow up their cannon?;Comment puis-je faire exploser leur canon ?
+How can I find the house again?;Comment puis-je retrouver la maison ?
+How can I get a job like yours?;Comment puis-je obtenir un emploi comme le vôtre ?
+How could you be this powerful?;Comment pouvez-vous être aussi puissant ?
+How do I get invited to a Duel?;Comment puis-je être invité à un Duel ?
+How do I get out of here again?;Comment puis-je ressortir d'ici ?
+How do I use the group storage?;Comment utiliser le stockage de groupe ?
+How do you know he'll train me?;Comment savez-vous qu'il va m'entraîner ?
+How do you mean, [PLAYER_NAME]?;Que voulez-vous dire, [PLAYER_NAME] ?
+How does it fit in a shed then?;Comment ça rentre dans une remise alors ?
+How is the pickpocketing going?;Comment se passe le vol à la tire ?
+How long have you been a ghost?;Depuis combien de temps êtes-vous un fantôme ?
+How many would you like to add?;Combien voudriez-vous en ajouter ?
+How may I assist your highness?;Comment puis-je aider Votre Altesse ?
+How much reward are we talking?;De quelle récompense parlons-nous ?
+How should I squeeze the fruit?;Comment dois-je presser les fruits ?
+How will I know if I am needed?;Comment saurai-je si je suis nécessaire ?
+How would you like to kill him?;Comment aimeriez-vous le tuer ?
+How's that working out for you?;Comment cela se passe-t-il pour vous ?
+How's your investigation going?;Comment se déroule votre enquête ?
+How? What do you have to offer?;Comment ? Qu'avez-vous à offrir ?
+Human... you survived the Scar?;Humain... vous avez survécu au Scar ?
+I ain't gat no amulet on me ed.;J'ai pas d'amulette sur la tête.
+I already have Anna's Necklace.;J'ai déjà Anna's Necklace.
+I always wanted to be a Doctor!;J'ai toujours voulu être médecin !
+I am getting strong and mighty.;Je deviens fort et puissant.
+I am here to praise Lord Drakan;Je suis ici pour honorer Lord Drakan.
+I am indeed carrying a cabbage.;Je porte en effet un chou.
+I am ready for the last exam...;Je suis prêt pour le dernier examen...
+I am so glad to see you Doctor!;Je suis si heureuse de vous voir, Docteur !
+I am sorry, but I am very busy.;Je suis désolé, mais je suis très occupé.
+I can try to undo them for you.;Je peux essayer de les défaire pour vous.
+I can't believe you found them!;Je n'arrive pas à croire que vous les avez trouvés !
+I can't say I have. Who is she?;Je ne peux pas dire que c'est le cas. Qui est-elle ?
+I could do something for you...;Je pourrais faire quelque chose pour vous...
+I delivered that cargo for you.;J'ai livré cette cargaison pour vous.
+I did it! I killed a giant rat!;Je l'ai fait ! J'ai tué un rat géant !
+I did it! I killed the Sourhog!;Je l'ai fait ! J'ai tué le Sourhog !
+I do. It's not good I'm afraid.;Oui. Ce n'est pas bon, j'en ai peur.
+I don't feel like any of those.;Aucun de ceux-là ne me tente.
+I don't have any of your stuff.;Je n'ai rien de vos affaires.
+I don't have that sort of time.;Je n'ai pas ce temps-là.
+I don't know why they bother...;Je ne sais pas pourquoi ils s'embêtent...
+I don't know. I don't think so.;Je ne sais pas. Je ne pense pas.
+I don't like the sound of this.;Ça ne me dit rien qui vaille.
+I finished the origami balloon!;J'ai terminé le ballon en origami !
+I follow the path of Saradomin.;Je marche sur la voie de Saradomin.
+I guess I'll be on my way then.;Je suppose que je vais y aller alors.
+I had everything under control.;J'avais tout sous contrôle.
+I have a cat that I could sell.;J'ai un chat que je pourrais vendre.
+I have a slightly odd question.;J'ai une question un peu étrange.
+I have it right here. What now?;Je l'ai ici. Et maintenant ?
+I have obtained a pot of flour!;J'ai obtenu un pot de farine !
+I have other questions for you.;J'ai d'autres questions pour vous.
+I have retrieved a candlestick!;J'ai récupéré un chandelier !
+I have some body parts for you.;J'ai quelques parties du corps pour vous.
+I have some here. Can we trade?;J'en ai ici. Peut-on échanger ?
+I have the intelligence report!;J'ai le rapport de renseignement !
+I have those marigolds for you.;J'ai ces soucis pour vous.
+I have your piece of the crest!;J'ai votre morceau de l'écusson !
+I just don't know. You can try.;Je ne sais tout simplement pas. Vous pouvez essayer.
+I just have one of those faces.;J'ai juste une de ces têtes.
+I know you will, [PLAYER_NAME].;Je sais que vous le ferez, [PLAYER_NAME].
+I looking for Chosen Commander!;Je cherche le Chosen Commander !
+I looking for Chosen Commander.;Je cherche le Chosen Commander.
+I lost that amulet you gave me.;J'ai perdu l'amulette que vous m'avez donnée.
+I lost that chisel you gave me.;J'ai perdu le ciseau que vous m'avez donné.
+I lost the potion of sealegs...;J'ai perdu la potion of sealegs...
+I mean, it's bad! In a BAD way!;Je veux dire, c'est mauvais ! D'une MAUVAISE manière !
+I might have, I might not have.;Peut-être que oui, peut-être que non.
+I need more help with the exam.;J'ai besoin de plus d'aide pour l'examen.
+I need red dye for the balloon.;J'ai besoin de colorant rouge pour le ballon.
+I need your help with a device.;J'ai besoin de votre aide avec un appareil.
+I need your help with a shield.;J'ai besoin de votre aide avec un bouclier.
+I prefer the mines to the city.;Je préfère les mines à la ville.
+I really need it. Please hurry.;J'en ai vraiment besoin. S'il vous plaît, dépêchez-vous.
+I see ... Were they successful?;Je vois... Ont-ils réussi ?
+I see he drives a hard bargain.;Je vois qu'il est dur en affaires.
+I see. So what's our next step?;Je vois. Alors, quelle est notre prochaine étape ?
+I sheemed to have rolled a one.;On dirait que j'ai fait un un.
+I splatted the ratsies for you.;J'ai écrasé les petits rats pour vous.
+I still have a few tricks left!;Il me reste encore quelques astuces !
+I suppose that could be useful.;Je suppose que cela pourrait être utile.
+I suppose that will have to do.;Je suppose que cela devra suffire.
+I think I am somewhat confused.;Je pense que je suis quelque peu confus.
+I think I'll stick to Runelink.;Je pense que je vais m'en tenir à Runelink.
+I think I'm going to be sick...;Je pense que je vais être malade...
+I think I've solved the puzzle!;Je pense avoir résolu l'énigme !
+I think it must mean something.;Je pense que ça doit vouloir dire quelque chose.
+I think it says... Saradomin...;Je pense que ça dit... Saradomin...
+I think it should have my head!;Je pense que ça devrait avoir ma tête !
+I think that'll be all for now.;Je pense que ce sera tout pour le moment.
+I told you to hide it properly!;Je vous ai dit de le cacher correctement !
+I visit the abyss all the time!;Je vais dans l'Abyss tout le temps !
+I want to organise my own Duel.;Je veux organiser mon propre Duel.
+I want to talk about the quest.;Je veux parler de la quête.
+I wanted to use your whetstone.;Je voulais utiliser votre pierre à aiguiser.
+I was hoping I'd find you here.;J'espérais vous trouver ici.
+I was hoping you could tell me.;J'espérais que vous pourriez me le dire.
+I will. Thanks for the warning.;Je le ferai. Merci pour l'avertissement.
+I wish I'd never supported him.;J'aurais aimé ne jamais l'avoir soutenu.
+I won't pay, that's outrageous!;Je ne paierai pas, c'est scandaleux !
+I'd like to collect some items.;J'aimerais récupérer quelques objets.
+I'd like to go to your outpost.;J'aimerais aller à votre avant-poste.
+I'd like to speak to you first.;J'aimerais d'abord vous parler.
+I'd like to stay as an Ironman.;J'aimerais rester Ironman.
+I'll have a word with him, then;Je vais lui parler, alors.
+I'll head out there right away.;Je vais y aller tout de suite.
+I'll help you replace the fish.;Je vais vous aider à remplacer le poisson.
+I'll talk to the Ironman tutor.;Je parlerai au tuteur Ironman.
+I'm [PLAYER_NAME], and you are?;Je m'appelle [PLAYER_NAME], et vous ?
+I'm a freelance troubleshooter.;Je suis un dépanneur indépendant.
+I'm feeling a bit better now...;Je me sens un peu mieux maintenant...
+I'm fine, just passing through.;Je vais bien, je suis juste de passage.
+I'm here to arrest nobank bi n.;Je suis ici pour arrêter nobank bi n.
+I'm here to talk about dragons.;Je suis ici pour parler des dragons.
+I'm just looking around thanks.;Je regarde juste autour de moi, merci.
+I'm Kelwinna. Please let me in.;Je m'appelle Kelwinna. S'il vous plaît, laissez-moi entrer.
+I'm looking for Traitorous Ali.;Je cherche Traitorous Ali.
+I'm not averse to making money.;Je ne suis pas opposé à gagner de l'argent.
+I'm not letting you eat my arm.;Je ne vous laisse pas manger mon bras.
+I'm not sure what to do next...;Je ne sais pas quoi faire ensuite...
+I'm sorry, I'm too busy mining.;Je suis désolé, je suis trop occupé à miner.
+I'm sorry, you're confusing me.;Je suis désolé, vous me confondez.
+I'm still working on it, sorry.;J'y travaille toujours, désolé.
+I'm too busy to help your King.;Je suis trop occupé pour aider votre roi.
+I've been around here for ages.;Je suis ici depuis des lustres.
+I've come to give you your tea.;Je suis venu vous donner votre thé.
+I've got those pies you wanted.;J'ai les tartes que vous vouliez.
+I've lost that key you gave me.;J'ai perdu la clé que vous m'avez donnée.
+I've lost the cannonball mould.;J'ai perdu le cannonball mould.
+I've lost the keys you gave me.;J'ai perdu les clés que vous m'avez données.
+I've lost the translation book.;J'ai perdu le livre de traduction.
+I've managed to repair the key.;J'ai réussi à réparer la clé.
+I've met another Imcando dwarf.;J'ai rencontré un autre nain Imcando.
+I, uh, don't know about that...;Je, euh, je n'en sais rien...
+If a cutscene room is available;Si une salle de cinématique est disponible
+If a villager isn't in distance;Si un villageois n'est pas à portée
+If all options have been chosen;Si toutes les options ont été choisies
+If the bomber cap has been lost;Si la casquette du bombardier a été perdue
+If the magical orb is activated;Si l'orbe magique est activé
+If the pickpocket attempt fails;Si la tentative de vol à la tire échoue
+If the player did not this sign;Si le joueur n'a pas fait ce signe
+If the player did see Capricorn;Si le joueur a vu Capricorn
+If the player fails at painting;Si le joueur échoue à peindre
+If the player has 10 noted silk;Si le joueur possède 10 soies notées
+If the player has a brown apron;Si le joueur a un tablier marron
+If the player has a white apron;Si le joueur a un tablier blanc
+If the player has all the items;Si le joueur possède tous les objets
+If the player has both receipts;Si le joueur a les deux reçus
+If the player has less than 75%;Si le joueur a moins de 75%
+If the player has lost the keys;Si le joueur a perdu les clés
+If the player has lost the rota;Si le joueur a perdu la rota
+If the player has rogue's purse;Si le joueur a Rogue's purse
+If the player has the manor key;Si le joueur a la clé du manoir
+If the player has the materials;Si le joueur a le matériel
+If the player has the rusty key;Si le joueur a la clé rouillée
+If the player has volencia moss;Si le joueur a volencia moss
+If the player is near the fence;Si le joueur est près de la clôture
+If the player is on a PvP world;Si le joueur est sur un monde PvP
+If the player is wearing a cape;Si le joueur porte une cape
+If the player lost the fake man;Si le joueur a perdu le faux homme
+If the player lost the kindling;Si le joueur a perdu le petit bois
+If the player lost the left arm;Si le joueur a perdu le bras gauche
+If the player lost the left leg;Si le joueur a perdu la jambe gauche
+If the player lost the talisman;Si le joueur a perdu le talisman
+If the player made a camel head;Si le joueur a fait une tête de chameau
+If the player made Lazim's head;Si le joueur a fait la tête de Lazim
+If the player misses their shot;Si le joueur rate son tir
+If the player only has one boot;Si le joueur n'a qu'une seule botte
+If the player used a water rune;Si le joueur a utilisé une rune d'eau
+If the puzzle box is not solved;Si la boîte à puzzle n'est pas résolue
+In fact, you look a little ill.;En fait, vous avez l'air un peu malade.
+Indeed I do! Do you have a cat?;En effet, oui ! Avez-vous un chat ?
+Insert your cat (Wily hellcat).;Insérez votre chat (Wily hellcat).
+Interesting, what do you offer?;Intéressant, que proposez-vous ?
+Is her resting place important?;Son lieu de repos est-il important ?
+Is that like fossils and stuff?;C'est comme des fossiles et tout ça ?
+Is the coast clear to get past?;Le passage est-il libre ?
+Is there anyone else I could...;Y a-t-il quelqu'un d'autre que je pourrais...
+It a perfectly good troll name.;C'est un très bon nom de troll.
+It can't be possible... can it?;Cela ne peut pas être possible... n'est-ce pas ?
+It just so happens that I have!;Il se trouve que je l'ai fait !
+It was horrible, [PLAYER_NAME]!;C'était horrible, [PLAYER_NAME] !
+It worked well enough on Ranis.;Cela a assez bien fonctionné sur Ranis.
+It's a short one, I'll admit...;C'est court, je l'avoue...
+It's about the Kourend Council.;Il s'agit du Conseil de Kourend.
+It's alright Veliaf. I will go.;Tout va bien, Veliaf. J'y vais.
+It's an invasion by Zemouregal.;C'est une invasion de Zemouregal.
+It's Gadderanks! He's found us!;C'est Gadderanks ! Il nous a trouvés !
+It's lucky I keep a spare pair.;Heureusement que j'en garde une paire de rechange.
+It's okay Elena, it's me again.;C'est bon, Elena, c'est encore moi.
+Just call it Gnomish intuition.;Appelez cela simplement l'intuition gnome.
+Kovac need think about it more.;Kovac devrait y réfléchir davantage.
+Kovac not so sure of himself...;Kovac n'est pas si sûr de lui...
+Larry performs the Dance emote.;Larry exécute l'émote Dance.
+Let us speak of something else.;Parlons d'autre chose.
+Let's see what you have for us.;Voyons ce que vous avez pour nous.
+Let's see what you've got then.;Voyons ce que vous avez, alors.
+Likewise. So, what happens now?;De même. Alors, que se passe-t-il maintenant ?
+Linger a while and be at peace.;Attardez-vous un moment et soyez en paix.
+Look out, here comes TzTok-Jad!;Attention, voici TzTok-Jad !
+Loophole?What kind of loophole?;Une faille ? Quel genre de faille ?
+Lord Iorwerth gives you a book.;Lord Iorwerth vous donne un livre.
+Lord Shayzien? What's going on?;Lord Shayzien ? Que se passe-t-il ?
+Martin looks through the diary.;Martin feuillette le journal.
+Maybe I can make a deal for it?;Peut-être que je peux conclure un marché pour ça ?
+Maybe I should try it on again.;Peut-être que je devrais l'essayer à nouveau.
+Me do know. Pleased you rescue.;Content que vous ayez sauvé la mise.
+Me want to know about Yu'biusk.;Je veux savoir des choses sur Yu'biusk.
+Miner person say I can come in.;Le mineur dit que je peux entrer.
+Mmmm... okay, that sounds fair.;Mmmm... ok, ça semble juste.
+Mos Le'Harmless? Where is that?;Mos Le'Harmless ? Où est-ce ?
+My client will be most pleased.;Mon client sera très satisfait.
+My liege. What must I do again?;Mon suzerain. Que dois-je faire, déjà ?
+My son just won his first duel!;Mon fils vient de gagner son premier duel !
+No problem, I have a duplicate.;Pas de problème, j'ai un double.
+No thank you, [Fremennik name].;Non merci, [Fremennik name].
+No thank you, I'll walk around.;Non merci, je vais faire le tour.
+No thanks, I don't want to die!;Non merci, je ne veux pas mourir !
+No thanks, I'll give it a miss.;Non merci, je vais laisser tomber.
+No thanks, I'll leave it alone.;Non merci, je vais le laisser tranquille.
+No! Hang on, I wasn't finished.;Non ! Attendez, je n'avais pas fini.
+No, but there generally is one.;Non, mais il y en a généralement un.
+No, I don't have time for that.;Non, je n'ai pas le temps pour ça.
+No, I just want to talk to him.;Non, je veux juste lui parler.
+No, I'd like to sell it to you.;Non, j'aimerais vous le vendre.
+No, I'll look for another exit.;Non, je vais chercher une autre sortie.
+No, I'm having second thoughts.;Non, j'ai des doutes.
+No, I'm not interested in that.;Non, ça ne m'intéresse pas.
+No, I'm the one who works here.;Non, c'est moi qui travaille ici.
+No, keep my guardian fragments.;Non, gardez mes fragments de gardien.
+No, no. I'm not either of them.;Non, non. Je ne suis ni l'un ni l'autre.
+No, not that. It's the Red Axe!;Non, pas ça. C'est la Red Axe !
+No, that's too much I'm afraid.;Non, c'est trop, j'en ai peur.
+No, the crate isn't full yet...;Non, la caisse n'est pas encore pleine...
+Nope, I'm not parting for that.;Non, je ne m'en sépare pas pour ça.
+Not at all, just doing my part.;Pas du tout, je fais juste ma part.
+Not here, follow me. Down here.;Pas ici, suivez-moi. En bas.
+Not right now, I am a bit busy.;Pas pour le moment, je suis un peu occupé.
+Nothing ... I'm just exploring.;Rien... je ne fais qu'explorer.
+Now for a true test of teeth...;Passons maintenant à un véritable test des dents...
+Now how can I help you old boy?;Maintenant, comment puis-je vous aider, mon vieux ?
+Now, about that large banana...;Maintenant, à propos de cette grosse banane...
+Now, let's get you out of here.;Maintenant, sortons d'ici.
+Now, now, now! Cyrisus! Get it!;Allons, allons, allons ! Cyrisus ! Attrape-le !
+Number one for clanky trousers!;Numéro un des pantalons cliquetants !
+Of course, that's why I'm here.;Bien sûr, c'est pourquoi je suis ici.
+Of course, Your Royal Highness.;Bien sûr, Votre Altesse Royale.
+Of course. Sorry to bother you!;Bien sûr. Désolé de vous déranger !
+Oh boy, this doesn't look good!;Oh là là, ça n'a pas l'air bien !
+Oh I'm not one to cause a fuss.;Oh, je ne suis pas du genre à faire des histoires.
+Oh wait! I forgot the disguise!;Oh, attendez ! J'ai oublié le déguisement !
+Oh well, that's that I suppose.;Eh bien, c'est comme ça, je suppose.
+Oh wow, how can I get involved?;Oh wow, comment puis-je m'impliquer ?
+Oh yes! Quite closely actually.;Oh oui ! D'assez près, en fait.
+Oh yes, well, that's very nice.;Oh oui, eh bien, c'est très sympa.
+Oh yes. I've seen those before.;Oh oui. J'en ai déjà vu.
+Oh yes... The Wizards' Tower...;Oh oui... La Wizards' Tower...
+Oh, and here is your pineapple!;Oh, et voici votre ananas !
