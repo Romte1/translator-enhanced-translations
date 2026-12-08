@@ -1164,3 +1164,151 @@ Type: <col=ffffff>Speed</col> <col=dfdfdf>(+4 points)</col>;Type : <col=ffffff>S
 <str>I spoke with Burntof, Checkal and Marley. It took some;<str>J'ai parlé avec Burntof, Checkal et Marley. Il a fallu un peu
 <str>I used to kill the Tanglefoot.;<str>J'avais l'habitude de tuer le Tanglefoot.
 <str>Godfather told me that she was extremely sick.;<str>Godfather m'a dit qu'elle était extrêmement malade.
+<str>what I'd found out. He informed me that while I was gone, he;<str>ce que j'avais découvert. Il m'a informé que pendant mon absence, il
+<str>led me into the Slepe Dungeon.;<str>m'a conduit dans le Slepe Dungeon.
+<str>Group of Advanced Gardeners. They sent me to Zanaris to;<str>Group of Advanced Gardeners. Ils m'ont envoyé à Zanaris pour
+<str>He told me that the Fairy Queen had lost her magical essence;<str>Il m'a dit que la Fairy Queen avait perdu son essence magique
+<str>I spoke to fairy Nuff who sent me, with a list of the Fairy;<str>J'ai parlé à fairy Nuff qui m'a envoyé, avec une liste des Fairy
+@qj_highlight@Mord @qj_normal@told me to speak with @qj_highlight@King Gjuki Sorvott IV@qj_normal@ of @qj_highlight@Jatizso.;@qj_highlight@Mord @qj_normal@m'a dit de parler avec @qj_highlight@King Gjuki Sorvott IV@qj_normal@ de @qj_highlight@Jatizso.
+<str>The hag gave me the poison once I had given her a snake and;<str>La sorcière m'a donné le poison une fois que je lui avais donné un serpent et
+<str>The mayor, out of gratitude for my efforts tells me what has;<str>Le maire, par gratitude pour mes efforts, me dit ce qui a
+<str>The villagers were still ungrateful despite me defeating both;<str>Les villageois étaient toujours ingrats malgré ma victoire sur les deux
+<str>We turned Ernest back to normal and he rewarded me;<str>Nous avons rendu Ernest à la normale et il m'a récompensé
+<str>inside. I think it will tell me where to dig.;<str>à l'intérieur. Je pense que cela me dira où creuser.
+<str>me if I bring her the ingredients.;<str>moi si je lui apporte les ingrédients.
+<col=000080>one, and told me to meet him near the <col=800000>Windmill<col=000080> north of;<col=000080>un, et m'a dit de le retrouver près du <col=800000>Windmill<col=000080> au nord de
+<str>latest victim of the Sleeper Plague. He also informed me that;<str>dernière victime de la Sleeper Plague. Il m'a aussi informé que
+<col=000080>Alternatively, <col=800000>Captain Harlan<col=000080> might be able to help me acquire;<col=000080>Alternativement, <col=800000>Captain Harlan<col=000080> pourrait m'aider à acquérir
+<str>I spoke to Akrisae and he told me there had been a possible;<str>J'ai parlé à Akrisae et il m'a dit qu'il y avait eu un possible
+<str>one, and told me to meet him near the Windmill north of;<str>un, et m'a dit de le retrouver près du Windmill au nord de
+<str>recognised me and attacked, but I was able to defeat him and;<str>m'a reconnu et attaqué, mais j'ai pu le vaincre et
+<str>me about a bounty for some Thieves who robbed the General;<str>moi au sujet d'une prime pour des Thieves qui ont volé le General
+<col=000080>me about a bounty for some <col=800000>Thieves<col=000080> who robbed the <col=800000>General;<col=000080>moi au sujet d'une prime pour des <col=800000>Thieves<col=000080> qui ont volé le <col=800000>General
+You have completed The Corsair Curse!;Vous avez terminé The Corsair Curse !
+<str>Glough threw me in prison but the King freed me!;<str>Glough m'a jeté en prison mais le Roi m'a libéré !
+<str>Hazelmere took the bark sample and gave me a message that;<str>Hazelmere a pris l'échantillon d'écorce et m'a donné un message qui
+<str>However, he was unwilling to tell me anything about his supply;<str>Cependant, il ne voulait rien me dire au sujet de son approvisionnement
+<str>King Narnode has told me that the Grand Tree is dying and;<str>King Narnode m'a dit que le Grand Tree est en train de mourir et
+<str>has asked me to help. I have taken a bark sample from the;<str>m'a demandé de l'aider. J'ai pris un échantillon d'écorce de l'
+<str>informed me that he was investigating an illness called the;<str>m'a informé qu'il enquêtait sur une maladie appelée le
+I can start this quest by talking to the @qj_highlight@Boy@qj_normal@ on the path in eastern @qj_highlight@Taverley@qj_normal@.;Je peux commencer cette quête en parlant au @qj_highlight@Boy@qj_normal@ sur le chemin à l'est de @qj_highlight@Taverley@qj_normal@.
+<col=000000>Catch some Anchovies in Al Kharid.;<col=000000>Pêchez quelques Anchovies à Al Kharid.
+<col=000000>Chop and burn some mahogany logs on Mos Le'Harmless.;<col=000000>Coupez et brûlez des mahogany logs sur Mos Le'Harmless.
+<col=000000>Mine some Iron ore at the Al Kharid mine.;<col=000000>Minez du Iron ore à la mine d'Al Kharid.
+<str>Having returned Seth's book to Cassius, he then offered me;<str>Après avoir rendu le livre de Seth à Cassius, il m'a alors offert
+<col=000080>I spoke to <col=800000>Betty<col=000080> outside her home in <col=800000>Land's End<col=000080>. She told me;<col=000080>J'ai parlé à <col=800000>Betty<col=000080> devant sa maison à <col=800000>Land's End<col=000080>. Elle m'a dit
+<col=000080>spoke to <col=800000>Sergeant Hudson<col=000080> and he reluctantly agreed to let me;<col=000080>ai parlé à <col=800000>Sergeant Hudson<col=000080> et il a accepté à contrecœur de me laisser
+<str>Bentnoze, but they didn't like it. They asked me to bring them;<str>Bentnoze, mais ils n'ont pas aimé. Ils m'ont demandé de leur apporter
+<str>Doric rewarded me for all my hard work.;<str>Doric m'a récompensé pour tout mon dur labeur.
+<str>Elena asked me to take some items to Guidor in Varrock so;<str>Elena m'a demandé d'apporter des objets à Guidor à Varrock afin
+<str>General Bentnoze, but they didn't like it. They asked me to;<str>General Bentnoze, mais ils n'ont pas aimé. Ils m'ont demandé de
+<str>I defeated the Black Demon that Glough set on me! Glough;<str>J'ai vaincu le Black Demon que Glough a lancé contre moi ! Glough
+<str>I've spoken to Elena in East Ardougne. She told me that the;<str>J'ai parlé à Elena à East Ardougne. Elle m'a dit que le
+<str>Inside the Ancient Ruins, Willow revealed herself to be a;<str>À l'intérieur des Ancient Ruins, Willow s'est révélée être une
+<str>Kill a Fire Giant inside Baxtorian Waterfall.;<str>Tuez un Fire Giant à l'intérieur de Baxtorian Waterfall.
+<str>King Narnode has seen the light. I found the last of the;<str>King Narnode a vu la lumière. J'ai trouvé le dernier des
+<str>Mourners confiscated her Distillator while she was helping;<str>Les Mourners ont confisqué son Distillator pendant qu'elle aidait
+<str>Omart and Kilron, friends of Jerico, helped me cross the wall;<str>Omart et Kilron, amis de Jerico, m'ont aidé à traverser le mur
+<str>Rag and Bone Man II<br><str>Dragon Slayer I<br><str>The Great Brain Robbery<br><str>Defender of Varrock<br><str>Tower of Life<br><str>A Soul's Bane<br><str>Level 58 Slayer<br>;<str>Rag and Bone Man II<br><str>Dragon Slayer I<br><str>The Great Brain Robbery<br><str>Defender of Varrock<br><str>Tower of Life<br><str>A Soul's Bane<br><str>Niveau 58 Slayer<br>
+<str>She asked me to help her find a way into some Ancient Ruins;<str>Elle m'a demandé de l'aider à trouver un moyen d'entrer dans des Ancient Ruins
+<str>The Mourners blocked the tunnel I used to enter West;<str>Les Mourners ont bloqué le tunnel que j'utilisais pour entrer à West
+<str>The Nature Spirit enchanted a pair of secateurs for me, which;<str>Le Nature Spirit a enchanté une paire de sécateurs pour moi, qui
+<str>Village. They were trying to pick a new colour of armour for the;<str>Village. Ils essayaient de choisir une nouvelle couleur d'armure pour le
+<str>While helping Jorral to save the Ardougne Outpost, I received;<str>Alors que j'aidais Jorral à sauver l'Ardougne Outpost, j'ai reçu
+<str>With the help of her crew, Willow managed to gain entry into;<str>Avec l'aide de son équipage, Willow a réussi à entrer dans
+<str>a strange key from Erin the silver merchant, which used to;<str>une clé étrange d'Erin la marchande d'argent, qui servait à
+<str>access to the Grand Tree mine.;<str>accéder à la mine du Grand Tree.
+<str>and her crew fled, leaving me with the Ancient Guardian.;<str>et son équipage a fui, me laissant avec l'Ancient Guardian.
+<str>belong to his great grandfather. By checking the temperature;<str>appartenir à son arrière-grand-père. En vérifiant la température
+<str>beneath the mountain. To do this, she wanted me to gather;<str>sous la montagne. Pour ce faire, elle voulait que je rassemble
+<str>bring them some Blue Goblin Mail to try out instead.;<str>leur apporter du Blue Goblin Mail à essayer à la place.
+<str>buried chest containing a journal.;<str>coffre enterré contenant un journal.
+<str>but was interrupted by an Ancient Guardian activating. Willow;<str>mais a été interrompu par l'activation d'un Ancient Guardian. Willow
+<str>claimed my reward from a bag she left behind. Now that no;<str>j'ai récupéré ma récompense dans un sac qu'elle a laissé derrière elle. Maintenant qu'aucun
+<str>convincing, but they all agreed to work with Willow again.;<str>convaincant, mais ils ont tous accepté de travailler à nouveau avec Willow.
+<str>favourite. They're clearly not the smartest, but that's goblins;<str>favori. Ils ne sont clairement pas les plus intelligents, mais c'est les gobelins
+<str>fled like the coward he really is.;<str>a fui comme le lâche qu'il est vraiment.
+<str>for you.;<str>pour vous.
+<str>goblins in the village, but were unable to agree on a colour. I;<str>gobelins dans le village, mais n'ont pas pu se mettre d'accord sur une couleur. Je
+<str>graverobber rather than an archaeologist. She tried to kill me,;<str>pilleuse de tombes plutôt qu'archéologue. Elle a essayé de me tuer,
+<str>her old crew together.;<str>son ancien équipage ensemble.
+<str>into West Ardougne.;<str>dans West Ardougne.
+<str>of the key as I moved from place to place, I was able to find a;<str>de la clé alors que je me déplaçais d'un endroit à l'autre, j'ai pu trouver un
+<str>offered to help, so they asked me to bring them some Orange;<str>ont proposé de l'aide, alors ils m'ont demandé de leur apporter de l'Orange
+<str>one else is trying to kill me, I can explore the Ancient Ruins at;<str>personne d'autre n'essaie de me tuer, je peux explorer les Ancient Ruins à
+<str>original Brown Goblin Mail, and it turned out to be their;<str>original Brown Goblin Mail, et il s'est avéré qu'il s'agissait de leur
+<str>plague victims in West Ardougne. She's asked me to help her;<str>victimes de la peste à West Ardougne. Elle m'a demandé de l'aider à
+<str>recover it.;<str>le récupérer.
+<str>some of their original Brown Goblin Mail to try out instead.;<str>une partie de leur Brown Goblin Mail d'origine à essayer à la place.
+<str>spirit tree and gliders to get about. The king has granted me;<str>spirit tree et planeurs pour me déplacer. Le roi m'a accordé
+<str>that he could run his own tests on the Plague Sample.;<str>qu'il pourrait mener ses propres tests sur le Plague Sample.
+<str>the Ancient Ruins.;<str>les Ancient Ruins.
+Ability to make Elemental;Capacité de fabriquer des Elemental
+Ability to make Mind;Capacité de fabriquer des Mind
+Ability to make Throwing Darts;Capacité de fabriquer des Throwing Darts
+Ability to use a Costume;Capacité d'utiliser un costume
+Access to Morytania;Accès à Morytania
+Access to the;Accès à la
+Access to the Giants';Accès aux Giants'
+Amulet of Sight;Amulet of Sight
+Description: <col=ffffff>Finish off Hespori with a special attack.</col>;Description : <col=ffffff>Achevez Hespori avec une attaque spéciale.</col>
+Description: <col=ffffff>Kill Dagannoth Prime 10 times.</col>;Description : <col=ffffff>Tuez Dagannoth Prime 10 fois.</col>
+Description: <col=ffffff>Kill Dagannoth Prime 25 times.</col>;Description : <col=ffffff>Tuez Dagannoth Prime 25 fois.</col>
+Description: <col=ffffff>Kill Dagannoth Prime whilst under attack by Dagannoth Supreme and Dagannoth Rex.</col>;Description : <col=ffffff>Tuez Dagannoth Prime alors que vous êtes attaqué par Dagannoth Supreme et Dagannoth Rex.</col>
+Description: <col=ffffff>Kill Hespori without losing any prayer points.</col>;Description : <col=ffffff>Tuez Hespori sans perdre de points de prière.</col>
+Description: <col=ffffff>Kill Prime using a Rune Thrownaxe special attack, bounced off Dagannoth Rex.</col>;Description : <col=ffffff>Tuez Prime à l'aide d'une attaque spéciale de Rune Thrownaxe, après rebond sur Dagannoth Rex.</col>
+Description: <col=ffffff>Kill Scurrius 10 times.</col>;Description : <col=ffffff>Tuez Scurrius 10 fois.</col>
+Description: <col=ffffff>Kill Scurrius once.</col>;Description : <col=ffffff>Tuez Scurrius une fois.</col>
+Description: <col=ffffff>Kill all of Hesporis flowers within 5 seconds.</col>;Description : <col=ffffff>Tuez toutes les fleurs de Hespori en 5 secondes.</col>
+Description: <col=ffffff>Kill the Crystalline Hunllef without taking damage off prayer.</col>;Description : <col=ffffff>Tuez le Crystalline Hunllef sans subir de dégâts en dehors de la prière.</col>
+Description: <col=ffffff>Kill the Hespori in less than 48 seconds.</col>;Description : <col=ffffff>Tuez l'Hespori en moins de 48 secondes.</col>
+Firstly, a piece of mined rune essence needs to be shaped;Premièrement, un morceau de rune essence minée doit être façonné
+Fletching, Smithing or Thieving;Fletching, Smithing ou Thieving
+However, it should be noted that this method of shaping;Toutefois, il convient de noter que cette méthode de façonnage
+I can start this quest by talking to <col=800000>Betty<col=000080> outside her home in <col=800000>Land's End<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Betty<col=000080> devant sa maison à <col=800000>Land's End<col=000080>.
+I can start this quest by talking to <col=800000>King Narnode Shareen<col=000080> in the <col=800000>Grand Tree<col=000080> in the <col=800000>Tree Gnome Stronghold<col=000080>.;Je peux commencer cette quête en parlant au <col=800000>King Narnode Shareen<col=000080> dans le <col=800000>Grand Tree<col=000080> dans le <col=800000>Tree Gnome Stronghold<col=000080>.
+I can start this quest by talking to @qj_highlight@Chancellor Hassan@qj_normal@ in @qj_highlight@Al Kharid Palace@qj_normal@.;Je peux commencer cette quête en parlant à @qj_highlight@Chancellor Hassan@qj_normal@ à @qj_highlight@Al Kharid Palace@qj_normal@.
+I can start this quest by talking to the <col=800000>Cook<col=000080> in <col=800000>Lumbridge Castle<col=000080>.;Je peux commencer cette quête en parlant au <col=800000>Cook<col=000080> dans le <col=800000>Lumbridge Castle<col=000080>.
+I can start this quest by talking to the <col=800000>Odd Old Man<col=000080> at his hut in <col=800000>Silvarea<col=000080>.;Je peux commencer cette quête en parlant au <col=800000>Odd Old Man<col=000080> à sa hutte dans <col=800000>Silvarea<col=000080>.
+Once consecrated, the five stones of earth, air, fire,;Une fois consacrées, les cinq pierres de terre, d'air, de feu,
+Promotion to Proselyte;Promotion au rang de Proselyte
+Rag and Bone Man #3;Rag and Bone Man #3
+Secondly, the mystical energies which empower;Deuxièmement, les énergies mystiques qui alimentent
+The method involved seems a little complex, but well within;La méthode employée semble un peu complexe, mais bien à la portée
+The page details a method of modifying rune essence into;La page détaille une méthode pour transformer de la rune essence en
+This page details the channelling method as it pertains to;Cette page détaille la méthode de canalisation en ce qui concerne
+This would need to be performed at the properly;Cela devrait être effectué correctement au
+Type: <col=ffffff>Mechanical</col> <col=dfdfdf>(+3 points)</col>;Type : <col=ffffff>Mécanique</col> <col=dfdfdf>(+3 points)</col>
+Type: <col=ffffff>Restriction</col> <col=dfdfdf>(+4 points)</col>;Type : <col=ffffff>Restriction</col> <col=dfdfdf>(+4 points)</col>
+You have completed A Tail of Two Cats!;Vous avez terminé A Tail of Two Cats !
+You have completed Biohazard!;Vous avez terminé Biohazard !
+You have completed Death on the Isle!;Vous avez terminé Death on the Isle !
+You have completed Demon Slayer;Vous avez terminé Demon Slayer
+You have completed Demon Slayer!;Vous avez terminé Demon Slayer !
+You have completed Elemental Workshop I!;Vous avez terminé Elemental Workshop I !
+You have completed Elemental Workshop II!;Vous avez terminé Elemental Workshop II !
+You have completed Ethically Acquired Antiquities!;Vous avez terminé Ethically Acquired Antiquities !
+You have completed Fairytale I - Growing Pains!;Vous avez terminé Fairytale I - Growing Pains !
+You have completed Hazeel Cult!;Vous avez terminé Hazeel Cult !
+You have completed Priest in Peril!;Vous avez terminé Priest in Peril !
+You have completed Rune Mysteries!;Vous avez terminé Rune Mysteries !
+You have completed Sea Slug!;Vous avez terminé Sea Slug !
+You have completed Shield of Arrav!;Vous avez terminé Shield of Arrav !
+You have completed Sleeping Giants!;Vous avez terminé Sleeping Giants !
+You have completed The Feud!;Vous avez terminé The Feud !
+You have completed The Knight's Sword!;Vous avez terminé The Knight's Sword !
+You have completed The Slug Menace!;Vous avez terminé The Slug Menace !
+You have completed The Tourist Trap!;Vous avez terminé The Tourist Trap !
+You have completed The Writing's on the Wall!;Vous avez terminé The Writing's on the Wall !
+You have completed Tree Gnome Village;Vous avez terminé Tree Gnome Village
+You have completed Tribal Totem!;Vous avez terminé Tribal Totem !
+You have completed Wanted!!;Vous avez terminé Wanted!!
+You have completed While Guthix Sleeps!;Vous avez terminé While Guthix Sleeps !
+You have completed the Waterfall Quest!;Vous avez terminé la Waterfall Quest !
+a mystical keystone.;une pierre angulaire mystique.
+and empowering negates the runes use for the casting of;et l'imprégnation annule l'utilisation des runes pour le lancement de
+into the required form.;sous la forme requise.
+mystical prison.;prison mystique.
+runestones need to be channeled into the rune essence.;les pierres runiques doivent être canalisées dans la rune essence.
+the element of mind.;l'élément de l'esprit.
+water and mind should be placed into the door of the;l'eau et l'esprit doivent être placés dans la porte de la
