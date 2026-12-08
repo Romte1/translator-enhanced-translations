@@ -231,3 +231,603 @@ Hmm, I'd better not go in without the leg, I mean key. Khazard said I wouldn't g
 However, that does then pose a problem.;Cependant, cela pose alors un problème.
 I attempted to recruit some goblins to find a way down, but they proved... inadequate. I fear a gantry will need building, which will not be a quick process.;J'ai tenté de recruter quelques gobelins pour trouver un passage, mais ils se sont révélés... insuffisants. Je crains qu'il faille construire une passerelle, ce qui ne sera pas rapide.
 I followed one called Lazim. He let slip that he had discovered the buried temple. Now the two others who were there are on the move. The General may find there are new players at the ritual this time.;J'ai suivi un nommé Lazim. Il a laissé échapper qu'il avait découvert le temple enseveli. Maintenant, les deux autres qui étaient là sont en mouvement. Le Général pourrait découvrir qu'il y a de nouveaux participants au rituel cette fois.
+... <col=0000ff>(Don't Know What silently lets you in.);... <col=0000ff>(Don't Know What vous laisse entrer en silence.)
+I think Surok has an idea for using them, boss!;Je crois que Surok a une idée pour les utiliser, patron !
+Once attracted, they'd surround you and carry you to the far side.;Une fois attirés, ils vous entoureraient et vous porteraient de l'autre côté.
+Shut up, Darve! The adults are talking!;Tais-toi, Darve ! Les adultes parlent !
+There is a cave near where the fish-men gather. Go to the east branch of this cave and seek out one who lives in the Shadow Realm. He will reward you well.;Il y a une grotte près de l'endroit où se rassemblent les hommes-poissons. Allez dans la branche est de cette grotte et cherchez celui qui vit dans le Shadow Realm. Il vous récompensera bien.
+There were some strange occurrences in Tai Bwo Wannai. The people fled their village because their gods were angry with them, or the like, but now they have returned. I must investigate why.;Il y a eu des événements étranges à Tai Bwo Wannai. Les habitants ont fui leur village parce que leurs dieux étaient en colère contre eux, ou quelque chose comme ça, mais ils sont revenus maintenant. Je dois découvrir pourquoi.
+You are clearly an expert in this area, and I am open to letting you continue to take the lead, provided we are able to quickly conclude our work here.;Vous êtes clairement un expert en la matière, et je suis disposé à vous laisser continuer à diriger, à condition que nous puissions rapidement conclure notre travail ici.
+Huh? What do you mean I am not of it?;Hein ? Comment ça, je n'en fais pas partie ?
+I lost the key to my reward.;J'ai perdu la clé de ma récompense.
+Incompetent fool!;Imbécile incompétent !
+Sorry, sir. Where was my reward again?;Désolé, monsieur. Où était ma récompense, déjà ?
+There is a cave near where the fish-men gather. Go there and seek out one who lives in the Shadow Realm. He will reward you well.;Il y a une grotte près de l'endroit où se rassemblent les hommes-poissons. Allez-y et cherchez celui qui vit dans le Shadow Realm. Il vous récompensera bien.
+Your form is still solid. To be of the Shadow Realm you must be less opaque.;Votre forme est encore solide. Pour faire partie du Shadow Realm, vous devez être moins opaque.
+And if she does, I will gouge out her eyes and watch as she dines on them. Until then, cease this prattle.;Et si elle le fait, je lui arracherai les yeux et je regarderai tandis qu'elle les mangera. D'ici là, cessez ce bavardage.
+Enough! I care not for your petty disagreements. This adventurer is under my protection. You are not to harm her.;Assez ! Vos petites querelles ne m'intéressent pas. Cette aventurière est sous ma protection. Vous ne devez pas lui faire de mal.
+Has the once great Hazeel gone soft? Never would I have expected you to work with scum like this. I trust you know that she'll betray you?;Le grand Hazeel d'autrefois serait-il devenu tendre ? Je n'aurais jamais cru que vous travailleriez avec une racaille pareille. J'imagine que vous savez qu'elle vous trahira ?
+Hello there, Gertrude.;Bonjour, Gertrude.
+You'd better be quick! She's already on the move.;Vous feriez mieux d'être rapide ! Elle est déjà en mouvement.
+Great! That's two puppies saved. Is that all of them?;Bien ! Ça fait deux chiots sauvés. C'est tout ?
+How do that?;Comment faire ça ?
+Human own idea fail?;L'idée de l'humain échouer ?
+Not for us to know. All I care about is the runes they'll give us.;Ce n'est pas à nous de savoir. Tout ce qui m'importe, ce sont les runes qu'ils nous donneront.
+We arrived at the right time.;Nous sommes arrivés au bon moment.
+We found 'em first. They're ours.;On les a trouvés en premier. Ils sont à nous.
+You have my word. Here...;Vous avez ma parole. Voici...
+You know you have to feed dogs to keep them alive?;Vous savez qu'il faut nourrir les chiens pour les garder en vie ?
+I don't think you'll be able to convince her, she's quite stubborn.;Je ne pense pas que vous arriverez à la convaincre, elle est assez têtue.
+I might be able to help with that.;Je pourrais peut-être vous aider pour ça.
+She's not staying.;Elle ne reste pas.
+Talia, Chase! I have returned.;Talia, Chase ! Je suis revenu.
+Wonderful, because our work has just begun!;Formidable, car notre travail ne fait que commencer !
+Would you be willing to adopt her for us?;Accepteriez-vous de l'adopter pour nous ?
+Yes! I buy and sell axes! Take your pick... or axe!;Oui ! J'achète et je vends des haches ! Faites votre choix... ou votre hache !
+A goblin? Is this the one responsible for the robbery, adventurer?;Un gobelin ? Est-ce celui qui est responsable du vol, aventurier ?
+And the shelter doesn't run itself.;Et le refuge ne se gère pas tout seul.
+Anyway, when those goblin friends of yours told you that melee works best against a ranger, that's what they were referring to.;Bref, quand vos amis gobelins vous ont dit que le corps à corps est le plus efficace contre un ranger, c'est de cela qu'ils parlaient.
+But why triangle?;Mais pourquoi un triangle ?
+By the time we got back, we'd still need to clean the kennels, feed the dogs we do have, repair the fences...;Le temps de revenir, il faudrait encore nettoyer les chenils, nourrir les chiens que nous avons, réparer les clôtures...
+Can't you go out to look for strays then?;Ne pourriez-vous pas sortir chercher les chiens errants, alors ?
+Er... What is this?;Euh... Qu'est-ce que c'est ?
+Evil human! Mudfoot kill you now!;Humain méchant ! Mudfoot tuer toi maintenant !
+Excellent idea. I've helped her out before. I can check in with her.;Excellente idée. Je l'ai déjà aidée auparavant. Je peux passer la voir.
+Have a super day!;Passez une excellente journée !
+Hello, adventurer! How can I help you today?;Bonjour, aventurier ! Comment puis-je vous aider aujourd'hui ?
+Hey, it's one of the goblins that robbed us. Get out!;Hé, c'est l'un des gobelins qui nous ont dévalisés. Sortez !
+Hmm... Shall we go and find that outlaw and try again?;Hmm... Et si nous allions trouver ce hors-la-loi et réessayer ?
+I can sort you out with a suitable weapon if needed, adventurer. Alternatively, the local blacksmith should be able to sell you one, or give you some advice on making your own.;Je peux vous fournir une arme appropriée si besoin, aventurier. Sinon, le forgeron local devrait pouvoir vous en vendre une, ou vous conseiller pour en fabriquer une vous-même.
+I see. Did they have armour?;Je vois. Avaient-ils une armure ?
+I thought this was a dog shelter?;Je croyais que c'était un refuge pour chiens ?
+I wish I could tell you they'd all been adopted... but I'd be lying to myself.;J'aimerais pouvoir vous dire qu'ils ont tous été adoptés... mais je me mentirais à moi-même.
+I wouldn't call them mangy... They just need some love.;Je ne dirais pas qu'ils sont galeux... Ils ont juste besoin d'un peu d'amour.
+I'd be happy to see them go. I always see them near the west entrance to the city.;Je serais heureux de les voir partir. Je les vois toujours près de l'entrée ouest de la ville.
+I'd be happy to. Any ideas where I could start?;Avec plaisir. Des idées d'où je pourrais commencer ?
+I'll start my search there then. You've been a great help!;Je commencerai mes recherches là-bas, alors. Vous m'avez beaucoup aidé !
+Indeed, but the armour typically worn by a ranger is quite resilient to crushing attacks. You'll likely find you have better luck with a stabbing attack instead.;En effet, mais l'armure que porte habituellement un ranger résiste assez bien aux attaques d'écrasement. Vous aurez probablement plus de chance avec une attaque d'estoc.
+It can take one of us hours just to coerce a puppy out of hiding.;Il peut falloir des heures à l'un de nous pour faire sortir un chiot de sa cachette.
+It's just a dog shelter now? I don't blame them... They had trouble keeping the cats and dogs separate. How have they been getting on?;Ce n'est plus qu'un refuge pour chiens maintenant ? Je ne leur jette pas la pierre... Ils avaient du mal à séparer les chats et les chiens. Comment ça se passe pour eux ?
+Lucky for you, I enjoy wandering.;Heureusement pour vous, j'aime bien errer.
+Maybe she wants one of us to follow her. I can't leave my post. Could you go?;Peut-être qu'elle veut que l'un de nous la suive. Je ne peux pas quitter mon poste. Pourriez-vous y aller ?
+Not always.;Pas toujours.
+Not much for dogs.;Pas très porté sur les chiens.
+Not well. They barely have any dogs in for adoption.;Pas très bien. Ils n'ont presque aucun chien à adopter.
+Not yet. Mudfoot seems to be having some... difficulties with that.;Pas encore. Mudfoot semble avoir quelques... difficultés avec ça.
+Of course I can! Where did you want to go, girl?;Bien sûr que oui ! Où voulez-vous aller, ma belle ?
+Of course, for that, you'll need the right weapon. As you've already noted, something like a warhammer works well for crushing, but if your aim is to stab, a weapon like a dagger or shortsword will work best.;Bien sûr, pour cela, il vous faut la bonne arme. Comme vous l'avez déjà remarqué, une arme comme un warhammer convient bien pour écraser, mais si votre but est d'estoquer, une arme comme une dagger ou une shortsword sera la plus efficace.
+Oh dear... I suppose that's why you're here?;Oh là là... Je suppose que c'est pour ça que vous êtes ici ?
+Okay... Good luck with that...;D'accord... Bonne chance avec ça...
+Precisely! They thought you might know of some dogs in the city I could rescue.;Exactement ! Ils pensaient que vous connaîtriez peut-être des chiens en ville que je pourrais sauver.
+Right, but I'm sure she can point you in the right direction. You'll find her house near the western entrance to Varrock.;Bien, mais je suis sûr qu'elle saura vous orienter. Vous trouverez sa maison près de l'entrée ouest de Varrock.
+Right, regarding these thieves... You said that your goblin friend wasn't able to kill them?;Bien, à propos de ces voleurs... Vous avez dit que votre ami gobelin n'avait pas pu les tuer ?
+So they were never here to begin with?;Alors ils n'ont jamais été ici depuis le début ?
+So you'll help us out?;Alors vous allez nous aider ?
+Something has her upset. Has she ever been like this before?;Quelque chose la contrarie. A-t-elle déjà été comme ça auparavant ?
+Something is wrong. I should follow her and find out what she wants.;Quelque chose ne va pas. Je devrais la suivre et découvrir ce qu'elle veut.
+Sounds like the kind of rescue Talia would be looking for...;On dirait le genre de sauvetage que Talia rechercherait...
+That'll be 2 gold coins please!;Ce sera 2 pièces d'or, s'il vous plaît !
+That's not-;Ce n'est pas-
+The combat triangle isn't the only thing to consider when taking on a foe. The way that you're attacking is also important. Take melee for example. You have crushing attacks, slashing attacks and stabbing attacks.;Le triangle de combat n'est pas la seule chose à considérer face à un ennemi. La façon dont vous attaquez est aussi importante. Prenez le corps à corps, par exemple. Il y a les attaques d'écrasement, les attaques de taille et les attaques d'estoc.
+They're covered in fleas and they're everywhere. They always beg for food when I walk through the city.;Ils sont couverts de puces et il y en a partout. Ils mendient toujours de la nourriture quand je traverse la ville.
+We tried.;Nous avons essayé.
+We're trying. The monks from the Monastery believe in our cause. That's why they granted us this land.;Nous essayons. Les moines du Monastery croient en notre cause. C'est pourquoi ils nous ont accordé cette terre.
+We've met so many people that might be able to...;Nous avons rencontré tant de gens qui pourraient peut-être...
+Welcome to our dog shelter! I'm Talia and I run it alongside my husband, Chase.;Bienvenue dans notre refuge pour chiens ! Je suis Talia et je le dirige avec mon mari, Chase.
+Well, I do actually have a bounty available at the moment that you might be interested in. 1,000 coins to whoever can bring justice to some thieves that robbed the General Store.;Eh bien, j'ai justement une prime disponible en ce moment qui pourrait vous intéresser. 1,000 coins à celui qui rendra justice à des voleurs qui ont dévalisé le General Store.
+Well, it would be nice for someone to do something about those mangy stray dogs you see in Varrock.;Eh bien, ce serait bien que quelqu'un fasse quelque chose pour ces chiens errants galeux qu'on voit à Varrock.
+Well, melee often works best against an opponent using ranged, ranged typically works best when fighting an opponent using magic, and magic is normally the best option when fighting someone using melee.;Eh bien, le corps à corps est souvent le plus efficace contre un adversaire qui utilise le tir, le tir est généralement le plus efficace contre un adversaire qui utilise la magie, et la magie est normalement la meilleure option contre quelqu'un qui utilise le corps à corps.
+What we really need is someone worldly who can bring strays back for us.;Ce dont nous avons vraiment besoin, c'est de quelqu'un qui a voyagé et qui peut nous ramener des chiens errants.
+What would you need to keep the shelter open?;De quoi auriez-vous besoin pour garder le refuge ouvert ?
+What's happening here? What's all the commotion?;Que se passe-t-il ici ? D'où vient tout ce vacarme ?
+Whatever it is, she is being very persistent.;Quoi que ce soit, elle est très persévérante.
+Wonderful! Good luck!;Formidable ! Bonne chance !
+Woof woof!;Wouf wouf !
+Yes, Gertrude! She was a great help with the cats.;Oui, Gertrude ! Elle nous a beaucoup aidés avec les chats.
+Yes, the armour of a ranger.;Oui, l'armure d'un ranger.
+You don't seem to have many dogs. Where are the rest?;Vous ne semblez pas avoir beaucoup de chiens. Où sont les autres ?
+You killed them?;Vous les avez tués ?
+... Then I suppose I'd need to stuff it with something, maybe grain...?;... Alors je suppose qu'il faudrait que je le rembourre avec quelque chose, peut-être du grain... ?
+... Then a needle and thread to put it together...;... Puis une aiguille et du fil pour l'assembler...
+A little mangy mutt. Can we keep 'em?;Un petit cabot galeux. On peut le garder ?
+Are there any more puppies we need to find?;Y a-t-il encore des chiots que nous devons trouver ?
+Are you two okay?;Vous allez bien, tous les deux ?
+But they're gone now and you don't seem too happy about it.;Mais ils sont partis maintenant et vous ne semblez pas très heureux à ce sujet.
+Could I have a weapon for stabbing?;Pourrais-je avoir une arme pour frapper d'estoc ?
+Er... What are you doing?;Euh... Qu'est-ce que vous faites ?
+Finally. Picklenose bored waiting.;Enfin. Picklenose s'ennuie d'attendre.
+For now, but don't get too attached. Heard tale some folk down in Morytania buy 'em when they're fully grown.;Pour l'instant, mais ne vous y attachez pas trop. J'ai entendu dire que des gens en Morytania les achètent quand ils sont adultes.
+General Toetaller and General Picklenose have good ring to them.;General Toetaller et General Picklenose sonnent bien.
+Given you're going into a fight, some food would be wise.;Vu que vous allez vous battre, un peu de nourriture serait sage.
+Goblins amazed at size of big dog.;Gobelins étonnés de taille du gros chien.
+Hey, is that one of your puppies?;Hé, c'est un de vos chiots ?
+Human be quick. Goblins low attention span.;Humain être rapide. Gobelins attention courte.
+Human even listen to goblins now?;Humain écouter gobelins maintenant ?
+Human has returned.;Humain revenu.
+Human rude. Goblins busy. Speak quick.;Humain impoli. Gobelins occupés. Parler vite.
+Human, you do good. Goblins return to village heroes.;Humain, toi bien faire. Gobelins rentrer au village héros.
+I don't think a dog like that exists...;Je ne pense pas qu'un chien comme ça existe...
+I guess I'll start over there then.;Je suppose que je vais commencer là-bas, alors.
+I think I'm starting to understand what's got you so upset.;Je commence à comprendre ce qui vous contrarie tant.
+I wouldn't expect a dog to sit and guard your village all day either.;Je ne m'attendrais pas non plus à ce qu'un chien reste assis à garder votre village toute la journée.
+If you don't feed it, it will die.;Si vous ne le nourrissez pas, il mourra.
+It appears some puppies were playing here at one point...;On dirait que des chiots ont joué ici à un moment...
+It seems you know what you need to do next. Good luck, adventurer.;Il semble que vous sachiez quoi faire ensuite. Bonne chance, aventurier.
+It's a dog. It needs attention and caring for. It won't just sit still for hours.;C'est un chien. Il a besoin d'attention et de soins. Il ne restera pas immobile pendant des heures.
+Maybe I could make something with some fur...?;Peut-être que je pourrais fabriquer quelque chose avec de la fourrure... ?
+Maybe a guard dog isn't the best idea?;Un chien de garde n'est peut-être pas la meilleure idée ?
+More like Picklenose not worth listening to.;Plutôt Picklenose pas valoir la peine d'être écouté.
+Nobody stop us with big dog on our side.;Personne arrêter nous avec gros chien de notre côté.
+Not on my watch.;Pas tant que je suis là.
+Oh, here we go...;Oh, et voilà...
+Oh, that's very kind of you. Thank you.;Oh, c'est très gentil de votre part. Merci.
+Oi, leave that puppy alone!;Hé, laissez ce chiot tranquille !
+Okay, I think I can make something better for you.;D'accord, je pense pouvoir vous fabriquer quelque chose de mieux.
+Runes? We can sell them for a good bit of coin.;Des runes ? On peut les vendre pour un bon paquet de coins.
+She must have caught the scent of her puppies. I should follow her.;Elle a dû sentir l'odeur de ses chiots. Je devrais la suivre.
+So, what do you think?;Alors, qu'en pensez-vous ?
+That sound boring.;Ça avoir l'air ennuyeux.
+They also have a lot of energy they need to burn off.;Ils ont aussi beaucoup d'énergie à dépenser.
+This dog?;Ce chien ?
+Toetaller don't think so.;Toetaller pas penser ça.
+Toetaller doubt that.;Toetaller en douter.
+Very silly. Puppy too weak. We wait 'till puppy big, strong.;Très bête. Chiot trop faible. Nous attendre chiot grand, fort.
+Village never attacked again with this dog guarding.;Village plus jamais attaqué avec ce chien qui garde.
+Wait, wait! Could I make you something?;Attendez, attendez ! Je pourrais vous fabriquer quelque chose ?
+We are the tower guards - our business is our own!;Nous sommes les gardes de la tour - nos affaires ne regardent que nous !
+We're here to save that puppy.;Nous sommes ici pour sauver ce chiot.
+What do they use 'em for?;À quoi ils les utilisent ?
+What is it, girl?;Qu'est-ce qu'il y a, ma belle ?
+What mean Picklenose lose other dog?;Quoi vouloir dire, Picklenose perdre autre chien ?
+What's wrong? Have you caught their scent?;Qu'est-ce qui ne va pas ? Vous avez senti leur odeur ?
+Why did you steal these puppies? You need to give them back.;Pourquoi avez-vous volé ces chiots ? Vous devez les rendre.
+Words to live by... Anything else we should grab before we do this?;De sages paroles... Autre chose à prendre avant de faire ça ?
+Wrong. You dead now.;Faux. Toi mort maintenant.
+Yes of course, let's get you out of danger first, little guy.;Oui bien sûr, mettons-nous d'abord à l'abri du danger, petit.
+Yes, huge and scary. Defend village from outsiders.;Oui, énorme et effrayant. Défendre village des étrangers.
+Yes. Not take long Toetaller think.;Oui. Pas prendre longtemps Toetaller penser.
+You already have a shortsword, and a shield to go with it as well. Save some things for the other adventurers.;Vous avez déjà une shortsword, et un shield pour aller avec. Gardez-en un peu pour les autres aventuriers.
+You need to play with them, take them for walks...;Il faut jouer avec eux, les emmener en promenade...
+You're just going to wait here till the puppy is fully grown?;Vous allez juste attendre ici que le chiot soit adulte ?
+You're not doing a very good job...;Vous ne faites pas du très bon travail...
+You're still hunting trolls, you have 72 to go.;Vous chassez encore les trolls, il vous en reste 72.
+About that cape you're wearing...;À propos de cette cape que vous portez...
+Adventurer! Who's this beautiful girl you've got with you?;Aventurier ! Qui est cette belle demoiselle qui vous accompagne ?
+Alright, let's get going then.;Très bien, allons-y alors.
+And once we're ready, where do we find this mage?;Et une fois prêts, où trouvons-nous ce mage ?
+And what is this quest you're on?;Et quelle est cette quête que vous suivez ?
+Are you okay, little guy? Did they hurt you?;Ça va, petit ? Ils vous ont fait du mal ?
+Are you sure they want to stay with us?;Êtes-vous sûr qu'ils veulent rester avec nous ?
+Business is business.;Les affaires sont les affaires.
+But we managed to save them all!;Mais nous avons réussi à tous les sauver !
+Chase has been keeping a log of all the reports. If you speak with him, he'll show you.;Chase tient un registre de tous les signalements. Si vous lui parlez, il vous le montrera.
+Cute, aren't they.;Mignons, n'est-ce pas.
+For a small fee.;Moyennant une petite somme.
+Happy to help!;Ravi de vous aider !
+Hello there, Chase. Could I adopt a puppy?;Bonjour, Chase. Pourrais-je adopter un chiot ?
+I found her in Varrock. She's one of the stray dogs.;Je l'ai trouvée à Varrock. C'est l'un des chiens errants.
+I need 16 more before I can pay you.;Il m'en faut 16 de plus avant de pouvoir vous payer.
+I see... I think I'll stick to a bow.;Je vois... Je crois que je vais m'en tenir à un bow.
+I see... Well, perhaps I can help you with your quest. I'm actually on a quest myself to find whoever robbed the General Store. Maybe we can work together?;Je vois... Eh bien, peut-être que je peux vous aider avec votre quête. Je suis moi-même en quête de celui qui a dévalisé le General Store. Peut-être pouvons-nous travailler ensemble ?
+I'd say she's happy to see you.;Je dirais qu'elle est heureuse de vous voir.
+I'm Epsenti Rasputin. And I'm not here to cause any trouble, thank you very much.;Je suis Epsenti Rasputin. Et je ne suis pas ici pour causer des ennuis, merci beaucoup.
+I'm one of the Varrock guards. We've grown fond of this old girl.;Je suis l'un des gardes de Varrock. Nous nous sommes attachés à cette vieille chienne.
+I'm pretty sure that means yes at this point.;Je suis presque sûr que ça veut dire oui à ce stade.
+If you would ever like to adopt one of these puppies yourself, just talk to Chase and he'll help you out.;Si un jour vous souhaitez adopter l'un de ces chiots vous-même, parlez simplement à Chase et il vous aidera.
+In that case, shall we get going?;Dans ce cas, allons-y ?
+It's okay girl, you'll be safe here and well cared for.;C'est bon, ma belle, vous serez en sécurité ici et bien soignée.
+It's the least we can do.;C'est la moindre des choses.
+Look. Nasty human over there. Kill time now.;Regarder. Méchant humain là-bas. Tuer maintenant.
+Oh Chase, this is exactly what we need to keep the shelter going!;Oh Chase, c'est exactement ce qu'il nous faut pour continuer le refuge !
+Other goblins say they see her by ruined building, west of shop.;Autres gobelins dire voir elle près bâtiment en ruine, à l'ouest du magasin.
+Other goblins say they see next thief by ruined building, west of shop. They say she use big stick that make air go magic.;Autres gobelins dire voir prochain voleur près bâtiment en ruine, à l'ouest du magasin. Ils dire elle utiliser grand bâton qui faire air devenir magie.
+Other goblins see three humans who dump robbed stuff. We find all humans and make them dead. First one was man with bow. Other goblins see him go back across river. We find him there.;Autres gobelins voir trois humains qui jeter choses volées. Nous trouver tous humains et faire eux morts. Premier était homme avec bow. Autres gobelins voir lui repartir de l'autre côté de la rivière. Nous trouver lui là-bas.
+Quite the selection.;Pas mal comme choix.
+Really? What happened?;Vraiment ? Que s'est-il passé ?
+Right, that's the first one of those outlaws dealt with.;Bien, voilà un premier hors-la-loi réglé.
+She's proven her bravery, we'd be delighted to bring her into our ranks.;Elle a prouvé son courage, nous serions ravis de l'accueillir dans nos rangs.
+So she's a mage. That means we'll want to use ranged against her.;C'est donc une mage. Cela signifie que nous voudrons utiliser le tir contre elle.
+Thank you once again, adventurer. You've really given us hope to keep going.;Merci encore une fois, aventurier. Vous nous avez vraiment donné l'espoir de continuer.
+Thank you! We'll get you set up with some things for her, free of charge!;Merci ! Nous allons vous préparer quelques affaires pour elle, gratuitement !
+Thank you, adventurer, this is just what the shelter needed!;Merci, aventurier, c'est exactement ce dont le refuge avait besoin !
+Yes, Darve, I can see who it is. Let it be known, Surok, that I am not one of your minions. I will not bow down to your attempts to intimidate me.;Oui, Darve, je vois de qui il s'agit. Sache, Surok, que je ne suis pas l'un de tes sbires. Je ne me plierai pas à tes tentatives d'intimidation.
+Thanks... So, what's next?;Merci... Alors, quelle est la suite ?
+That sounds... wonderful. Where do we begin?;Cela semble... merveilleux. Par où commençons-nous ?
+That was a close call. That's the second time we got lucky and arrived just in time.;On l'a échappé belle. C'est la deuxième fois que nous avons de la chance et que nous arrivons juste à temps.
+That'll be 200 coins.;Ce sera 200 pièces.
+Wait, so it wasn't you goblins who robbed the General Store?;Attendez, alors ce n'est pas vous, les gobelins, qui avez cambriolé le General Store ?
+We can't let something like that happen again. I can take you and your puppies somewhere safe, if you'd like?;Nous ne pouvons pas laisser une chose pareille se reproduire. Je peux vous emmener, vous et vos chiots, dans un endroit sûr, si vous le souhaitez.
+We've been on quite the adventure together.;Nous avons vécu une sacrée aventure ensemble.
+Well, you'll be able to adopt any puppies you bring back.;Eh bien, vous pourrez adopter tous les chiots que vous ramènerez.
+What kind of shelter would we be if we let a dog stay as a stray?;Quel genre de refuge serions-nous si nous laissions un chien rester à l'abandon ?
+What's the matter, girl?;Qu'est-ce qui ne va pas, ma belle ?
+When I found her, she was distraught. Her puppies had been stolen.;Quand je l'ai trouvée, elle était désemparée. Ses chiots avaient été volés.
+Who would do such a thing?;Qui pourrait faire une chose pareille ?
+Wonderful, you will all be happy and safe here!;Merveilleux, vous serez tous heureux et en sécurité ici !
+Word has spread of our shelter and we've received letters about stray dogs across the world.;Notre refuge s'est fait connaître et nous avons reçu des lettres au sujet de chiens errants dans le monde entier.
+Yes, bow okay as well, but not as good as rocks. Maybe you use bow that first thief had, or maybe guard man tell you how to get one.;Oui, bow c'est bien aussi, mais pas aussi bien que cailloux. Peut-être toi utiliser bow que premier voleur avait, ou peut-être homme garde te dire comment en avoir un.
+You seem enthusiastic enough. Let's head out.;Vous semblez assez enthousiaste. Mettons-nous en route.
+Another nasty thief go dead!;Encore un méchant voleur mort !
+He pray to his stupid god to help him. Means he protected. You do close up poke, he pray to stop close up poke. You do far away throw, he pray to stop far away throw.;Lui prier son dieu stupide pour l'aider. Ça veut dire lui protégé. Toi piquer de près, lui prier pour arrêter pique de près. Toi lancer de loin, lui prier pour arrêter lancer de loin.
+I see. Sounds like we have a plan then.;Je vois. On dirait que nous avons un plan, alors.
+I suppose this explains why they were trying to frame you.;Je suppose que cela explique pourquoi ils essayaient de vous faire accuser.
+Meaning they're using melee, so we need to use magic.;Ce qui veut dire qu'ils utilisent le corps à corps, alors nous devons utiliser la magie.
+Other goblins say they see last thief in graveyard. He big warrior, but he also like to pray to stupid god.;Autres gobelins dire qu'eux voir dernier voleur au cimetière. Lui grand guerrier, mais lui aussi aimer prier dieu stupide.
+She mentioned something called H.A.M.;Elle a mentionné quelque chose qui s'appelle H.A.M.
+So south east of here. Shall we get going?;Donc au sud-est d'ici. On y va ?
+Well, on that note, just one left to go. What do you know about the last thief?;Eh bien, sur ce point, il n'en reste qu'un. Que savez-vous du dernier voleur ?
+Yes, best plan. You get yourself magic stick. Take one from dead magic woman, or maybe guard man help. Then we kill last thief. Other goblins see him down in graveyard.;Oui, meilleur plan. Toi te prendre bâton magique. Prendre un à femme magique morte, ou peut-être homme garde aider. Ensuite nous tuer dernier voleur. Autres gobelins voir lui en bas au cimetière.
+A traveller passing through reckons he saw some of those goblins on the other side of the river playing with them.;Un voyageur de passage pense avoir vu certains de ces gobelins de l'autre côté de la rivière jouer avec eux.
+Greetings Adventurer, do you have the death runes so I can enchant your Amulet of Catspeak?;Salutations, aventurier, avez-vous les death runes pour que je puisse enchanter votre Amulet of Catspeak ?
+Have you spoken to Hild about locating Bob?;Avez-vous parlé à Hild pour retrouver Bob ?
+Hello again, adventurer, Is there anything I can do for you?;Bonjour à nouveau, aventurier. Puis-je faire quelque chose pour vous ?
+Hello, I see you have a cat.;Bonjour, je vois que vous avez un chat.
+I see. Sounds like that's where I should start then.;Je vois. On dirait que c'est là que je devrais commencer, alors.
+If you lead the Lumbridge Guard, where are the other guards?;Si vous dirigez la Lumbridge Guard, où sont les autres gardes ?
+Not much compared to the bigger shops up in Varrock, but maybe something will still take your fancy. Why don't you take a look?;Pas grand-chose comparé aux plus grandes boutiques de Varrock, mais peut-être que quelque chose vous plaira quand même. Pourquoi ne pas jeter un œil ?
+Other goblins see man with bow go back across river from goblin house. We find him there.;Autres gobelins voir homme avec arc repartir de l'autre côté rivière depuis maison gobelin. Nous trouver lui là-bas.
+Where to, Mudfoot?;Où allons-nous, Mudfoot ?
+Ahoy there. It be a nice day for fishing.;Ohé. C'est une belle journée pour pêcher.
+Arrr! The only thing I be havin' is a small net, but it looks like you already have one.;Arrr ! La seule chose que j'ai, c'est un petit filet, mais on dirait que vous en avez déjà un.
+Cats are rather delicate creatures and they are subject to a good many ailments, but I never heard of one who suffered from insomnia.;Les chats sont des créatures plutôt délicates et sujettes à bon nombre de maux, mais je n'ai jamais entendu parler d'un chat qui souffrait d'insomnie.
+Do you have any fishing tools I could have?;Avez-vous des outils de pêche que je pourrais avoir ?
+Do you two know each other?;Vous vous connaissez tous les deux ?
+Greetings adventurer, have you spoken to Reldo in the palace library about Robert the Strong?;Salutations, aventurier. Avez-vous parlé à Reldo, dans la bibliothèque du palais, au sujet de Robert the Strong ?
+Hey Bob. Got any wisdom to share?;Salut Bob. Tu as quelque chose de sage à partager ?
+Hi, my name is Bob.;Salut, je m'appelle Bob.
+I don't think so.....;Je ne pense pas.....
+I think that's about enough of that. I'm off.;Je crois que ça suffit comme ça. Je m'en vais.
+I've found a few things, but I think there's still more to uncover.;J'ai trouvé quelques choses, mais je pense qu'il reste encore des choses à découvrir.
+If only you knew the power of Bob. Your master never told you who your real father was, did she?;Si seulement tu connaissais la puissance de Bob. Ton maître ne t'a jamais dit qui était ton vrai père, n'est-ce pas ?
+In that case, please eat and enjoy.;Dans ce cas, je vous en prie, mangez et profitez-en.
+OK, I will try.;OK, je vais essayer.
+Oh... you have a goblin with you... Er... What can I do for you?;Oh... vous avez un gobelin avec vous... Euh... Que puis-je faire pour vous ?
+So, about those thieves...;Donc, à propos de ces voleurs...
+Sorry, but you've got dat hat!;Désolé, mais tu as ce chapeau !
+Start the Mudfoot's Big Adventure quest?;Commencer la quête Mudfoot's Big Adventure ?
+Stay sharp girl.;Reste sur tes gardes, ma belle.
+That's impossible!!;C'est impossible !!
+This is all getting very weird.;Tout cela devient très bizarre.
+What do you know about the victim?;Que savez-vous de la victime ?
+What's up kitty?;Quoi de neuf, minou ?
+Yes you do. Dive deep, search your feelings.;Si, tu le sais. Plonge au plus profond, explore tes sentiments.
+Yes. I am your father!;Oui. Je suis ton père !
+You seem to have a goblin with you. Is he one of them?;Vous semblez avoir un gobelin avec vous. Est-il l'un d'eux ?
+Absolutely! Smithing is the art of making weapons and armour from metal. While you can always buy the equipment you need from shops like mine, it's often beneficial to know how to make your own.;Absolument ! Le Smithing est l'art de fabriquer des armes et des armures à partir de métal. Bien que vous puissiez toujours acheter l'équipement dont vous avez besoin dans des boutiques comme la mienne, il est souvent utile de savoir fabriquer le vôtre.
+Anyway, I think that covers everything you need to get started, though I'm sure you'll end up learning plenty more as you progress.;Quoi qu'il en soit, je pense que cela couvre tout ce qu'il vous faut pour commencer, même si je suis sûr que vous en apprendrez bien davantage en progressant.
+Could I have a hammer?;Puis-je avoir un marteau ?
+Did you see or hear anything around the time of the murder?;Avez-vous vu ou entendu quelque chose au moment du meurtre ?
+Did you see or hear anything before your father's death?;Avez-vous vu ou entendu quelque chose avant la mort de votre père ?
+Do you know why someone would want the victim dead?;Savez-vous pourquoi quelqu'un voudrait la mort de la victime ?
+Do you know why someone would want your father dead?;Savez-vous pourquoi quelqu'un voudrait la mort de votre père ?
+Do you want to go back in?;Voulez-vous rentrer ?
+Don't mention it. Now, is there anything else I can do for you?;Je vous en prie. Maintenant, puis-je faire autre chose pour vous ?
+Excellent, I think that covers everything. When you're ready to go, use your home teleport spell to teleport to leave the island!;Excellent, je pense que tout est dit. Quand vous serez prêt à partir, utilisez votre sort de téléportation à domicile pour quitter l'île !
+Feel free to use my furnace or anvil any time you like. I should warn you though, my anvil is getting a bit old. I've found it's only good enough for smithing with bronze these days.;N'hésitez pas à utiliser mon fourneau ou mon enclume quand vous voulez. Je dois toutefois vous prévenir : mon enclume se fait un peu vieille. J'ai constaté qu'elle ne convient plus que pour le travail du bronze de nos jours.
+Give Old School Runescape a go on mobile too!;Essayez aussi Old School Runescape sur mobile !
+Hello there. Here to chop some trees? The wood is great for making fires.;Bonjour. Vous êtes venu couper des arbres ? Le bois est parfait pour faire des feux.
+Hopefully not, but we can't rule anything out at this point.;Espérons que non, mais nous ne pouvons rien exclure à ce stade.
+However, some of the orders Aluft aloft gets are for gnome cocktails, so if you want to work for Lufty, you'll need to undergo some basic cocktail making training. Go and have a chat with him. He's not that;Toutefois, certaines des commandes qu'Aluft aloft reçoit concernent des cocktails gnomes, donc si vous voulez travailler pour Lufty, vous devrez suivre une formation de base en préparation de cocktails. Allez discuter avec lui. Il n'est pas si
+I reckon I've learnt everything I can.;Je crois avoir appris tout ce que je pouvais.
+I'm afraid not, but I'm sure you'll get there one day.;J'en ai bien peur, mais je suis sûr que vous y arriverez un jour.
+I'm afraid the charter ship that goes to that port doesn't run from here.;J'ai bien peur que le navire de charter qui va à ce port ne parte pas d'ici.
+If you want to work with any other kind of metal, you'll need to find a better anvil. That shouldn't be too hard. For example, I know Varrock has plenty.;Si vous voulez travailler un autre métal, vous devrez trouver une meilleure enclume. Cela ne devrait pas être trop difficile. Par exemple, je sais que Varrock en a plein.
+It was a long time ago, when I was just a child. My mother and sister were murdered, right here in Land's End, but they never found the killer...;C'était il y a longtemps, quand je n'étais qu'un enfant. Ma mère et ma sœur ont été assassinées, ici même à Land's End, mais on n'a jamais retrouvé le meurtrier...
+Maybe... but... it surely can't be possible...;Peut-être... mais... ce n'est sûrement pas possible...
+My father used to be a judge you see. A lot of criminals would have considered him an enemy. Most likely one of them killed my family to get to him.;Mon père était juge, voyez-vous. Beaucoup de criminels le considéraient sans doute comme un ennemi. Il est fort probable que l'un d'eux ait tué ma famille pour l'atteindre.
+Now how can I help you old gal?;Alors, comment puis-je vous aider, ma vieille ?
+Now, to get started, you're going to want to get yourself some ore. You can either buy it or mine it yourself. If you do decide to mine it, the mine south of Lumbridge is a good place to start.;Maintenant, pour commencer, vous allez vouloir vous procurer du minerai. Vous pouvez soit l'acheter, soit le miner vous-même. Si vous décidez de le miner, la mine au sud de Lumbridge est un bon point de départ.
+Oh... Hello. The name's Betty.;Oh... Bonjour. Je m'appelle Betty.
+Once you have some ore, you'll want to use a furnace, like this one here, to smelt it into bars.;Une fois que vous avez du minerai, vous voudrez utiliser un fourneau, comme celui-ci, pour le fondre en barres.
+Once you've got your bars, you can then smith them into weapons and armour. To do so, just take a hammer and the bars to an anvil.;Une fois que vous avez vos barres, vous pouvez les forger en armes et en armures. Pour cela, il suffit d'emporter un marteau et les barres jusqu'à une enclume.
+So could I have one?;Alors puis-je en avoir un ?
+Yes, I have a spare one here.;Oui, j'en ai un de rechange ici.
+You can access the same worlds and play the same character on desktop or mobile too! Nothing extra required.;Vous pouvez accéder aux mêmes mondes et jouer le même personnage sur ordinateur ou sur mobile ! Rien de plus n'est requis.
+You might see some players with this icon (<img=54>) in the minimenu when you interact with them. This means they are playing on mobile currently.;Vous verrez peut-être certains joueurs avec cette icône (<img=54>) dans le minimenu lorsque vous interagissez avec eux. Cela signifie qu'ils jouent actuellement sur mobile.
+You seem upset. What's wrong?;Vous semblez contrarié. Qu'est-ce qui ne va pas ?
+scary...;effrayant...
+though you may have to travel all over Gielinor to fulfil some of the other orders...;bien que vous deviez peut-être parcourir tout Gielinor pour honorer certaines des autres commandes...
+*hic* Jack Holland! That was his name. Older *hic* chap. Lived here a long time with his daughter, Betty.;*hic* Jack Holland ! C'était son nom. Un *hic* bonhomme plus âgé. Il a vécu ici longtemps avec sa fille, Betty.
+A blood-covered knife? We missed that...;Un couteau couvert de sang ? Nous avons raté ça...
+A cipher...? I don't understand. Why would the killer be doing this?;Un chiffre... ? Je ne comprends pas. Pourquoi le meurtrier ferait-il cela ?
+A little. Seen him picking berries before.;Un peu. Je l'ai déjà vu cueillir des baies.
+A real historian would never steal!;Un vrai historien ne volerait jamais !
+About that empty display...;À propos de cette vitrine vide...
+Ah, [PLAYER_NAME]. Glad you made it. Things are worse than I feared down here. It seems those Zamorakians were able to kill the guardian of this place. There was nothing to stop their desecration.;Ah, [PLAYER_NAME]. Content que vous soyez venu. Les choses sont pires que je le craignais ici-bas. Il semble que ces Zamorakiens aient pu tuer le gardien de ce lieu. Rien n'a pu arrêter leur profanation.
+Ah, yeah... *hic* Go on then.;Ah, oui... *hic* Allez-y, alors.
+Ah, yes. How goes your search?;Ah, oui. Comment se passe votre recherche ?
+Ah, you mean that blaspheming dissident! He is not someone worth knowing about, but alas, I have had the misfortune of interacting with him.;Ah, vous parlez de ce dissident blasphémateur ! Ce n'est pas quelqu'un qui vaut la peine d'être connu, mais hélas, j'ai eu le malheur de traiter avec lui.
+Ah... that's... not good. How bad is the damage?;Ah... ce n'est... pas bon. Quels sont les dégâts ?
+All I ask is that you tell the charter crew that Artima says thanks for the latest shipment they brought in!;Tout ce que je demande, c'est que vous disiez à l'équipage du charter qu'Artima les remercie pour la dernière cargaison qu'ils ont apportée !
+All in good time, [PLAYER_NAME]. We stand forever in your debt, and will certainly put in a good word for you when we pass over.;En temps voulu, [PLAYER_NAME]. Nous vous serons à jamais redevables et nous glisserons certainement un mot en votre faveur lorsque nous passerons de l'autre côté.
+Although, we could use a hand... Think you could do us a small favour?;Cela dit, un coup de main ne serait pas de refus... Pensez-vous pouvoir nous rendre un petit service ?
+An accomplice then... Sent here to cause a distraction for the killer so they could strike again.;Un complice, alors... Envoyé ici pour faire diversion afin que le meurtrier puisse frapper de nouveau.
+And did you know him well?;Et le connaissiez-vous bien ?
+And how do I go about joining the Champions' Guild?;Et comment faire pour rejoindre la Champions' Guild ?
+And if I do manage to work it out?;Et si j'arrive à le résoudre ?
+And then what? Where did he go?;Et ensuite ? Où est-il allé ?
+And what about you?;Et vous ?
+And what about you? Are you not going to help with the piecing everything together?;Et vous ? N'allez-vous pas aider à recoller les morceaux ?
+And you guys at the ones who investigate things like this?;Et c'est vous qui enquêtez sur ce genre de choses ?
+And you think that's what we're dealing with here?;Et vous pensez que c'est à cela que nous avons affaire ici ?
+And you were living here back then as well?;Et vous viviez déjà ici à l'époque ?
+And? Surely you must have some thoughts by now?;Et alors ? Vous devez sûrement avoir quelques idées maintenant ?
+Anything more specific?;Quelque chose de plus précis ?
+Anyway, I could be goin' on, but I'd just end up borin' ye'. Best thing to do is get out there and start fishin'. You'll quickly start learnin' more.;Bref, je pourrais continuer, mais je finirais par vous ennuyer. Le mieux à faire, c'est de sortir et de commencer à pêcher. Vous apprendrez vite davantage.
+Anyway, the man with the case. Grey-haired fella, right? Yeah, he came by. Asked if he could have a go with our boat. Told him that's not really how this works.;Bref, l'homme à la mallette. Un type aux cheveux gris, c'est ça ? Ouais, il est passé. Il a demandé s'il pouvait essayer notre bateau. Je lui ai dit que ça ne marchait pas vraiment comme ça.
+Archaeology is cool! This was just an exceptional circumstance...;L'archéologie, c'est cool ! C'était juste une circonstance exceptionnelle...
+Are you Sergeant Hudson?;Êtes-vous le sergent Hudson ?
+Arrr! Anyway, if ye' be wantin' to fish, just grab some suitable gear and head to the water. You'll be findin' fishing spots in seas and rivers alike.;Arrr ! Bref, si vous voulez pêcher, prenez du matériel adapté et rendez-vous au bord de l'eau. Vous trouverez des spots de pêche aussi bien dans les mers que dans les rivières.
+As for when I knew for sure, I had a strong hunch, but it was just that until you led us to her.;Quant au moment où j'en ai eu la certitude, j'avais un fort pressentiment, mais ce n'était que cela jusqu'à ce que vous nous meniez à elle.
+At this point, all manner of things. Once again, you are currently the prime suspect. I don't wish to share any more with you than I need to. If you wish to prove your innocence, the onus is on you.;À ce stade, toutes sortes de choses. Encore une fois, vous êtes actuellement le principal suspect. Je ne souhaite pas vous en dire plus que nécessaire. Si vous voulez prouver votre innocence, la charge de la preuve vous revient.
+Aye, that's the home of Bernard Holland. He's not the most social of people, but he's normally friendly enough. Always says hello when he heads out to tend to his onions.;Oui, c'est la maison de Bernard Holland. Il n'est pas très sociable, mais il est généralement assez aimable. Il dit toujours bonjour quand il sort s'occuper de ses oignons.
+Be my guest! Good luck making sense of them.;Faites donc ! Bonne chance pour y comprendre quelque chose.
+Because he was a monster! For my entire childhood we lived in fear of him, until the day finally came when my mother decided enough was enough...;Parce qu'il était un monstre ! Pendant toute mon enfance, nous avons vécu dans la peur de lui, jusqu'au jour où ma mère a finalement décidé que ça suffisait...
+Betty doesn't seem to feel that way. She doesn't think you care.;Betty ne semble pas ressentir la même chose. Elle ne pense pas que cela vous importe.
+Betty said you were the one in charge of the investigation into her father's murder. I was wondering if I could help.;Betty a dit que c'était vous qui dirigiez l'enquête sur le meurtre de son père. Je me demandais si je pouvais aider.
+Betty...? What is this...?;Betty... ? Qu'est-ce que c'est que ça... ?
+Both parties panic in that situation, and it sometimes ends badly.;Les deux parties paniquent dans ce genre de situation, et cela se termine parfois mal.
+Business must be slow if you're running a butchers in a quiet place like this. Especially given you don't seem to have much product around...;Les affaires doivent être calmes si vous tenez une boucherie dans un endroit tranquille comme celui-ci. Surtout que vous ne semblez pas avoir beaucoup de produits en stock...
+But he couldn't allow that! He couldn't let her be free. That's why he poisoned her! Her and my sister!;Mais il ne pouvait pas le permettre ! Il ne pouvait pas la laisser libre. C'est pourquoi il l'a empoisonnée ! Elle et ma sœur !
+But now, after all these years, it's finally over! They're finally dead! All that remains now, is you.;Mais maintenant, après toutes ces années, c'est enfin terminé ! Ils sont enfin morts ! Tout ce qui reste maintenant, c'est vous.
+But you did know him?;Mais vous le connaissiez ?
+But you never even cared!;Mais vous n'en avez jamais rien eu à faire !
+But you never once looked deeper! Don't you see? You're just as big a part of the problem as they were!;Mais vous n'avez jamais cherché plus loin ! Vous ne voyez donc pas ? Vous faites partie du problème autant qu'eux !
+But... if they're leaving clues, yet you don't have enough to translate the letter yet, that can only mean...;Mais... s'ils laissent des indices, et que vous n'avez pas encore assez pour traduire la lettre, cela ne peut vouloir dire qu'une chose...
+But... your own father... Why?;Mais... votre propre père... Pourquoi ?
+By following the clues, Betty. Isn't that what you wanted?;En suivant les indices, Betty. N'est-ce pas ce que vous vouliez ?
+Can't those fools see what they're doing?! Something horrible is happening, and rather than doing anything about it, they just throw us in a cell instead!;Ces imbéciles ne voient-ils pas ce qu'ils font ?! Quelque chose d'horrible se passe, et au lieu de faire quoi que ce soit, ils nous jettent en cellule !
+Commissioner Edwards. He led the Shayzien Constabulary for years, until he stepped down a couple of years ago. This is where he retired to.;Le commissaire Edwards. Il a dirigé la Shayzien Constabulary pendant des années, jusqu'à ce qu'il démissionne il y a quelques années. C'est ici qu'il a pris sa retraite.
+Could I take a look?;Puis-je jeter un œil ?
+Damwin wants some toad crunchies;Damwin veut des toad crunchies
+Did you see much of him?;Le voyiez-vous souvent ?
+Did you want to leave?;Vouliez-vous partir ?
+Do you know anything about the person who lives in that house?;Savez-vous quelque chose sur la personne qui vit dans cette maison ?
+Do you know anything about the person who lives in this house?;Savez-vous quelque chose sur la personne qui vit dans cette maison ?
+Do you know what's south of here?;Savez-vous ce qui se trouve au sud d'ici ?
+Do you know where I found it?;Savez-vous où je l'ai trouvé ?
+Do you know why it closed?;Savez-vous pourquoi ça a fermé ?
+Do you know why someone would want your uncle dead?;Savez-vous pourquoi quelqu'un voudrait la mort de votre oncle ?
+Don't worry, [PLAYER_NAME]. When the time is right, you'll be the first to know. I promise you, we will find Lucien. Together, we will stop him.;Ne vous inquiétez pas, [PLAYER_NAME]. Quand le moment sera venu, vous serez le premier à savoir. Je vous promets que nous trouverons Lucien. Ensemble, nous l'arrêterons.
+Don't worry, there's nothing you need to do. I'll get back to you when I have something.;Ne vous inquiétez pas, vous n'avez rien à faire. Je vous recontacterai quand j'aurai quelque chose.
+First, you've got your petty crime that gets out of hand. Thievery and the like. From time to time, a thief ends up biting off more than they can chew, and the victim fights back.;D'abord, il y a la petite délinquance qui dégénère. Les vols et ce genre de choses. De temps en temps, un voleur finit par voir trop gros, et la victime se défend.
+For now, if you're feeling unsafe, I can arrange for you to have some protection.;Pour l'instant, si vous ne vous sentez pas en sécurité, je peux vous faire bénéficier d'une protection.
+From the letter they left in Land's End. I managed to translate it. They wanted us to know. They've been toying with us the whole time!;D'après la lettre qu'ils ont laissée à Land's End. J'ai réussi à la traduire. Ils voulaient que nous le sachions. Ils se jouent de nous depuis le début !
+From what I can tell, they used some kind of potion to pollute the Salve. With this being the source, it has already started to spread down the river.;D'après ce que je peux voir, ils ont utilisé une sorte de potion pour polluer la Salve. Comme c'est la source, cela a déjà commencé à se répandre en aval de la rivière.
+General Hining concluded that, whatever is down there, it's not affiliated with any of the elf factions, and it should be left alone.;Le général Hining a conclu que, quoi que ce soit là-dessous, cela n'est affilié à aucune des factions elfes, et qu'il faut laisser cela tranquille.
+Go and have a chat with my young Lufty Jnr. and he'll fill you in with details.;Allez discuter avec mon jeune Lufty Jnr. et il vous donnera les détails.
+Go there and see if you're right.;Allez-y et voyez si vous avez raison.
+Good stuff, old gal. Oh and Colonel O'Niall has been placed on our disavowed list. He should be considered extremely dangerous and is to be killed on sight.;Bien joué, ma vieille. Oh, et le colonel O'Niall a été ajouté à notre liste des exclus. Il doit être considéré comme extrêmement dangereux et être tué à vue.
+Got any *hic* wine?;Vous avez du *hic* vin ?
+Grab some of that, then pull that through...;Prenez un peu de ça, puis tirez ça à travers...
+Hail, Group Ironman! What can I do for you?;Salutations, Group Ironman ! Que puis-je faire pour vous ?
+Hang on! We can explain!;Attendez ! Nous pouvons tout expliquer !
+Hard to believe that Trader Stan had these clothes enchanted to re-stitch themselves so we can't ruin them, but the sails were too much to ask for! Some people's priorities, huh?;Difficile de croire que le Trader Stan a fait enchanter ces vêtements pour qu'ils se recousent tout seuls afin que nous ne puissions pas les abîmer, mais pour les voiles, c'était trop demander ! Les priorités de certaines personnes, hein ?
+Have you got any idea what runes he was looking for?;Avez-vous une idée des runes qu'il cherchait ?
+Have you heard of the Keystone Lodge?;Avez-vous entendu parler du Keystone Lodge ?
+Have you seen a grey-haired man with a case?;Avez-vous vu un homme aux cheveux gris avec une mallette ?
+Have you seen a man with a case?;Avez-vous vu un homme avec une mallette ?
+Have you seen anybody suspicious around?;Avez-vous vu quelqu'un de suspect dans les parages ?
+Have you seen anything odd around here lately?;Avez-vous vu quelque chose de bizarre dans le coin dernièrement ?
+He asked if he could have a go with your bird?;Il a demandé s'il pouvait essayer votre oiseau ?
+He came along and asked if he could have a go with my bird.;Il est passé et a demandé s'il pouvait essayer mon oiseau.
+He doesn't normally lock them?;Il ne les enferme pas d'habitude ?
+He was advised against it. She was unpredictable. Sometimes even violent. But he insisted.;On l'en a dissuadé. Elle était imprévisible. Parfois même violente. Mais il a insisté.
+He was important once. Put criminals away... or killed them.;Il était important autrefois. Il enfermait les criminels... ou les tuait.
+He went down easily, but I was left with a conundrum: What to do with the diadem.;Il est tombé facilement, mais je me suis retrouvé face à un dilemme : que faire du diadème.
+Heh! I don't keep it up here, do I? It's all down in the basement. I keep it there, that I do.;Hé ! Je ne le garde pas ici, hein ? Tout est en bas, dans le sous-sol. C'est là que je le garde, oui.
+Hello there. Could I ask you some questions about the recent murder?;Bonjour. Puis-je vous poser quelques questions sur le meurtre récent ?
+Hello there. I was wondering if I could ask you some questions?;Bonjour. Je me demandais si je pouvais vous poser quelques questions ?
+Here they are!;Les voici !
+Hey, Betty. Is your uncle not around?;Salut, Betty. Votre oncle n'est pas dans les parages ?
+Hmm, I'm going to take a quick scan of the slug and perform some analysis.;Hmm, je vais faire un scan rapide de la limace et procéder à quelques analyses.
+Hmm, well yes, I did consider that you might not be right for the job. Be off with you then before I turn my men loose on you.;Hmm, eh bien oui, j'ai envisagé que vous ne soyez pas la bonne personne pour le poste. Alors filez avant que je lâche mes hommes sur vous.
+Hmm... Alright, where can we find her?;Hmm... Très bien, où pouvons-nous la trouver ?
+Hmm... And if I do manage to work it out?;Hmm... Et si j'arrive à le résoudre ?
+Hmm... Very well, but the Corporal here will be keeping a very close eye on you.;Hmm... Très bien, mais le caporal ici présent vous surveillera de très près.
+Hmm... Well if it makes Betty feel better, then fine. Feel free to have a look around the house. Just don't go messing up any evidence.;Hmm... Eh bien, si cela peut rassurer Betty, alors d'accord. N'hésitez pas à jeter un œil dans la maison. Ne touchez simplement pas aux preuves.
+How are you getting on with your investigation?;Comment se passe votre enquête ?
+How goes it? You're the one doing some of your own investigating, right?;Comment ça va ? C'est vous qui menez votre propre enquête, n'est-ce pas ?
+How would you feel if someone came in here and stole all your stuff?;Que ressentiriez-vous si quelqu'un entrait ici et volait toutes vos affaires ?
+How? Betty, we're locked in a cell.;Comment ? Betty, nous sommes enfermés dans une cellule.
+However, I would say we have enough reason to take him in for questioning. I'll have the corporals arrange it...;Cependant, je dirais que nous avons assez de raisons de le convoquer pour un interrogatoire. Je vais demander aux caporaux d'organiser cela...
+I am attempting to do so right now.;J'essaie de le faire en ce moment même.
+I can't offer you much as thanks, but I do have an amulet here that might be useful to you.;Je ne peux pas vous offrir grand-chose en remerciement, mais j'ai ici une amulette qui pourrait vous être utile.
+I can't tell you what it will be, but alongside working on your reputation, I'd advise honing your skills to ensure you can survive whatever task they set for you.;Je ne peux pas vous dire de quoi il s'agira, mais en plus de travailler votre réputation, je vous conseille d'aiguiser vos compétences pour être sûr de survivre à la tâche qu'ils vous confieront.
+I didn't steal anything! These are ethically acquired antiquities!;Je n'ai rien volé ! Ce sont des antiquités acquises de façon éthique !
+I don't know what you're talking about!;Je ne vois pas de quoi vous parlez !
+I don't know. He took a look at my stock, but didn't see what he wanted. He then left.;Je ne sais pas. Il a jeté un œil à mon stock, mais n'a pas trouvé ce qu'il cherchait. Puis il est parti.
+I don't know... The doors are locked, which is very odd...;Je ne sais pas... Les portes sont verrouillées, ce qui est très étrange...
+I don't like this, Betty, but alright. I'll see if I can find a way out.;Ça ne me plaît pas, Betty, mais d'accord. Je vais voir si je peux trouver une sortie.
+I don't think it was him, Sergeant. A hooded figure was spotted leaving the crime scene, literally just now!;Je ne pense pas que ce soit lui, Sergent. Une silhouette encapuchonnée a été vue quittant la scène de crime, à l'instant même !
+I don't think people would really like us talking all about their travels...;Je ne pense pas que les gens aimeraient que nous parlions de leurs voyages...
+I found Xerna's Diadem...;J'ai trouvé Xerna's Diadem...
+I guess you were just in it for the glory, were you?;Je suppose que vous ne le faisiez que pour la gloire, n'est-ce pas ?
+I had to act quick. I called upon my skills from my time in the Varrock Guard and I showed him what for!;J'ai dû agir vite. J'ai fait appel à mes talents de l'époque où j'étais dans la Varrock Guard, et je lui ai montré de quel bois je me chauffe !
+I hope you can, and you will very much get your chance to do so. Corporal, find a cell for them in the local guardhouse. We'll question them once we're done here.;J'espère bien, et vous aurez largement l'occasion de le faire. Caporal, trouvez-leur une cellule au poste de garde local. Nous les interrogerons quand nous aurons terminé ici.
+I promise you, we don't want a killer out there any longer than they need to be. We will find them, Betty. You have my word.;Je vous le promets, nous ne voulons pas qu'un meurtrier reste en liberté plus longtemps que nécessaire. Nous le trouverons, Betty. Vous avez ma parole.
+I promise, I only wanted to keep it safe. I guess I panicked...;Je vous le jure, je voulais seulement le mettre à l'abri. J'ai paniqué, je crois...
+I see. What are your thoughts so far?;Je vois. Quelles sont vos impressions jusqu'ici ?
+I see... Thanks for the help!;Je vois... Merci pour l'aide !
+I should talk to Kovac before I start pouring metal.;Je devrais parler à Kovac avant de commencer à couler du métal.
+I suppose I can help with that.;Je suppose que je peux vous aider pour ça.
+I suppose so. He was always a big fan of wine.;Je suppose. Il a toujours été un grand amateur de vin.
+I take it you saw the message left in that cell? Betty is missing!;Je suppose que vous avez vu le message laissé dans cette cellule ? Betty a disparu !
+I thought archaeology was cool. I didn't realise it was just thieving!;Je pensais que l'archéologie était cool. Je n'avais pas réalisé que ce n'était que du vol !
+I thought you were going to pass over to the next world.;Je pensais que vous alliez passer dans l'autre monde.
+I was hoping for some help.;J'espérais un peu d'aide.
+I will be sure to pass on the message when I get back there.;Je veillerai à transmettre le message quand j'y retournerai.
+I'd better get back in there and finish this properly.;Je ferais mieux de retourner là-dedans et de finir ça correctement.
+I'd like to get rid of some of your warning signs.;J'aimerais me débarrasser de quelques-uns de vos panneaux d'avertissement.
+I'll do you a deal. If you arrange for the safe delivery of the diadem back to the Grand Museum, I'll let them know it's taken care of without mentioning your name.;Je vous propose un marché. Si vous organisez le retour en toute sécurité du diadème au Grand Museum, je leur dirai que c'est réglé sans mentionner votre nom.
+I'll meet you there soon.;Je vous retrouve là-bas bientôt.
+I'm afraid not, adventurer, but I'm sure you'll get there one day.;J'ai bien peur que non, aventurier, mais je suis sûr que vous y arriverez un jour.
+I'm afraid there's been a murder. Now please, move along. We need space to conduct our investigation.;J'ai bien peur qu'un meurtre ait été commis. Maintenant, s'il vous plaît, circulez. Nous avons besoin d'espace pour mener notre enquête.
+I'm looking for Xerna's Diadem.;Je cherche Xerna's Diadem.
+I'm looking into the murder that happened just up the road. I wanted to ask you a few questions.;Je m'occupe du meurtre qui a eu lieu juste un peu plus haut sur la route. Je voulais vous poser quelques questions.
+I'm looking into the recent robbery.;Je m'occupe du vol récent.
+I'm not sure, but it seems they want us to translate the letter. They're clearly intentionally leaving clues for how to do so.;Je ne suis pas sûr, mais il semble qu'ils veuillent que nous traduisions la lettre. Ils laissent clairement des indices volontairement pour y parvenir.
+I'm sure that the Grand Museum will be thrilled to hear it.;Je suis sûr que le Grand Museum sera ravi de l'apprendre.
+I'm very aware... Any help that you'd like to provide?;J'en suis bien conscient... Une aide que vous voudriez apporter ?
+I've detected a sea slug on you. Is everything okay?;J'ai détecté une limace de mer sur vous. Tout va bien ?
+I've found a few things that might be of note, but the main one is that I found some symbols, just like the ones back at your home.;J'ai trouvé quelques choses qui pourraient être intéressantes, mais la principale, c'est que j'ai trouvé des symboles, exactement comme ceux de votre maison.
+I've found some interesting things that you should know about.;J'ai trouvé des choses intéressantes que vous devriez connaître.
+I've got these sails that need fixing up for the charter ship in the Cothon. The crew thought you could help.;J'ai ces voiles à réparer pour le navire de location au Cothon. L'équipage pensait que vous pourriez aider.
+I've still not managed to piece things together yet.;Je n'ai toujours pas réussi à assembler les pièces.
+If it makes you feel better, your work did end up being useful. You found a couple of things we missed, and you did a good job piecing everything together.;Si ça peut vous rassurer, votre travail s'est révélé utile. Vous avez trouvé quelques choses qui nous avaient échappé, et vous avez bien assemblé le tout.
+If you complete the delivery successfully, you will be given a tip by the customer and credit towards your own 'free delivery token'.;Si vous réussissez la livraison, le client vous donnera un pourboire et vous obtiendrez un crédit pour votre propre 'jeton de livraison gratuite'.
+If you do get a new one, you will reset your standard task streak of 0. Is that okay? It won't affect your Wilderness task streak of 0.;Si vous en obtenez un nouveau, votre série de tâches standard de 0 sera réinitialisée. Est-ce que ça va ? Cela n'affectera pas votre série de tâches Wilderness de 0.
+If you wish to investigate the crime scene, I won't stop you, but I'm not going to waste time telling you how to do it. I'm busy enough as it is.;Si vous souhaitez examiner la scène de crime, je ne vous en empêcherai pas, mais je ne vais pas perdre mon temps à vous expliquer comment faire. Je suis déjà assez occupé comme ça.
+If you're sure... Take care of yourself, Betty. We'll be in touch soon.;Si vous êtes sûr... Prenez soin de vous, Betty. Nous vous recontacterons bientôt.
+In that case, let's head over there. It's not safe for you to travel alone, so we'll go together.;Dans ce cas, allons-y. Il n'est pas sûr de voyager seul, alors nous irons ensemble.
+It definitely looks that way. Our victim here was a bit of a public figure before he retired. I even remember hearing stories about him when I was a kid.;Ça en a tout l'air. Notre victime était une sorte de personnalité publique avant de prendre sa retraite. Je me souviens même avoir entendu des histoires sur lui quand j'étais enfant.
+It is? That's great news! Where did you find it?;C'est vrai ? C'est une excellente nouvelle ! Où l'avez-vous trouvé ?
+It seems things might not be as simple as we first thought. I'll let you know once I've learnt more.;Il semble que les choses ne soient peut-être pas aussi simples que nous le pensions. Je vous informerai quand j'en saurai plus.
+It was a little far away... But we'll save that story for another day.;C'était un peu loin... Mais nous garderons cette histoire pour un autre jour.
+It was a thief! He'd stolen Xerna's Diadem!;C'était un voleur ! Il avait dérobé Xerna's Diadem !
+It was... It was you!;C'était... C'était vous !
+It's not good, Sergeant. The killer has struck again!;Ça ne va pas, Sergent. Le meurtrier a encore frappé !
+It's okay Savant. It's dead.;Tout va bien, Savant. C'est mort.
+It's... It's the former Commissioner.;C'est... C'est l'ancien Commissaire.
+Jake will do fine girl.;Jake fera l'affaire, ma fille.
+Lack of new members apparently.;Un manque de nouveaux membres, apparemment.
+Let's see... Thread that through there...;Voyons voir... Passez ça par là...
+Like murder? Yup, that's our domain. Very cheery.;Comme les meurtres ? Oui, c'est notre domaine. Très joyeux.
+Maybe I should take a look around...;Je devrais peut-être jeter un œil...
+Maybe he's downstairs... Wait here. I'll go have a look.;Il est peut-être en bas... Attendez ici. Je vais aller voir.
+Maybe his daughter killed him 'cause he was snoring too loud?;Peut-être que sa fille l'a tué parce qu'il ronflait trop fort ?
+Maybe someone carrying something out of the museum, perhaps?;Quelqu'un qui sortait quelque chose du musée, peut-être ?
+Maybe someone new passing through and acting suspicious, or something like that.;Peut-être quelqu'un de nouveau qui passait par là et se comportait de façon suspecte, ou quelque chose comme ça.
+Mmm, I'm not sure you've had enough adventures in Lumbridge to deserve a painting of it.;Mmm, je ne suis pas sûr que vous ayez vécu assez d'aventures à Lumbridge pour mériter une peinture de la ville.
+Mmm, well, there are a few portraits I can paint. I can only let you have one if you've got some connection with that person though. Who would you like?;Mmm, eh bien, il y a quelques portraits que je peux peindre. Je ne peux vous en laisser un que si vous avez un lien avec cette personne. Qui voudriez-vous ?
+My father, Jack. He's been murdered! The authorities are here, but they don't seem to care! I don't know what to do.;Mon père, Jack. Il a été assassiné ! Les autorités sont là, mais elles n'ont pas l'air de s'en soucier ! Je ne sais pas quoi faire.
+My father... he was good friends with a Shayzien captain, before they both retired. Captain Jensen is her name. She was one of the good ones. She can help us. I trust her.;Mon père... il était très ami avec une capitaine de Shayzien, avant qu'ils ne prennent tous les deux leur retraite. Elle s'appelle Capitaine Jensen. Elle était de ceux qui sont bons. Elle peut nous aider. Je lui fais confiance.
+Naturally, as soon as Varlamore opened, I was keen to visit their Grand Museum.;Naturellement, dès que Varlamore a ouvert, j'ai eu hâte de visiter leur Grand Museum.
+Nilsal to you, iknami. Welcome back to the Grand Museum. If you have any questions, I'm happy to help.;Nilsal à vous, iknami. Bienvenue au Grand Museum. Si vous avez des questions, je serai ravi de vous aider.
+Nobody wants to see stolen goods on display!;Personne ne veut voir des biens volés exposés !
+Nonsense, old gal, we take our work very seriously. The fate of the world rests in our hands, don't you know.;Balivernes, ma vieille, nous prenons notre travail très au sérieux. Le sort du monde repose entre nos mains, vous savez.
+Nope. I think he was some big important somebody up in Shayzien once, but that was a long time ago. By the end he was just a nobody. Forgotten. Just like the rest of us...;Non. Je crois qu'il était quelqu'un de très important à Shayzien autrefois, mais c'était il y a longtemps. À la fin, ce n'était plus personne. Oublié. Comme nous tous...
+Nope. I was sleepin'. Guess that's what he's doing now, heh!;Non. Je dormais. J'imagine que c'est ce qu'il fait maintenant, hé !
+Not from this world? You very much look like you are... You don't have any slime... or tentacles... What are you on about?;Pas de ce monde ? Vous en avez pourtant bien l'air... Vous n'avez pas de mucus... ni de tentacules... De quoi parlez-vous ?
+Not like we are. I think for him it's more of a hobby. I seem to recall that he didn't always live around here. Shayzien is where he used to be from I think.;Pas comme nous. Je crois que pour lui, c'est plutôt un passe-temps. Il me semble qu'il n'a pas toujours vécu dans le coin. Je crois qu'il venait de Shayzien.
+Now I don't know what to do...;Maintenant, je ne sais plus quoi faire...
+Now, I think it's time to bring this madness to an end. You're coming with us, Betty.;Bon, je crois qu'il est temps de mettre fin à cette folie. Vous venez avec nous, Betty.
+Now, I'd best get to work. We have a lot of tidying up to do. All the best, adventurer.;Bon, je ferais mieux de m'y mettre. Nous avons beaucoup de rangement à faire. Bonne continuation, aventurier.
+Now, a little warning for ye' to consider: some fish be a bit tricker to catch than others. If ye' ain't skilled enough, then ye' won't be havin' any luck.;Bon, un petit avertissement à prendre en compte : certains poissons sont un peu plus difficiles à attraper que d'autres. Si vous n'avez pas assez de compétence, vous n'aurez aucune chance.
+Now, the thing about those first two is that the killer never sets out to kill someone. One thing leads to another and then there's a body on the floor. That's what's so dangerous about the third kind.;Ce qu'il faut savoir sur les deux premiers, c'est que le meurtrier ne cherche jamais à tuer. Une chose en entraîne une autre et puis il y a un corps au sol. C'est ce qui rend le troisième type si dangereux.
+Of course you are, old gal.  Now you will need access to some of the more restricted resources of the Temple Knights.;Bien sûr que oui, ma vieille. Vous aurez maintenant besoin d'accéder à certaines des ressources les plus restreintes des Temple Knights.
+Of course. It's not a problem.;Bien sûr. Ce n'est pas un problème.
+Oh I very much did. That's why one of the first things I did was look into the death of your mother and sister. The investigation into their deaths was quite thorough...;Oh, je l'ai bien fait. C'est pourquoi l'une des premières choses que j'ai faites a été d'examiner la mort de votre mère et de votre sœur. L'enquête sur leurs morts a été très minutieuse...
+Oh, and Artima said thanks for the latest shipment.;Ah, et Artima vous remercie pour la dernière livraison.
+Oh, don't worry. We'll be keeping a close eye on you... from a distance.;Oh, ne vous inquiétez pas. Nous vous surveillerons de près... à distance.
+Oh, yeah. You're meant to be getting our sails fixed up, right?;Oh, oui. Vous êtes censé faire réparer nos voiles, c'est ça ?
+Oh... I guess tha's okay...;Oh... je suppose que ça va...
+Oh... er... I think it was... 'You!';Oh... euh... je crois que c'était... « Vous ! »
+Okay, there's clearly a story here.;D'accord, il y a clairement une histoire derrière tout ça.
+Okay... I'll have it sent back at once.;D'accord... je le ferai renvoyer immédiatement.
+Okay... sure... A parrot, on your shoulder.;D'accord... bien sûr... Un perroquet, sur votre épaule.
+Once you are working for us, I will give you a choice of either an easy or hard job. I will then ask you to make a piece of Gnome Cuisine, and tell you who ordered it, with some information about how to find him;Une fois que vous travaillerez pour nous, je vous proposerai de choisir entre une tâche facile ou difficile. Je vous demanderai ensuite de préparer un plat de Gnome Cuisine, et je vous dirai qui l'a commandé, avec quelques informations sur la façon de le trouver
+Only what I've already told you. It seems the the killer wants to be found... or at least, they want to prove that we're not smart enough to find them.;Seulement ce que je vous ai déjà dit. Il semble que le meurtrier veuille être trouvé... ou du moins, qu'il veuille prouver que nous ne sommes pas assez malins pour le trouver.
+Peace be with you child.;Que la paix soit avec vous, mon enfant.
+People like them... the only reason they get away with the things they do is because people like you stand by and let them!;Des gens comme eux... la seule raison pour laquelle ils s'en sortent avec ce qu'ils font, c'est parce que des gens comme vous restent là à les laisser faire !
+Perfect! There's a crafting store just down the road. They should be able to fix them up.;Parfait ! Il y a une boutique d'artisanat juste en bas de la route. Ils devraient pouvoir les réparer.
+Perfect. Now hand those sails over.;Parfait. Maintenant, remettez-moi ces voiles.
+Perhaps you should make sure you've questioned everyone before making an accusation, [PLAYER_NAME].;Vous devriez peut-être vous assurer d'avoir interrogé tout le monde avant de porter une accusation, [PLAYER_NAME].
+Perhaps you'll get to the bottom of it faster with an extra pair of hands. I could be quite useful.;Vous arriverez peut-être plus vite au bout avec une paire de mains supplémentaire. Je pourrais être plutôt utile.
+Perhaps, but breaking out of here is going to make us look even more guilty!;Peut-être, mais s'évader d'ici nous fera paraître encore plus coupables !
+Person in a hood.;Une personne encapuchonnée.
+Phew. I was very worried there for a moment.;Ouf. J'ai eu très peur pendant un instant.
+Please only talk to the King if it's important. He has a heavy burden to bear with the running of his kingdom.;Ne parlez au Roi que si c'est important. Il porte un lourd fardeau avec la gestion de son royaume.
+Pleased to meet you. I'm Corporal Michael Breiman. I work with Corporal Campter and Sergeant Hudson.;Enchanté de vous rencontrer. Je suis Caporal Michael Breiman. Je travaille avec Caporal Campter et Sergent Hudson.
+Port Sarim? I see... Thanks.;Port Sarim ? Je vois... Merci.
+Right, I think we've done all we need to here. Someone will be out soon to take care of your father's body. In the meantime, Betty, do you have anywhere else you can go?;Bon, je crois que nous avons fait tout ce qu'il fallait ici. Quelqu'un viendra bientôt s'occuper du corps de votre père. En attendant, Betty, avez-vous un autre endroit où aller ?
+Right, take this one to a cell. Make sure it's a bit more secure this time...;Bon, emmenez celle-ci en cellule. Assurez-vous qu'elle soit un peu plus sécurisée cette fois...
+Right. So I need to unlock your cell and do something about the vampyre. Got it.;Bon. Donc je dois déverrouiller votre cellule et m'occuper du vampyre. Compris.
+Righty ho Savant. I look forward to your results.;Très bien, Savant. J'attends vos résultats avec impatience.
+Running away from the house.;S'enfuyant de la maison.
+Sergeant Hudson! We need to act fast! I think the killer is targeting a Shayzien leader!;Sergent Hudson ! Nous devons agir vite ! Je crois que le meurtrier vise un dirigeant de Shayzien !
+Sergeant Hudson? What is this?;Sergent Hudson ? Qu'est-ce que c'est que ça ?
+She lives in Port Piscarilius now.;Elle vit à Port Piscarilius maintenant.
+She was a prime suspect from the start. Such is always the case when dealing with a murder. In the vast majority of cases, the killer and the victim know each other.;Elle était une suspecte principale dès le début. C'est toujours le cas dans un meurtre. Dans la grande majorité des cas, le meurtrier et la victime se connaissent.
+So girl, what have you learned?;Alors, ma fille, qu'avez-vous appris ?
+So he's a farmer as well then?;Alors il est aussi fermier ?
+So here you are.;Vous voilà donc.
+So you can't think of any actual reason why someone would want him dead?;Vous ne voyez donc aucune vraie raison pour laquelle quelqu'un voudrait sa mort ?
+So you found the diadem? That's... Er... That's wonderful news!;Vous avez donc trouvé le diadème ? C'est... Euh... C'est une merveilleuse nouvelle !
+So, about that man with the case.;Donc, à propos de cet homme avec la valise.
+Some. You yourself said that the killer has been toying with us from the get go. It seems they want to be found... or at least, they want to prove that we're not smart enough to find them.;Un peu. Vous avez vous-même dit que le meurtrier joue avec nous depuis le début. Il semble qu'il veuille être trouvé... ou du moins, qu'il veuille prouver que nous ne sommes pas assez malins pour le trouver.
+Someone new? We don't get many new people coming through here. We're nice and out of the way. Typically it's just people heading past to go to the Tithe Farm.;Quelqu'un de nouveau ? Peu de nouvelles personnes passent par ici. Nous sommes bien à l'écart. En général, ce sont juste des gens qui passent en route vers la Tithe Farm.
+Sorry, I shouldn't give out sensitive information to civilians. You should go to General Hining. He's in command since the death of the king.;Désolé, je ne devrais pas divulguer d'informations sensibles aux civils. Vous devriez aller voir le Général Hining. Il commande depuis la mort du roi.
+Steal?! I would never! You need to get your facts straight!;Voler ?! Jamais je ne ferais ça ! Vous feriez mieux de vérifier vos faits !
+Still, it's hardly proof of anything. We haven't found any real link between him and the victim, nor do we have any more information on the odd symbols.;Toutefois, ce n'est guère une preuve. Nous n'avons trouvé aucun vrai lien entre lui et la victime, et nous n'avons pas plus d'informations sur les étranges symboles.
+Sure. What do you need?;Bien sûr. De quoi avez-vous besoin ?
+Surely there must be someone?;Il doit bien y avoir quelqu'un, non ?
+Surely you must know of Saradomin? He is the god of all that is good in this world! A bastion of order and peace against Zamorak and other gods of evil!;Vous connaissez sûrement Saradomin ? C'est le dieu de tout ce qui est bon en ce monde ! Un rempart d'ordre et de paix contre Zamorak et les autres dieux du mal !
+Symbols? What do they mean?;Des symboles ? Que signifient-ils ?
+Take these spots here. Ye' can be usin' a small net to catch shrimps, or sometimes anchovies. Other spots though might be havin' different fish, and needin' different tools to catch 'em.;Prenez ces coins-ci. Vous pouvez utiliser un petit filet pour attraper des crevettes, ou parfois des anchois. D'autres coins peuvent avoir des poissons différents et nécessiter des outils différents pour les attraper.
+Thank you for agreeing to help. My uncle lives south of Hosidius, just north west of the Tithe Farm.;Merci d'avoir accepté d'aider. Mon oncle vit au sud de Hosidius, juste au nord-ouest de la Tithe Farm.
+Thank you. I'll head over there and let them know.;Merci. Je vais y aller et les prévenir.
+Thank you. My uncle lives south of the city itself, just north west of the Tithe Farm. I'll meet you there.;Merci. Mon oncle vit au sud de la ville elle-même, juste au nord-ouest de la Tithe Farm. Je vous retrouve là-bas.
+Thank you. Talk to Sergeant Hudson. He's in charge of the investigation. You'll need his permission to help.;Merci. Parlez au Sergent Hudson. C'est lui qui dirige l'enquête. Vous aurez besoin de sa permission pour aider.
+Thankfully, the sacred River Salve marks a natural border between Misthalin and Morytania. The waters of the river have been blessed with Saradomin's almighty power, preventing any invasion by the vampyres.;Heureusement, la rivière sacrée Salve marque une frontière naturelle entre Misthalin et Morytania. Les eaux de la rivière ont été bénies par la puissance toute-puissante de Saradomin, ce qui empêche toute invasion des vampyres.
+That I did! I was just pouring myself a bit of *hic* wine, when I heard someone shout something.;Ça, oui ! J'étais justement en train de me verser un peu de vin *hic*, quand j'ai entendu quelqu'un crier quelque chose.
+That it was Betty.;Que c'était Betty.
+That means they've almost certainly revealed their location to us already. We just need to work out how they've done so. Given their love for symbols and ciphers, it's unlikely to be obvious.;Cela signifie qu'ils nous ont presque certainement déjà révélé leur position. Il nous faut juste comprendre comment ils s'y sont pris. Vu leur goût pour les symboles et les codes, ce ne sera probablement pas évident.
+That there is, my child. I am from the nearby camp of peaceful monks. We spend our days dedicating ourselves to Saradomin, and sometimes spreading his teachings across the kingdom.;Ça, oui, mon enfant. Je viens du camp voisin de moines pacifiques. Nous passons nos journées à nous consacrer à Saradomin, et parfois à répandre ses enseignements dans le royaume.
+That would be against procedure.;Ce serait contraire à la procédure.
+That's all for now.;C'est tout pour le moment.
+That's an awful big something girl.;C'est quelque chose de sacrément gros, ma fille.
+That's good to hear. Hopefully you can bring some quick justice to the thieves responsible!;Ravi de l'entendre. J'espère que vous pourrez rendre rapidement justice aux voleurs responsables !
+That's great! Always nice to hear from a happy customer!;C'est formidable ! C'est toujours agréable d'avoir des nouvelles d'un client satisfait !
+That's not too surprising and doesn't actually narrow things down much. He knew a lot of people, and would remember a lot more from his past.;Ce n'est pas très surprenant et ça ne réduit pas vraiment le champ des possibles. Il connaissait beaucoup de gens, et il devait se souvenir de bien d'autres choses de son passé.
+That's not true! I mean, I am better than this. I mean... oh, I'm all mixed up.;Ce n'est pas vrai ! Je veux dire, je vaux mieux que ça. Je veux dire... oh, je m'embrouille.
+That's right! Do you know where he went?;C'est exact ! Savez-vous où il est allé ?
+That's right. What do you need?;C'est exact. De quoi avez-vous besoin ?
+That, combined with the lovely decoration on the wall, and the way the victim's been dismembered... Well, it doesn't paint a good picture...;Ça, combiné à la jolie décoration sur le mur et à la façon dont la victime a été démembrée... Eh bien, ça ne peint pas un joli tableau...
+The conclusion? An illness. One so tragic, the surviving daughter never fully recovered. She spent years in care, but eventually her father decided to bring her home.;La conclusion ? Une maladie. Une maladie si tragique que la fille survivante ne s'en est jamais vraiment remise. Elle a passé des années en soins, mais finalement son père a décidé de la ramener à la maison.
+The girl has just lost her father. Of course she's going to be emotional right now. She has nothing to fear though. We'll get to the bottom of this.;La jeune fille vient de perdre son père. Bien sûr qu'elle est émue en ce moment. Elle n'a rien à craindre, cependant. Nous allons tirer tout cela au clair.
+The other museums will never trust you again!;Les autres musées ne vous feront plus jamais confiance !
+The temple of Paterdomus where Drezel lives. It is but a short journey east from here. It lies at the source of the River Salve. Don't worry, you can't miss it.;Le temple de Paterdomus où vit Drezel. Ce n'est qu'un court trajet vers l'est d'ici. Il se trouve à la source de la rivière Salve. Ne vous inquiétez pas, vous ne pouvez pas le manquer.
+The victim was once a judge and made a fair few enemies. It's possible one of them specifically targeted him. If so, it might not be the first time. Many years ago, his wife and daughter were killed as well.;La victime était autrefois juge et s'était fait pas mal d'ennemis. Il est possible que l'un d'eux l'ait pris pour cible spécifiquement. Si c'est le cas, ce n'est peut-être pas la première fois. Il y a bien des années, sa femme et sa fille ont aussi été tuées.
+The victim was seemingly killed by a stab wound to the heart, and it seems they were specifically targeted by the killer. Some sort of encoded message was left on them, and there were more symbols on the wall as well.;La victime a apparemment été tuée par une blessure au couteau en plein cœur, et il semble qu'elle ait été spécifiquement visée par le meurtrier. Une sorte de message codé a été laissé sur elle, et il y avait aussi d'autres symboles sur le mur.
+Then how did you know where the killer would be next?;Alors comment saviez-vous où le meurtrier frapperait ensuite ?
+Then suddenly they returned, with a wild gleam in their eyes, raving about gods and snakes and all kinds of madness.;Puis, soudain, ils sont revenus, avec un éclat sauvage dans les yeux, délirant sur les dieux et les serpents et toutes sortes de folies.
+Then you've got your domestic violence. An argument breaks out between the victim and someone close to them and it spirals out of control. It's by far the most common type of murder we see.;Ensuite, il y a la violence domestique. Une dispute éclate entre la victime et un proche, et cela dégénère. C'est de loin le type de meurtre le plus courant que nous voyons.
+Then, once you are ready, head to the guild south of Varrock, and see what awaits you.;Ensuite, quand vous serez prêt, rendez-vous à la guilde au sud de Varrock et voyez ce qui vous attend.
+Then, with a little help from his Keystone Lodge friends, he had it all covered up!;Puis, avec un peu d'aide de ses amis de la Keystone Lodge, il a tout fait dissimuler !
+There are a few potential things of note, but nothing obvious that could lead us to the killer.;Il y a quelques éléments potentiellement intéressants, mais rien d'évident qui pourrait nous mener au meurtrier.
+There is nothing you need to do my friend, for I am the Doomsayer! I roam the world sensing danger.;Vous n'avez rien à faire, mon ami, car je suis le Doomsayer ! Je parcours le monde en ressentant le danger.
+There was a big event over at the Colosseum, so it was nice and quiet. Perfect for taking in everything the museum had to offer.;Il y avait un grand événement au Colosseum, donc c'était calme et agréable. Parfait pour profiter de tout ce que le musée avait à offrir.
+There we have it! They might not look the prettiest, but they'll be sturdy enough for the job at least.;Et voilà ! Elles ne sont peut-être pas les plus jolies, mais elles seront au moins assez solides pour le travail.
+There's a good chance we've found them ourselves already, but let's hear them.;Il y a de bonnes chances que nous les ayons déjà trouvés nous-mêmes, mais écoutons-les.
+There's a reason why the Church of Saradomin is by far the largest religion in all these lands!;Il y a une raison pour laquelle l'Église de Saradomin est de loin la plus grande religion de toutes ces terres !
+They plan to strike again... if they haven't already. Betty, we need to get you to safety. We need to go to Sergeant Hudson.;Ils comptent frapper encore... s'ils ne l'ont pas déjà fait. Betty, nous devons vous mettre en sécurité. Nous devons aller voir le Sergent Hudson.
+They seem to be part of some sort of cipher. There was also a letter back at your home that had the same symbols on it.;Ils semblent faire partie d'une sorte de code. Il y avait aussi une lettre chez vous qui portait les mêmes symboles.
+They will only accept you into their ranks if you have proven yourself as an adventurer. To do so, you will need to increase your reputation by completing quests.;Ils ne vous accepteront dans leurs rangs que si vous avez fait vos preuves en tant qu'aventurier. Pour cela, vous devrez augmenter votre réputation en accomplissant des quêtes.
+They'd understand my actions... I'm just trying to preserve history.;Ils comprendraient mes actes... Je cherche seulement à préserver l'histoire.
+They're not wrong though. We did fail to report a murder to them.;Ils n'ont pas tort, cependant. Nous avons bien omis de leur signaler un meurtre.
+This can't be happening... This can't be happening!;Ça ne peut pas arriver... Ça ne peut pas arriver !
+This is hardly the Shayzien Prison. These walls are rotting away! There must be a way through one of them.;Ce n'est pas vraiment la Prison de Shayzien. Ces murs pourrissent ! Il doit bien y avoir un moyen de passer par l'un d'eux.
+This was a priceless artefact, and it was at risk! I knew it had to be protected, and there was nowhere better than in Varrock...;C'était un artefact inestimable, et il était en danger ! Je savais qu'il fallait le protéger, et il n'y avait pas de meilleur endroit qu'à Varrock...
+Tie off the end there and...;Attachez le bout là et...
+To my uncle's south of Hosidius, but... is that it? You're not going to do anything else?;Chez mon oncle, au sud de Hosidius, mais... c'est tout ? Vous n'allez rien faire d'autre ?
+To the Cothon... Okay, I guess I'll go and see if I can find some more leads there. Thanks for the help!;Au Cothon... D'accord, je vais aller voir si je peux y trouver d'autres pistes. Merci pour l'aide !
+Unfortunately, it doesn't seem you've really uncovered anything that will help us. Still, maybe your work will reassure Betty a bit. Now, it's time we started wrapping up here.;Malheureusement, il semble que vous n'ayez pas vraiment découvert quoi que ce soit qui nous aide. Cela dit, votre travail rassurera peut-être un peu Betty. Maintenant, il est temps de commencer à conclure ici.
+Very good. Now, can I help you at all?;Très bien. Maintenant, puis-je vous aider en quoi que ce soit ?
+Very well. Good luck, adventurer.;Très bien. Bonne chance, aventurier.
+Viva! That's all 25 sets of bones;Viva ! Ça fait bien les 25 ensembles d'os
+Wandered up north, I think. Said something about trying to get hold of some runes.;Il est parti vers le nord, je crois. Il a dit quelque chose sur le fait de vouloir se procurer des runes.
+Was your uncle a big drinker?;Votre oncle buvait-il beaucoup ?
+We can't keep the authorities out of this, Betty. But... maybe I could take a look around first. I could at least make sure we know what happened before we speak to them.;Nous ne pouvons pas tenir les autorités à l'écart, Betty. Mais... je pourrais peut-être d'abord jeter un œil. Je pourrais au moins m'assurer que nous savons ce qui s'est passé avant de leur parler.
+We don't have a choice. You need to get out of here, get over to Captain Jensen's house and then investigate whatever has happened there.;Nous n'avons pas le choix. Vous devez sortir d'ici, rejoindre la maison de Capitaine Jensen et enquêter sur ce qui s'y est passé.
+We had to drive them out, in case their condition infected the rest of the troops. Their wives will be given a full widow pension when we return home.;Nous avons dû les chasser, au cas où leur état aurait infecté le reste des troupes. Leurs femmes recevront une pension complète de veuve à notre retour au pays.
+We work for the Shayzien Constabulary. It's part of the Shayzien Military. We investigate crimes all across the kingdom.;Nous travaillons pour la Shayzien Constabulary. Cela fait partie de la Shayzien Military. Nous enquêtons sur les crimes dans tout le royaume.
+We'd better get to Shayzien right away. We need to tell Sergeant Hudson about this.;Nous ferions mieux de rejoindre Shayzien tout de suite. Nous devons prévenir le Sergent Hudson.
+We'll continue our investigation back at the Shayzien Administration. We have some leads to explore and a person of interest to question further. We'll let you know if we learn anything.;Nous poursuivrons notre enquête à la Shayzien Administration. Nous avons des pistes à explorer et une personne d'intérêt à interroger davantage. Nous vous informerons si nous apprenons quelque chose.
+We've been meaning to get our old sails stitched up, but haven't had a chance to get away and have it done...;Nous voulions depuis longtemps faire recoudre nos vieilles voiles, mais nous n'avons pas eu l'occasion de nous absenter pour le faire...
+Well, I'm looking for something and I think he might have it...;Eh bien, je cherche quelque chose et je pense qu'il pourrait l'avoir...
+Well, from what a neighbour overheard, the killer was likely known to the victim.;Eh bien, d'après ce qu'un voisin a entendu, le meurtrier était probablement connu de la victime.
+Well, hang on... What about the local butcher?;Eh bien, attendez... Et le boucher du coin ?
+Well, it turned out to be quite the saga, but I found it! Xerna's Diadem is on its way back here, as we speak.;Eh bien, ce fut toute une saga, mais je l'ai trouvé ! Xerna's Diadem est en route pour revenir ici, en ce moment même.
+Well, it's missing from the Grand Museum in Fortis. I was hoping to try and find it...;Eh bien, il a disparu du Grand Museum de Fortis. J'espérais pouvoir le retrouver...
+Well, it's still a bit early to suggest too much. That said, this one doesn't look good.;Eh bien, il est encore un peu tôt pour avancer quoi que ce soit. Cela dit, celle-ci ne s'annonce pas bien.
