@@ -1,0 +1,36 @@
+name: Dump pending source texts
+
+on:
+  workflow_dispatch:
+    inputs:
+      language:
+        description: Language to dump
+        required: true
+        default: french
+      limit:
+        description: Max source texts per type
+        required: true
+        default: "1200"
+
+permissions:
+  contents: read
+
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Dump pending sources
+        env:
+          PENDING_URL: ${{ vars.PENDING_URL }}
+          PENDING_TOKEN: ${{ secrets.PENDING_TOKEN }}
+          DUMP_LIMIT: ${{ inputs.limit }}
+        run: node scripts/dump-pending.mjs "${{ inputs.language }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pending-dump-${{ inputs.language }}
+          path: build/pending-dump/*.txt
+          if-no-files-found: error
