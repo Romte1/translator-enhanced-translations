@@ -764,3 +764,403 @@ I can start this quest by talking to <col=800000>Veliaf Hurtz<col=000080> in the
 <col=000080>on the coffin revealed something else - that <col=800000>Larina Hallow<col=000080>;<col=000080>sur le cercueil a révélé autre chose - que <col=800000>Larina Hallow<col=000080>
 <col=000080>these discoveries, <col=800000>Safalaan<col=000080> agreed to work with <col=800000>Vanescula<col=000080>;<col=000080>ces découvertes, <col=800000>Safalaan<col=000080> a accepté de travailler avec <col=800000>Vanescula<col=000080>
 <str>Crombwick Manor, he overheard another conversation;<str>Crombwick Manor, il a entendu une autre conversation
+<str>Hanchen was drinking Bloody Bracers at the Rat & Bat Inn;<str>Hanchen buvait des Bloody Bracers au Rat & Bat Inn
+<str>I managed to find Ivan in the Haunted Woods south of;<str>J'ai réussi à trouver Ivan dans les Haunted Woods au sud de
+<str>I met with Drezel and Veliaf at Paterdomus to discuss the;<str>J'ai rencontré Drezel et Veliaf à Paterdomus pour discuter de la
+<str>Within the Slepe Dungeon, I spied on a meeting between Carl;<str>Dans le Slepe Dungeon, j'ai espionné une réunion entre Carl
+<str>between Vanstrom and Damien. Veliaf learnt that Slepe wasn't;<str>entre Vanstrom et Damien. Veliaf a appris que Slepe n'était pas
+<str>meeting, Vanescula requested a private word with Safalaan.;<str>réunion, Vanescula a demandé un entretien privé avec Safalaan.
+<str>of Bloody Bracers.;<str>de Bloody Bracers.
+<str>this was to make it easier to collect blood tithes. Vanstrom;<str>cela devait faciliter la collecte des dîmes de sang. Vanstrom
+<col=000080>need to take <col=800000>a pair of secateurs, a bucket of supercompost,;<col=000080>il faut prendre <col=800000>une paire de sécateurs, un seau de supercompost,
+<str>I discovered that the Fairy Queen was missing. The Fairy;<str>J'ai découvert que la Fairy Queen avait disparu. La Fairy
+<str>I have spoken to the gardeners who are members of the;<str>J'ai parlé aux jardiniers qui sont membres de la
+<str>I met with Ivan and Veliaf at the Burgh de Rott boathouse.;<str>J'ai rencontré Ivan et Veliaf à la maison des bateaux de Burgh de Rott.
+<str>Queens' symptoms, to find a mage called Zandar Horfyre.;<str>symptômes de la reine, pour trouver un mage nommé Zandar Horfyre.
+<str>and that I would have to kill the Tanglefoot to get it back.;<str>et que je devrais tuer le Tanglefoot pour le récupérer.
+<str>talk to the Fairy Queen.;<str>parler à la Fairy Queen.
+<col=000000>Build an Isafdar painting in your POH Quest hall.;<col=000000>Construisez une peinture d'Isafdar dans la salle des quêtes de votre POH.
+<col=000000>Catch a Dashing Kebbit.<col=ffffff>(<col=800000>69 Hunter<col=000080><col=ffffff>);<col=000000>Attrapez un Dashing Kebbit.<col=ffffff>(<col=800000>69 Hunter<col=000080><col=ffffff>)
+<col=000000>Catch and cook a Monkfish in Piscatoris.;<col=000000>Attrapez et cuisinez un Monkfish à Piscatoris.
+<col=000000>Check the health of your Palm tree in Lletya.;<col=000000>Vérifiez l'état de votre Palm tree à Lletya.
+<col=000000>Claim a Chompy bird hat from Rantz after registering at;<col=000000>Réclamez un chapeau de Chompy bird auprès de Rantz après vous être inscrit à
+<col=000000>Claim any Chompy bird hat from Rantz.;<col=000000>Réclamez n'importe quel chapeau de Chompy bird auprès de Rantz.
+<col=000000>Claim any Chompy bird hat from Rantz.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>);<col=000000>Réclamez n'importe quel chapeau de Chompy bird auprès de Rantz.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>)
+<col=000000>Complete a Veteran game of Pest Control.<col=ffffff>(<col=800000>100 Combat<col=000080><col=ffffff>);<col=000000>Terminez une partie Vétéran de Pest Control.<col=ffffff>(<col=800000>100 Combat<col=000080><col=ffffff>)
+<col=000000>Complete a lap of the Ape Atoll agility course.;<col=000000>Terminez un tour du parcours d'agilité d'Ape Atoll.
+<col=000000>Complete a novice game of Pest Control.;<col=000000>Terminez une partie débutant de Pest Control.
+<col=000000>Complete a novice game of Pest Control.<col=ffffff>(<col=000080><str>40 Combat</str><col=ffffff>);<col=000000>Terminez une partie débutant de Pest Control.<col=ffffff>(<col=000080><str>40 Combat</str><col=ffffff>)
+<col=000000>Complete an intermediate game of Pest Control.<col=ffffff>(<col=800000>70 Combat<col=000080><col=ffffff>);<col=000000>Terminez une partie intermédiaire de Pest Control.<col=ffffff>(<col=800000>70 Combat<col=000080><col=ffffff>)
+<col=000000>Fletch a Magic Longbow in Tirannwn.<col=ffffff>(<col=800000>85 Fletching<col=000080>, <col=800000>Mourning's End Part I<col=000080><col=ffffff>);<col=000000>Fabriquez un Magic Longbow à Tirannwn.<col=ffffff>(<col=800000>85 Fletching<col=000080>, <col=800000>Mourning's End Part I<col=000080><col=ffffff>)
+<col=000000>Have Brimstail teleport you to the Essence Mine.;<col=000000>Demandez à Brimstail de vous téléporter vers l'Essence Mine.
+<col=000000>Have Brimstail teleport you to the Essence Mine.<col=ffffff>(<col=000080><str>Rune Mysteries</str><col=ffffff>);<col=000000>Demandez à Brimstail de vous téléporter vers l'Essence Mine.<col=ffffff>(<col=000080><str>Rune Mysteries</str><col=ffffff>)
+<col=000000>Have Prissy Scilla protect your Magic tree.<col=ffffff>(<col=800000>75 Farming<col=000080><col=ffffff>);<col=000000>Demandez à Prissy Scilla de protéger votre Magic tree.<col=ffffff>(<col=800000>75 Farming<col=000080><col=ffffff>)
+<col=000000>Kill a Terrorbird in the Terrorbird enclosure.;<col=000000>Tuez un Terrorbird dans l'enclos à Terrorbird.
+<col=000000>Kill an Elf with a Crystal bow.<col=ffffff>(<col=800000>70 Ranged<col=000080>, <col=000080><str>56 Agility</str>, <col=800000>Roving Elves<col=000080><col=ffffff>);<col=000000>Tuez un Elfe avec un Crystal bow.<col=ffffff>(<col=800000>70 Ranged<col=000080>, <col=000080><str>56 Agility</str>, <col=800000>Roving Elves<col=000080><col=ffffff>)
+<col=000000>Kill the Thermonuclear Smoke devil <col=800000>(Does not require task)<col=000000>.<col=ffffff>(<col=800000>93 Slayer<col=000080><col=ffffff>);<col=000000>Tuez le Thermonuclear Smoke devil <col=800000>(ne nécessite pas de tâche)<col=000000>.<col=ffffff>(<col=800000>93 Slayer<col=000080><col=ffffff>)
+<col=000000>Mine some Adamantite ore in Tirannwn.<col=ffffff>(<col=800000>70 Mining<col=000080>, <col=800000>Regicide<col=000080><col=ffffff>);<col=000000>Minez de l'Adamantite ore à Tirannwn.<col=ffffff>(<col=800000>70 Mining<col=000080>, <col=800000>Regicide<col=000080><col=ffffff>)
+<col=000000>Pickpocket a Gnome.<col=ffffff>(<col=800000>75 Thieving<col=000080><col=ffffff>);<col=000000>Faites les poches à un Gnome.<col=ffffff>(<col=800000>75 Thieving<col=000080><col=ffffff>)
+<col=000000>Pickpocket an Elf.<col=ffffff>(<col=800000>85 Thieving<col=000080>, <col=800000>Started Mourning's End Part I<col=000080><col=ffffff>);<col=000000>Faites les poches à un Elfe.<col=ffffff>(<col=800000>85 Thieving<col=000080>, <col=800000>Commencé Mourning's End Part I<col=000080><col=ffffff>)
+<col=000000>Teleport to Ape Atoll.<col=ffffff>(<col=800000>64 Magic<col=000080>, <col=000080><str>Started Recipe for Disaster</str><col=ffffff>);<col=000000>Téléportez-vous à Ape Atoll.<col=ffffff>(<col=800000>64 Magic<col=000080>, <col=000080><str>Recipe for Disaster commencée</str><col=ffffff>)
+<col=000000>Turn your small crystal seed into a Crystal saw.<col=ffffff>(<col=800000>The Eyes of Glouphrie<col=000080><col=ffffff>);<col=000000>Transformez votre small crystal seed en Crystal saw.<col=ffffff>(<col=800000>The Eyes of Glouphrie<col=000080><col=ffffff>)
+<col=000000>Use the Elven overpass advanced cliffside shortcut.;<col=000000>Utilisez le raccourci avancé de la falaise de l'Elven overpass.
+<col=000000>least 1000 kills.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>);<col=000000>au moins 1000 tués.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>)
+<col=000000>least 125 kills.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>);<col=000000>au moins 125 tués.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>)
+<col=000000>least 300 kills.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>);<col=000000>au moins 300 tués.<col=ffffff>(<col=000080><str>Big Chompy Bird Hunting</str><col=ffffff>)
+<str>Catch a Copper Longtail.;<str>Attrapez un Copper Longtail.
+<str>Catch a Copper Longtail.<col=ffffff>(<col=000080><str>9 Hunter</str><col=ffffff>);<str>Attrapez un Copper Longtail.<col=ffffff>(<col=000080><str>9 Hunter</str><col=ffffff>)
+<str>Chop and burn some Mahogany logs on Ape Atoll.;<str>Coupez et brûlez des Mahogany logs à Ape Atoll.
+<str>Chop and burn some teak logs on Ape Atoll.;<str>Coupez et brûlez des teak logs à Ape Atoll.
+<str>Collect a swamp toad at the Gnome Stronghold.;<str>Récupérez un swamp toad au Gnome Stronghold.
+<str>Complete a delivery for the Gnome Restaurant.<col=ffffff>(<col=000080><str>29 Cooking</str><col=ffffff>);<str>Effectuez une livraison pour le Gnome Restaurant.<col=ffffff>(<col=000080><str>29 Cooking</str><col=ffffff>)
+<str>Complete a lap of the Gnome agility course.;<str>Terminez un tour du parcours d'agilité des Gnomes.
+<str>Fish some Bass on Ape Atoll.<col=ffffff>(<col=000080><str>46 Fishing</str>, <col=000080><str>Started Monkey Madness I</str><col=ffffff>);<str>Pêchez du Bass à Ape Atoll.<col=ffffff>(<col=000080><str>46 Fishing</str>, <col=000080><str>Commencé Monkey Madness I</str><col=ffffff>)
+<str>Fletch an Oak Shortbow in the Gnome Stronghold.;<str>Fabriquez un Oak Shortbow au Gnome Stronghold.
+<str>Fletch an Oak Shortbow in the Gnome Stronghold.<col=ffffff>(<col=000080><str>20 Fletching</str><col=ffffff>);<str>Fabriquez un Oak Shortbow au Gnome Stronghold.<col=ffffff>(<col=000080><str>20 Fletching</str><col=ffffff>)
+<str>Make a Chocolate Bomb at the Grand Tree.<col=ffffff>(<col=000080><str>42 Cooking</str><col=ffffff>);<str>Fabriquez une Chocolate Bomb au Grand Tree.<col=ffffff>(<col=000080><str>42 Cooking</str><col=ffffff>)
+<str>Mine some Gold ore underneath the Grand Tree.;<str>Minez du Gold ore sous le Grand Tree.
+<str>Mine some Iron Ore near Piscatoris.;<str>Minez de l'Iron Ore près de Piscatoris.
+<str>Mine some Iron Ore near Piscatoris.<col=ffffff>(<col=000080><str>15 Mining</str><col=ffffff>);<str>Minez de l'Iron Ore près de Piscatoris.<col=ffffff>(<col=000080><str>15 Mining</str><col=ffffff>)
+<str>Saradomin points to the X which marks the spot.';<str>Saradomin indique le X qui marque l'endroit.'
+<str>Store', I gave one to each group.;<str>Store', j'en ai donné un à chaque groupe.
+<str>Take the agility shortcut from the Grand Tree to Otto's;<str>Prenez le raccourci d'agilité du Grand Tree jusqu'à Otto's
+<str>Teleport to Pest Control using the Minigame teleports.;<str>Téléportez-vous à Pest Control en utilisant les téléportations de mini-jeu.
+<str>The camel approach has failed because neither group keeps;<str>L'approche par chameau a échoué car aucun des deux groupes ne garde
+<str>The local hag agrees to concoct an undetectable poison for;<str>La sorcière locale accepte de concocter un poison indétectable pour
+<str>The note reads 'Visit the city of the White Knights. In the park,;<str>La note dit 'Rendez-vous dans la ville des White Knights. Dans le parc,
+<str>Trap a Spined Larupia.<col=ffffff>(<col=000080><str>31 Hunter</str><col=ffffff>);<str>Piégez un Spined Larupia.<col=ffffff>(<col=000080><str>31 Hunter</str><col=ffffff>)
+<str>Travel from Eagles' Peak to the Feldip Hills by Eagle.<col=ffffff>(<col=000080><str>Eagles' Peak</str><col=ffffff>);<str>Voyagez d'Eagles' Peak aux Feldip Hills en aigle.<col=ffffff>(<col=000080><str>Eagles' Peak</str><col=ffffff>)
+<str>Travel to the Feldip Hills by Gnome Glider.;<str>Voyagez vers les Feldip Hills en Gnome Glider.
+<str>Travel to the Gnome Stronghold by Spirit Tree.<col=ffffff>(<col=000080><str>Tree Gnome Village</str><col=ffffff>);<str>Voyagez au Gnome Stronghold en Spirit Tree.<col=ffffff>(<col=000080><str>Tree Gnome Village</str><col=ffffff>)
+<str>a bucket of camel dung.;<str>un seau de crottin de chameau.
+<str>and his supplier, a vampyre called Kroy. After Carl left, I;<str>et son fournisseur, un vampyre nommé Kroy. Après le départ de Carl, j'ai
+<str>and some information concerning Ali <str>Morrisane's nephew.;<str>et quelques informations concernant le neveu d'Ali <str>Morrisane.
+<str>different techniques, some more subtle than others.;<str>différentes techniques, certaines plus subtiles que d'autres.
+<str>failure of <str>the quest's overall goal he seemed more than;<str>l'échec de <str>l'objectif global de la quête, il semblait plus que
+<str>first stage of my initiation.;<str>première étape de mon initiation.
+<str>for his nephew.;<str>pour son neveu.
+<str>fresh camel dung to complete the potion.;<str>du crottin de chameau frais pour terminer la potion.
+<str>groups and freeing the town from their influence.;<str>groupes et libérer la ville de leur influence.
+<str>home.;<str>à la maison.
+<str>join one of them.;<str>rejoindre l'un d'eux.
+<str>location of some treasure for some Karamja Rum.;<str>l'emplacement d'un trésor contre du Karamja Rum.
+<str>may be linked to the two gangs that seem to run the town.;<str>pourrait être lié aux deux gangs qui semblent diriger la ville.
+<str>myself by pick-pocketing three villagers in Pollnivneach.;<str>moi-même en faisant les poches à trois villageois à Pollnivneach.
+<str>satisfied with the outcome.;<str>satisfait du résultat.
+<str>the Blue Moon Inn in Varrock.;<str>au Blue Moon Inn à Varrock.
+<str>the Menaphites and the bandits in order to earn <str>their trust;<str>les Menaphites et les bandits afin de gagner <str>leur confiance
+<str>the Operator' the jewels.;<str>the Operator' les bijoux.
+<str>the back room of Wydin's shop.;<str>l'arrière-boutique de la boutique de Wydin.
+<str>the treasure is hidden in the chest in the upstairs room of;<str>le trésor est caché dans le coffre de la chambre à l'étage de
+<str>their word. Perhaps I should try being a <str>little more direct and;<str>leur parole. Peut-être devrais-je essayer d'être <str>un peu plus direct et
+<str>them more harm by removing the Menaphite leader.;<str>leur faire plus de mal en éliminant le chef des Menaphites.
+<str>written on his wish list.;<str>écrit sur sa liste de souhaits.
+I can start this quest by talking to <col=800000>Arianwyn<col=000080> in <col=800000>Lletya<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Arianwyn<col=000080> à <col=800000>Lletya<col=000080>.
+I started this quest by talking to <col=800000>Veronica<col=000080> south of <col=800000>Draynor Manor<col=000080>.;J'ai commencé cette quête en parlant à <col=800000>Veronica<col=000080> au sud de <col=800000>Draynor Manor<col=000080>.
+<str>the ruler of Morytania. She wanted the assistance of the;<str>le dirigeant de Morytania. Elle voulait l'aide des
+I can start this quest by talking to @qj_highlight@Captain Harlan@qj_normal@ north of @qj_highlight@Lumbridge Castle@qj_normal@.;Je peux commencer cette quête en parlant à @qj_highlight@Captain Harlan@qj_normal@ au nord de @qj_highlight@Lumbridge Castle@qj_normal@.
+I can start this quest by talking to @qj_highlight@Redbeard Frank@qj_normal@ on the @qj_highlight@Port Sarim@qj_normal@ docks.;Je peux commencer cette quête en parlant à @qj_highlight@Redbeard Frank@qj_normal@ sur les docks de @qj_highlight@Port Sarim@qj_normal@.
+You have completed Animal Magnetism!;Vous avez terminé Animal Magnetism !
+You have completed The Eyes of Glouphrie!;Vous avez terminé The Eyes of Glouphrie !
+<col=000080>the rest of the <col=800000>Myreque<col=000080>.;<col=000080>le reste de la <col=800000>Myreque<col=000080>.
+<str>While Veliaf reached out to the rest of the Myreque to tell;<str>Alors que Veliaf contactait le reste de la Myreque pour dire
+<str>also told us that Ivan overheard a conversation referring to a;<str>Il nous a aussi dit qu'Ivan avait surpris une conversation faisant référence à un
+<str>been an increase in people going missing from the pass;<str>il y a eu une augmentation des disparitions depuis le col
+I can start this quest by talking to <col=800000>Fred<col=000080> at his farm in northern <col=800000>Lumbridge<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Fred<col=000080> dans sa ferme au nord de <col=800000>Lumbridge<col=000080>.
+You have completed The Garden of Death!;Vous avez terminé The Garden of Death !
+<col=000080>Upon explaining the situation, he suggested that because of;<col=000080>Après avoir expliqué la situation, il a suggéré que, en raison de
+<col=000080>better luck if he used a <col=800000>Stabbing Weapon<col=000080>. <col=800000>Mudfoot<col=000080> left to get;<col=000080>plus de chance s'il utilisait une <col=800000>Stabbing Weapon<col=000080>. <col=800000>Mudfoot<col=000080> est parti chercher
+<col=000080>converted into a vampyre himself, <col=800000>Vanstrom Klause<col=000080>. Following;<col=000080>converti lui-même en vampyre, <col=800000>Vanstrom Klause<col=000080>. Après
+<col=000080>myself, <col=800000>Captain Harlan<col=000080> should be able to help.;<col=000080>moi-même, <col=800000>Captain Harlan<col=000080> devrait pouvoir m'aider.
+<col=000080>the <col=800000>Ranger Armour<col=000080> worn by the <col=800000>Thief<col=000080>, <col=800000>Mudfoot<col=000080> would have;<col=000080>la <col=800000>Ranger Armour<col=000080> portée par le <col=800000>Thief<col=000080>, <col=800000>Mudfoot<col=000080> aurait eu
+<str>I accepted the challenge of finding the lost crystals.;<str>J'ai accepté le défi de retrouver les cristaux perdus.
+<str>I found some fingernails as evidence. I should take them to;<str>J'ai trouvé des ongles comme preuve. Je devrais les apporter au
+<str>the Watchtower wizard.;<str>mage de la Watchtower.
+<str>them to justice.;<str>les traduire en justice.
+@qj_normal@I should search the area to see if I can find any ogres and try;@qj_normal@Je devrais fouiller la zone pour voir si je peux trouver des ogres et essayer
+@qj_normal@Now I need to @qj_highlight@deal with the tribal ogres.;@qj_normal@Maintenant, je dois @qj_highlight@m'occuper des ogres tribaux.
+@qj_normal@and communicate with the leaders.;@qj_normal@et communiquer avec les chefs.
+You have completed Romeo & Juliet;Vous avez terminé Romeo & Juliet
+You have completed Romeo & Juliet!;Vous avez terminé Romeo & Juliet !
+<col=000080>As such, a <col=800000>Ranged Weapon<col=000080> will work best against her. If;<col=000080>Ainsi, une <col=800000>Ranged Weapon<col=000080> sera la plus efficace contre elle. Si
+<col=000080>Using information provided by <col=800000>Movario<col=000080>, I was able to reach;<col=000080>En utilisant les informations fournies par <col=800000>Movario<col=000080>, j'ai pu atteindre
+<col=000080>needed, I can use the <col=800000>Bow<col=000080> dropped by the first <col=800000>Thief<col=000080>.;<col=000080>si besoin, je peux utiliser le <col=800000>Bow<col=000080> lâché par le premier <col=800000>Thief<col=000080>.
+<col=000080>north of <col=800000>Lumbridge<col=000080>. This time, we were able to defeat him.;<col=000080>au nord de <col=800000>Lumbridge<col=000080>. Cette fois, nous avons pu le vaincre.
+<col=000080>open a tunnel into an <col=800000>Ancient Temple<col=000080>. I should explore this;<col=000080>ouvrir un tunnel vers un <col=800000>Ancient Temple<col=000080>. Je devrais explorer ce
+<col=000080>something suitable.;<col=000080>quelque chose d'adapté.
+<col=000080>the bottom of a <col=800000>Large Chasm<col=000080> by attracting a <col=800000>Light Creature<col=000080>;<col=000080>le fond d'un <col=800000>Large Chasm<col=000080> en attirant une <col=800000>Light Creature<col=000080>
+<col=000080>with a <col=800000>Sapphire Lantern<col=000080>. I searched the area and managed to;<col=000080>avec une <col=800000>Sapphire Lantern<col=000080>. J'ai fouillé la zone et réussi à
+<str>Based on the information provided, Idria and Akrisae initiated;<str>D'après les informations fournies, Idria et Akrisae ont lancé
+<str>Despite the situation looking dire, Akrisae presented a;<str>Malgré une situation désespérée, Akrisae a présenté un
+<str>Heroes. However, he was too powerful for us. Duradel, Turael,;<str>Héros. Cependant, il était trop puissant pour nous. Duradel, Turael,
+<str>I found Movario in the Lumbridge Swamp Caves. By disguising;<str>J'ai trouvé Movario dans les Lumbridge Swamp Caves. En me déguisant
+<str>I gave the dragon bones to Toban.;<str>J'ai donné les dragon bones à Toban.
+<str>I harvested the Enriched Snapdragon and used it to make;<str>J'ai récolté l'Enriched Snapdragon et l'ai utilisé pour faire
+<str>I managed to free Silif from his imprisonment in the Black;<str>J'ai réussi à libérer Silif de sa captivité dans le Black
+<str>I returned to the White Knights' Castle and updated the;<str>Je suis retourné au White Knights' Castle et j'ai mis à jour le
+<str>I travelled to Lucien's Camp and confronted Lucien with the;<str>Je me suis rendu au Lucien's Camp et j'ai confronté Lucien avec les
+<str>Intelligence, I set out to find the Dark Squall. However, upon;<str>renseignements, je suis parti chercher le Dark Squall. Cependant, en
+<str>Knight Catacombs and gave him a Disguise. While he gathered;<str>Knight Catacombs et lui ai donné un Disguise. Pendant qu'il rassemblait
+<str>Lucien's Camp near the Wilderness.;<str>Lucien's Camp près de la Wilderness.
+<str>Lumbridge, where the Thief was seen going.;<str>Lumbridge, où le Thief avait été vu se rendre.
+<str>Menarous, Ghommal and Sloane to our cause. However, while;<str>Menarous, Ghommal et Sloane à notre cause. Cependant, alors que
+<str>Mudfoot and I found the first Thief by the General Store.;<str>Mudfoot et moi avons trouvé le premier Thief près du General Store.
+<str>Mudfoot tried to attack him, but didn't have any luck. The;<str>Mudfoot a essayé de l'attaquer, mais sans succès. Le
+<str>Silif imprisoned in some Catacombs beneath the Fortress.;<str>Silif emprisonné dans des catacombes sous la forteresse.
+<str>Sloane, Cyrisus, Ghommal and Hazelmere were all killed. The;<str>Sloane, Cyrisus, Ghommal et Hazelmere ont tous été tués. Le
+<str>Snapdragon Seed and planted it in a Specially Prepared Patch;<str>Snapdragon Seed et l'ai plantée dans une parcelle spécialement préparée
+<str>Thief then left. Captain Harlan came to see what was going on.;<str>Thief est ensuite parti. Captain Harlan est venu voir ce qui se passait.
+<str>Upon explaining the situation, he suggested that because of;<str>Après avoir expliqué la situation, il a suggéré que, en raison de
+<str>Using information found by Silif, we were able to locate;<str>Grâce aux informations trouvées par Silif, nous avons pu localiser
+<str>a search for the Dark Squall. I then recruited Harrallak;<str>une recherche du Dark Squall. J'ai ensuite recruté Harrallak
+<str>better luck if he used a Stabbing Weapon. Mudfoot left to get;<str>plus de chance s'il utilisait une Stabbing Weapon. Mudfoot est parti chercher
+<str>discussing our next steps, Hazelmere arrived and;<str>discutions de nos prochaines étapes, Hazelmere est arrivé et
+<str>entering a cavern full of Floating Lights in the Lumbridge;<str>entrant dans une caverne pleine de Floating Lights dans les Lumbridge
+<str>finding him, I discovered him to actually be Surok Magis. He;<str>le trouvant, j'ai découvert qu'il était en réalité Surok Magis. Il
+<str>grow, I recruited Turael, Mazchna, Duradel and Cyrisus to our;<str>grandir, j'ai recruté Turael, Mazchna, Duradel et Cyrisus dans notre
+<str>myself as the Dark Squall, I managed to convince him that I;<str>moi-même en Dark Squall, j'ai réussi à le convaincre que je
+<str>on the roof of the White Knights' Castle. While waiting for it to;<str>sur le toit du White Knights' Castle. En attendant qu'il
+<str>others on what happened in the Black Knight Catacombs.;<str>les autres sur ce qui s'est passé dans les Black Knight Catacombs.
+<str>plant a Teleorb on him.;<str>lui planter un Teleorb.
+<str>potential new lead. According to him, Movario was spotted;<str>une nouvelle piste potentielle. Selon lui, Movario a été aperçu
+<str>rest of us were forced to flee.;<str>le reste d'entre nous a été forcé de fuir.
+<str>sent Silif to investigate, but lost contact with him. I travelled;<str>envoyé Silif enquêter, mais j'ai perdu le contact avec lui. Je me suis rendu
+<str>sighting of the Dark Squall at the Black Knights' Fortress. He;<str>observation du Dark Squall au Black Knights' Fortress. Il
+<str>some new Truth Serum. I then administered the Truth Serum to;<str>un nouveau Truth Serum. J'ai ensuite administré le Truth Serum à
+<str>the Ranger Armour worn by the Thief, Mudfoot would have;<str>la Ranger Armour portée par le Thief, Mudfoot aurait eu
+<str>the Spy and he provided details on an individual known as the;<str>l'espion et il a fourni des détails sur un individu connu sous le nom de
+<str>to the Black Knights' Fortress myself to investigate. I found;<str>au Black Knights' Fortress moi-même pour enquêter. J'ai trouvé
+<str>volunteered to join us as well.;<str>s'est porté volontaire pour nous rejoindre également.
+<str>was there to help him find the Stone of Jas.;<str>était là pour l'aider à trouver la Stone of Jas.
+@qj_highlight@@qj_normal@reward.;@qj_highlight@@qj_normal@récompense.
+Back to the Wall;Back to the Wall
+Mage of the Ruins;Mage of the Ruins
+You have completed A Ruff Situation!;Vous avez terminé A Ruff Situation !
+<str>I spoke with Captain Harlan north of Lumbridge Castle. He told;<str>J'ai parlé avec Captain Harlan au nord de Lumbridge Castle. Il m'a dit
+<str>Lumbridge were the prime suspects.;<str>Lumbridge étaient les principaux suspects.
+<str>Store. According to him, some Goblins east of the River Lum in;<str>Store. Selon lui, des Goblins à l'est de la River Lum à
+<str>potion.;<str>potion.
+I can start this quest by talking to @qj_highlight@Duke Horacio@qj_normal@ in @qj_highlight@Lumbridge Castle@qj_normal@.;Je peux commencer cette quête en parlant à @qj_highlight@Duke Horacio@qj_normal@ dans @qj_highlight@Lumbridge Castle@qj_normal@.
+Order of Wizards #1;Order of Wizards #1
+You have completed Sheep Shearer!;Vous avez terminé Sheep Shearer !
+<col=000000>Enter the Farming Guild.</col>;<col=000000>Entrez dans la Farming Guild.</col>
+<col=000080><col=800000>Lumbridge<col=000080> are the prime suspects. I should investigate them.;<col=000080><col=800000>Lumbridge<col=000080> sont les principaux suspects. Je devrais enquêter sur eux.
+<col=000080>I spoke with <col=800000>Captain Harlan<col=000080> north of <col=800000>Lumbridge Castle<col=000080>. He told;<col=000080>J'ai parlé avec <col=800000>Captain Harlan<col=000080> au nord de <col=800000>Lumbridge Castle<col=000080>. Il m'a dit
+I can start this quest by talking to <col=800000>Captain Harlan<col=000080> north of <col=800000>Lumbridge Castle<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Captain Harlan<col=000080> au nord de <col=800000>Lumbridge Castle<col=000080>.
+Use of Doric's Anvils;Utilisation des enclumes de Doric
+You have completed Doric's Quest;Vous avez terminé Doric's Quest
+You have completed Doric's Quest!;Vous avez terminé Doric's Quest !
+<col=000000>Create a Yew Longbow from scratch around Seers' Village.;<col=000000>Fabriquez un Yew Longbow de A à Z aux alentours de Seers' Village.
+<col=000000>Defeat one of each elemental in the workshop.;<col=000000>Vainquez un élémentaire de chaque type dans l'atelier.
+<col=000000>Enter the Seers' Village courthouse with piety turned on.;<col=000000>Entrez au tribunal de Seers' Village avec la piété activée.
+<col=000000>Kill a Shadow Hound in the Shadow dungeon.;<col=000000>Tuez un Shadow Hound dans le Shadow dungeon.
+<col=000000>Mix a Stamina Mix on top of the Seers' Village bank.;<col=000000>Préparez un Stamina Mix sur le toit de la banque de Seers' Village.
+<col=000000>Smith an Adamant spear at Otto's Grotto.;<col=000000>Forgez une Adamant spear à Otto's Grotto.
+<col=000080><col=800000>Lumbridge<col=000080>, and encountered one named <col=800000>Mudfoot<col=000080>. He revealed;<col=000080><col=800000>Lumbridge<col=000080>, et j'en ai rencontré un nommé <col=800000>Mudfoot<col=000080>. Il a révélé
+<col=000080>I went to investigate the <col=800000>Goblins<col=000080> east of the <col=800000>River Lum<col=000080> in;<col=000080>Je suis allé enquêter sur les <col=800000>Goblins<col=000080> à l'est de la <col=800000>River Lum<col=000080> à
+<col=000080>didn't stop there, however. <col=800000>Vanescula<col=000080> informed us that;<col=000080>ne s'est pas arrêté là, cependant. <col=800000>Vanescula<col=000080> nous a informés que
+<col=000080>one near the <col=800000>General Store<col=000080>.;<col=000080>un près du <col=800000>General Store<col=000080>.
+<col=000080>set up by some <col=800000>Humans<col=000080>. We decided to work together to bring;<col=000080>mis en place par des <col=800000>Humans<col=000080>. Nous avons décidé de collaborer pour les
+<col=000080>surviving child of <col=800000>Efaritay<col=000080> and <col=800000>Ascertes<col=000080>. The revelations;<col=000080>enfant survivant d'<col=800000>Efaritay<col=000080> et d'<col=800000>Ascertes<col=000080>. Les révélations
+<col=000080>that the <col=800000>Goblins<col=000080> weren't responsible, and had instead been;<col=000080>que les <col=800000>Goblins<col=000080> n'étaient pas responsables, et avaient plutôt été
+<col=000080>them to justice. According to <col=800000>Mudfoot<col=000080>, we can find the first;<col=000080>les traduire en justice. Selon <col=800000>Mudfoot<col=000080>, nous pouvons trouver le premier
+<col=000080>was the sister of <col=800000>Safalaan Hallow<col=000080>, making him the only;<col=000080>était la sœur de <col=800000>Safalaan Hallow<col=000080>, ce qui fait de lui le seul
+<str>Daconia rocks are killing the Grand Tree!;<str>Les roches Daconia tuent le Grand Tree !
+<str>Fenkenstrain's Castle. Along with Veliaf, we spied on a;<str>Fenkenstrain's Castle. Avec Veliaf, nous avons espionné un
+<str>From there, we took a boat to the Icyene Graveyard and met;<str>De là, nous avons pris un bateau jusqu'au Icyene Graveyard et rencontré
+<str>Grand Tree from King Narnode to Hazelmere.;<str>Grand Tree de King Narnode à Hazelmere.
+<str>I crash landed in Karamja jungle and made my way to the;<str>J'ai atterri en catastrophe dans la jungle de Karamja et me suis dirigé vers le
+<str>I found Charlie, the prisoner, and talked to him.;<str>J'ai trouvé Charlie, le prisonnier, et lui ai parlé.
+<str>I found invasion plans in Glough's chest!;<str>J'ai trouvé des plans d'invasion dans le coffre de Glough !
+<str>I have an invoice that the foreman had. I should take it back;<str>J'ai une facture qui appartenait au contremaître. Je devrais la rapporter
+<str>I met with Veliaf Hurtz outside the church in Slepe. He;<str>J'ai rencontré Veliaf Hurtz devant l'église de Slepe. Il
+<str>I obtained the key to Glough's chest from Anita, his girlfriend.;<str>J'ai obtenu la clé du coffre de Glough grâce à Anita, sa petite amie.
+<str>I spoke to Charlie and agreed to search Glough's house, which;<str>J'ai parlé à Charlie et accepté de fouiller la maison de Glough, qui
+<str>I told Glough about the Daconia rocks and he blames it on;<str>J'ai parlé des roches Daconia à Glough et il en accuse
+<str>I translated and passed on to King Narnode. It seems that;<str>J'ai traduit et transmis à King Narnode. Il semble que
+<str>I used the twigs to open a trap door in Glough's house.;<str>J'ai utilisé les brindilles pour ouvrir une trappe dans la maison de Glough.
+<str>On instructions from the King, I found Glough to tell him about;<str>Sur les instructions du roi, j'ai trouvé Glough pour lui parler de
+<str>implied that Safalaan would find something of value in the;<str>laissait entendre que Safalaan trouverait quelque chose de valeur dans le
+<str>is just in front of the Grand Tree.;<str>se trouve juste devant le Grand Tree.
+<str>meeting ended, we were ambushed by none other than;<str>la réunion terminée, nous avons été pris en embuscade par nul autre que
+<str>offer to us. She wished to kill her brother, Lowerniel Drakan,;<str>offre. Elle souhaitait tuer son frère, Lowerniel Drakan,
+<str>shipyard.;<str>chantier naval.
+<str>the Daconia rocks.;<str>les roches Daconia.
+<str>them about the meeting, I escorted Ivan down to Burgh de;<str>leur ai parlé de la réunion, j'ai escorté Ivan jusqu'à Burgh de
+<str>to the Grand Tree.;<str>au Grand Tree.
+<str>witnessed another meeting between Vanstrom Klause, Kroy;<str>assisté à une autre réunion entre Vanstrom Klause, Kroy
+Access to Zanaris;Accès à Zanaris
+Access to the Mainland!;Accès au continent !
+You have completed Black Knights' Fortress;Vous avez terminé Black Knights' Fortress
+You have completed Black Knights' Fortress!;Vous avez terminé Black Knights' Fortress !
+You have completed Learning the Ropes!;Vous avez terminé Learning the Ropes !
+You have completed Lost City!;Vous avez terminé Lost City !
+<col=000000>Bake some Bread on the Lumbridge kitchen range.;<col=000000>Faites cuire du pain sur la cuisinière de Lumbridge.
+<col=000000>Cast Ice Barrage on another player within Castle Wars.;<col=000000>Lancez Ice Barrage sur un autre joueur dans Castle Wars.
+<col=000000>Cast Low Alchemy at the Fountain of Rune.;<col=000000>Lancez Low Alchemy à la Fountain of Rune.
+<col=000000>Catch a Bluegill on Molch Island.</col>;<col=000000>Attrapez un Bluegill sur Molch Island.</col>
+<col=000000>Catch a Chinchompa in the Kourend Woodland.</col>;<col=000000>Attrapez un Chinchompa dans la Kourend Woodland.</col>
+<col=000000>Catch a Golden Warbler.;<col=000000>Attrapez un Golden Warbler.
+<col=000000>Catch a shark in Burgh de Rott with your bare hands.;<col=000000>Attrapez un requin à Burgh de Rott à mains nues.
+<col=000000>Catch a swamp lizard.;<col=000000>Attrapez un lézard des marais.
+<col=000000>Catch an Anglerfish and cook it whilst in Great Kourend.</col>;<col=000000>Attrapez un Anglerfish et faites-le cuire dans Great Kourend.</col>
+<col=000000>Chop and burn some oak logs in Lumbridge.;<col=000000>Coupez et brûlez des rondins de chêne à Lumbridge.
+<col=000000>Chop some Mahogany logs north of the Farming Guild.</col>;<col=000000>Coupez des rondins d'acajou au nord de la Farming Guild.</col>
+<col=000000>Chop some Redwood logs.</col>;<col=000000>Coupez des rondins de Redwood.</col>
+<col=000000>Chop some yew logs from a fallen Ent.;<col=000000>Coupez des rondins d'if sur un Ent tombé.
+<col=000000>Claim buckets of sand from Bert in Yanille.;<col=000000>Récupérez des seaux de sable auprès de Bert à Yanille.
+<col=000000>Complete a lap of the Canifis agility course.;<col=000000>Terminez un tour du parcours d'agilité de Canifis.
+<col=000000>Complete a lap of the Wilderness Agility course.;<col=000000>Terminez un tour du parcours d'agilité de la Wilderness.
+<col=000000>Cook a thin Snail on the Port Phasmatys range.;<col=000000>Faites cuire un thin Snail sur la cuisinière de Port Phasmatys.
+<col=000000>Craft any Snelm from scratch in Morytania.;<col=000000>Fabriquez n'importe quel Snelm de zéro en Morytania.
+<col=000000>Craft some Death runes from Essence.;<col=000000>Fabriquez des Death runes à partir d'Essence.
+<col=000000>Craft some water runes from Essence.;<col=000000>Fabriquez des water runes à partir d'Essence.
+<col=000000>Create a Strength potion in the Lovakengj Pub.</col>;<col=000000>Créez une Strength potion au pub de Lovakengj.</col>
+<col=000000>Create an Ape Atoll teleport tablet.</col>;<col=000000>Créez une tablette de téléportation Ape Atoll.</col>
+<col=000000>Cremate any Shade remains on a Magic or Redwood pyre.;<col=000000>Incinérez n'importe quel Shade remains sur un bûcher Magic ou Redwood.
+<col=000000>Cut and burn some magic logs in the Resource Area.;<col=000000>Coupez et brûlez des rondins magiques dans la Resource Area.
+<col=000000>Deliver an artefact to Captain Khaled.</col>;<col=000000>Livrez un artefact au Captain Khaled.</col>
+<col=000000>Discover hidden wall in the dungeon below the volcano.;<col=000000>Découvrez un mur caché dans le donjon sous le volcan.
+<col=000000>Earn 100% favour in the village of Tai Bwo Wannai.;<col=000000>Gagnez 100% de faveur dans le village de Tai Bwo Wannai.
+<col=000000>Enter the Kharyrll portal in your POH.;<col=000000>Entrez dans le portail Kharyrll de votre POH.
+<col=000000>Enter the Unicorn pen in Ardougne zoo using Fairy rings.;<col=000000>Entrez dans l'enclos des licornes du zoo d'Ardougne via les Fairy rings.
+<col=000000>Enter the Wilderness Godwars Dungeon.;<col=000000>Entrez dans le Wilderness Godwars Dungeon.
+<col=000000>Enter the Woodcutting Guild.</col>;<col=000000>Entrez dans la Woodcutting Guild.</col>
+<col=000000>Enter your Player Owned House from Hosidius.</col>;<col=000000>Entrez dans votre Player Owned House depuis Hosidius.</col>
+<col=000000>Equip Iban's upgraded staff or upgrade an Iban staff.;<col=000000>Équipez Iban's upgraded staff ou améliorez un Iban staff.
+<col=000000>Explore Cairn Island to the west of Karamja.;<col=000000>Explorez Cairn Island à l'ouest de Karamja.
+<col=000000>Fertilize the Morytania herb patch using Lunar Magic.;<col=000000>Fertilisez la parcelle d'herbes de Morytania avec la Lunar Magic.
+<col=000000>Fish a Trout from the River Molch.</col>;<col=000000>Pêchez une Trout dans la River Molch.</col>
+<col=000000>Fish and Cook a Dark Crab in the Resource Area.;<col=000000>Pêchez et faites cuire un Dark Crab dans la Resource Area.
+<col=000000>Get a slayer task from the Slayer Master in Canifis.;<col=000000>Obtenez une tâche de Slayer auprès du Slayer Master de Canifis.
+<col=000000>Have the Mage of Zamorak teleport you to the Abyss.;<col=000000>Faites-vous téléporter dans l'Abyss par le Mage of Zamorak.
+<col=000000>Kill a Banshee in the Slayer Tower.;<col=000000>Tuez une Banshee dans la Slayer Tower.
+<col=000000>Kill a Hydra in the Karuulm Slayer Dungeon.</col>;<col=000000>Tuez une Hydra dans le Karuulm Slayer Dungeon.</col>
+<col=000000>Kill a Terror Dog.;<col=000000>Tuez un Terror Dog.
+<col=000000>Kill a Wyrm in the Karuulm Slayer Dungeon.</col>;<col=000000>Tuez un Wyrm dans le Karuulm Slayer Dungeon.</col>
+<col=000000>Kill a deathwing in the dungeon under the Kharazi Jungle.;<col=000000>Tuez un deathwing dans le donjon sous la Kharazi Jungle.
+<col=000000>Kill an Earth Warrior in the Wilderness beneath Edgeville.;<col=000000>Tuez un Earth Warrior dans la Wilderness sous Edgeville.
+<col=000000>Mine 5 clay in the north-eastern desert.;<col=000000>Minez 5 argiles dans le désert au nord-est.
+<col=000000>Mine a red topaz from a gem rock.;<col=000000>Minez une red topaz sur un rocher à gemmes.
+<col=000000>Mine some Iron at the Mount Karuulm mine.</col>;<col=000000>Minez du fer à la mine du Mount Karuulm.</col>
+<col=000000>Mine some Iron ore in the Wilderness.;<col=000000>Minez du minerai de fer dans la Wilderness.
+<col=000000>Mine some Mithril ore in the wilderness.;<col=000000>Minez du minerai de mithril dans la Wilderness.
+<col=000000>Mix a Guthix Balance potion while in Morytania.;<col=000000>Préparez une Guthix Balance potion en Morytania.
+<col=000000>Obtain some Bark from a Hollow tree.;<col=000000>Obtenez de l'écorce sur un arbre creux.
+<col=000000>Place a Scarecrow in the Morytania flower patch.;<col=000000>Placez un Scarecrow dans la parcelle de fleurs de Morytania.
+<col=000000>Pray at the Altar of Nature with Piety activated.;<col=000000>Priez à l'Altar of Nature avec Piety activé.
+<col=000000>Restore your prayer points at the nature altar.;<col=000000>Restaurez vos points de prière à l'autel de la nature.
+<col=000000>Shantay pass.;<col=000000>Shantay pass.
+<col=000000>Slay a Cave bug beneath Lumbridge Swamp.;<col=000000>Tuez un Cave bug sous Lumbridge Swamp.
+<col=000000>Smelt an Adamantite bar in The Forsaken Tower.</col>;<col=000000>Fondez une Adamantite bar dans The Forsaken Tower.</col>
+<col=000000>Smith a Dragon sq shield in West Ardougne.;<col=000000>Forgez un Dragon sq shield à West Ardougne.
+<col=000000>Smith a Golden helmet in the Resource Area.;<col=000000>Forgez un Golden helmet dans la Resource Area.
+<col=000000>Smith a rune scimitar from scratch in the Resource Area.;<col=000000>Forgez un rune scimitar de zéro dans la Resource Area.
+<col=000000>Steal from a Dorgesh-Kaan rich chest.;<col=000000>Volez dans un coffre riche de Dorgesh-Kaan.
+<col=000000>Steal from a Hosidius Food Stall.</col>;<col=000000>Volez dans un Hosidius Food Stall.</col>
+<col=000000>Subdue the Wintertodt.</col>;<col=000000>Domptez le Wintertodt.</col>
+<col=000000>Travel to Castlewars by Hot Air Balloon.;<col=000000>Rendez-vous à Castlewars en montgolfière.
+<col=000000>Travel to the Fairy Ring south of Mount Karuulm.</col>;<col=000000>Rendez-vous au Fairy Ring au sud de Mount Karuulm.</col>
+<col=000000>Travel to the Wizards' Tower by Fairy ring.;<col=000000>Rendez-vous à la Wizards' Tower par Fairy ring.
+<col=000000>Use the boulder leap in the Arceuus essence mine.</col>;<col=000000>Utilisez le saut de rocher dans la mine d'essence d'Arceuus.</col>
+<col=000000>Use the crossbow shortcut south of the volcano.;<col=000000>Utilisez le raccourci à arbalète au sud du volcan.
+<col=000000>Visit the Island East of the Necromancer's tower.;<col=000000>Visitez l'île à l'est de la tour du Necromancer.
+<col=000000>of Karamja, where the moss giants are.;<col=000000>de Karamja, où se trouvent les géants de mousse.
+<col=000080><col=800000>deal with<col=000080>.;<col=000080><col=800000>m'occuper de<col=000080>.
+<str><col=ffffff>(<col=000080><str>22 Herblore</str>, <col=000080><str>Started In Aid of the Myreque</str><col=ffffff>);<str><col=ffffff>(<col=000080><str>22 Herblore</str>, <col=000080><str>Commencé In Aid of the Myreque</str><col=ffffff>)
+<str><col=ffffff>(<col=000080><str>78 Thieving</str>, <col=000080><str>Death to the Dorgeshuun</str><col=ffffff>);<str><col=ffffff>(<col=000080><str>78 Thieving</str>, <col=000080><str>Death to the Dorgeshuun</str><col=ffffff>)
+<str><col=ffffff>(<col=000080><str>80 Firemaking</str>, <col=000080><str>Shades of Mort'ton</str><col=ffffff>);<str><col=ffffff>(<col=000080><str>80 Firemaking</str>, <col=000080><str>Shades of Mort'ton</str><col=ffffff>)
+<str><col=ffffff>(<col=800000>96 Fishing<col=000080>, <col=000080><str>76 Strength</str>, <col=000080><str>In Aid of the Myreque</str><col=ffffff>);<str><col=ffffff>(<col=800000>96 Fishing<col=000080>, <col=000080><str>76 Strength</str>, <col=000080><str>In Aid of the Myreque</str><col=ffffff>)
+<str>Duke couldn't grant us one without us speaking to the Groats;<str>Duke ne pouvait pas nous en accorder un sans que nous parlions aux Groats
+<str>Have Sedridor teleport you to the Essence Mine.;<str>Faites-vous téléporter à l'Essence Mine par Sedridor.
+<str>Steal a cake from the Ardougne market stalls.;<str>Volez un gâteau sur les étals du marché d'Ardougne.
+<str>The next step in getting our business set up was to get a;<str>L'étape suivante pour lancer notre affaire était d'obtenir un
+<str>Travel to McGrubor's Wood by Fairy Ring.;<str>Rendez-vous à McGrubor's Wood par Fairy Ring.
+<str>a sample of the milk we will be selling. It wasn't the most;<str>un échantillon du lait que nous allons vendre. Ce n'était pas la plus
+<str>around Farmer Fred's farm in Lumbridge.;<str>autour de la ferme de Farmer Fred à Lumbridge.
+<str>been useful to his budding milk business.;<str>été utile à son commerce laitier naissant.
+<str>family first.;<str>la famille d'abord.
+<str>from his supplier. When he did, I followed him. Eventually, he;<str>de chez son fournisseur. Lorsqu'il l'a fait, je l'ai suivi. Finalement, il
+<str>permit for Cassius' future milk empire, but unfortunately the;<str>permis pour le futur empire laitier de Cassius, mais malheureusement le
+<str>raise their animals following a set of principles that Seth;<str>élevaient leurs animaux selon un ensemble de principes que Seth
+<str>seemed displeased.;<str>semblait mécontent.
+<str>sense of the quality of the milk. It wasn't pleasant, but;<str>une idée de la qualité du lait. Ce n'était pas agréable, mais
+@qj_highlight@@qj_normal@house.;@qj_highlight@@qj_normal@maison.
+@qj_highlight@@qj_normal@one near the @qj_highlight@General Store@qj_normal@.;@qj_highlight@@qj_normal@celui près du @qj_highlight@General Store@qj_normal@.
+@qj_highlight@@qj_normal@set up by some @qj_highlight@Humans@qj_normal@. We decided to work together to bring;@qj_highlight@@qj_normal@fondée par des @qj_highlight@Humans@qj_normal@. Nous avons décidé de travailler ensemble pour
+@qj_highlight@@qj_normal@that the @qj_highlight@Goblins@qj_normal@ weren't responsible, and had instead been;@qj_highlight@@qj_normal@que les @qj_highlight@Goblins@qj_normal@ n'étaient pas responsables, et avaient plutôt été
+@qj_highlight@@qj_normal@them to justice. According to @qj_highlight@Mudfoot@qj_normal@, we can find the first;@qj_highlight@@qj_normal@les traduire en justice. Selon @qj_highlight@Mudfoot@qj_normal@, nous pouvons trouver le premier
+@qj_normal@@qj_highlight@@qj_highlight@Lumbridge@qj_normal@, and encountered one named @qj_highlight@Mudfoot@qj_normal@. He revealed;@qj_normal@@qj_highlight@@qj_highlight@Lumbridge@qj_normal@, et en avons rencontré un nommé @qj_highlight@Mudfoot@qj_normal@. Il a révélé
+@qj_normal@I have collected all the missing beads and need to return them;@qj_normal@J'ai récupéré toutes les perles manquantes et dois les rapporter
+@qj_normal@I should investigate what's behind the @qj_highlight@trap door@qj_normal@ in Glough's;@qj_normal@Je devrais enquêter sur ce qui se trouve derrière la @qj_highlight@trappe@qj_normal@ chez Glough
+@qj_normal@I went to investigate the @qj_highlight@Goblins@qj_normal@ east of the @qj_highlight@River Lum@qj_normal@ in;@qj_normal@Je suis allé enquêter sur les @qj_highlight@Goblins@qj_normal@ à l'est de la @qj_highlight@River Lum@qj_normal@, en
+I can start this quest by finding a <col=800000>Lost Snail<col=000080> in the <col=800000>Haunted Woods<col=000080>.;Je peux commencer cette quête en trouvant un <col=800000>Lost Snail<col=000080> dans les <col=800000>Haunted Woods<col=000080>.
+I can start this quest by talking to <col=800000>Farmer Bea<col=000080> south west of the <col=800000>Digsite<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Farmer Bea<col=000080> au sud-ouest du <col=800000>Digsite<col=000080>.
+Type: <col=ffffff>Speed</col> <col=dfdfdf>(+4 points)</col>;Type : <col=ffffff>Speed</col> <col=dfdfdf>(+4 points)</col>
+<col=000000>Catherby shore.;<col=000000>le rivage de Catherby.
+<col=000000>Create a Super Antipoison potion from scratch in the;<col=000000>Créez une Super Antipoison potion de zéro dans le
+<col=000000>Cross the Coal truck log shortcut.;<col=000000>Empruntez le raccourci des rondins du Coal truck.
+<col=000000>Enter the Ranging guild.;<col=000000>Entrez dans la Ranging Guild.
+<col=000000>Fish and Cook 5 Sharks in Catherby using the Cooking;<col=000000>Pêchez et faites cuire 5 Sharks à Catherby en utilisant le
+<col=000000>Get a pet fish from Harry in Catherby.;<col=000000>Obtenez un poisson de compagnie auprès de Harry à Catherby.
+<col=000000>Great Kourend.</col><col=ffffff>(<col=000080><str>The Depths of Despair</str>, <col=000080><str>The Queen of Thieves</str>,;<col=000000>Great Kourend.</col><col=ffffff>(<col=000080><str>The Depths of Despair</str>, <col=000080><str>The Queen of Thieves</str>,
+<col=000000>Have Galahad make you a cup of tea.;<col=000000>Faites-vous préparer une tasse de thé par Galahad.
+<col=000000>Have the Seers' estate agent decorate your house with;<col=000000>Faites décorer votre maison par l'agent immobilier des Seers avec
+<col=000000>If I ever lose my Karamja gloves I can speak to<br>Pirate;<col=000000>Si je perds un jour mes Karamja gloves, je peux parler à<br>Pirate
+<col=000000>If I ever lose my Karamja gloves I can speak to<br>the Pirate;<col=000000>Si je perds un jour mes Karamja gloves, je peux parler<br>au Pirate
+<col=000000>If I ever lose my Rada's blessing, I can speak to Elise;<col=000000>Si je perds un jour ma Rada's blessing, je peux parler à Elise
+<col=000000>If I ever lose my Rada's blessing, I can speak to<br>Elise;<col=000000>Si je perds un jour ma Rada's blessing, je peux parler à<br>Elise
+<col=000000>If I ever lose my Rada's blessing, I can<br>speak to Elise;<col=000000>Si je perds un jour ma Rada's blessing, je peux<br>parler à Elise
+<col=000000>If I ever lose my Rada's blessing, I can<br>speak to<br>Elise;<col=000000>Si je perds un jour ma Rada's blessing, je peux<br>parler à<br>Elise
+<col=000000>Jackie the Fruit in Brimhaven.;<col=000000>Jackie the Fruit à Brimhaven.
+<col=000000>Kill a Mithril Dragon.;<col=000000>Tuez un Mithril Dragon.
+<col=000000>Mine some coal near the coal trucks.;<col=000000>Minez du charbon près des camions de charbon.
+<col=000000>Pick some Dwarf weed from the herb patch at Catherby.;<col=000000>Cueillez de la Dwarf weed sur la parcelle d'herbes de Catherby.
+<col=000000>Pick some Limpwurt root from the farming patch in;<col=000000>Cueillez de la Limpwurt root sur la parcelle agricole de
+<col=000000>Plant some Jute seeds in the patch north of McGrubor's;<col=000000>Plantez des Jute seeds dans la parcelle au nord de McGrubor's
+<col=000000>Play the Organ in Seers' Church.;<col=000000>Jouez de l'orgue dans l'église des Seers.
+<col=000000>Purchase and equip a granite body from Barbarian;<col=000000>Achetez et équipez un granite body auprès de Barbarian
+<col=000000>Read the Blackboard at Barbarian Assault after reaching;<col=000000>Lisez le tableau noir à Barbarian Assault après avoir atteint
+<col=000000>Speak to Sherlock.;<col=000000>Parlez à Sherlock.
+<col=000000>Steal from the chest in Hemenster.;<col=000000>Volez dans le coffre à Hemenster.
+<col=000000>String a Maple shortbow in Seers' Village bank.;<col=000000>Encorbez un Maple shortbow à la banque de Seers' Village.
+<col=000000>Teleport to Catherby.;<col=000000>Téléportez-vous à Catherby.
+<col=000000>Travel to McGrubor's Wood by Fairy Ring.;<col=000000>Rendez-vous à McGrubor's Wood par Fairy Ring.
+<col=000000>Use the grapple shortcut to get from the water obelisk to;<col=000000>Utilisez le raccourci du grappin pour aller de l'obélisque d'eau à
+<col=000000>at the Flying Horse Inn in Ardougne.;<col=000000>à la Flying Horse Inn d'Ardougne.
+<col=000000>level 5 in every role.;<col=000000>niveau 5 dans chaque rôle.
+<col=000080>I got back the <col=800000>Fairy Queens' Enchanted Secateurs<col=000080> and now;<col=000080>J'ai récupéré les <col=800000>Fairy Queens' Enchanted Secateurs<col=000080> et maintenant
+<col=000080>I should see what else I can find with the help of the key.;<col=000080>Je devrais voir ce que je peux trouver d'autre avec l'aide de la clé.
+<col=000080>I still need to speak to the following <col=800000>Myreque<col=000080> members:;<col=000080>Je dois encore parler aux membres <col=800000>Myreque<col=000080> suivants :
+<col=000080>a disturbing truth, that the <col=800000>Plague<col=000080> of <col=800000>West Ardougne<col=000080> is a lie. I;<col=000080>une vérité troublante, que la <col=800000>Plague<col=000080> de <col=800000>West Ardougne<col=000080> est un mensonge. Je
+<col=000080>be able to get some advice from <col=800000>Sergeant Hudson<col=000080> or one of;<col=000080>pourrai peut-être obtenir des conseils auprès de <col=800000>Sergeant Hudson<col=000080> ou de l'un de
+<col=000080>from <col=800000>Sergeant Hudson<col=000080> or one of his <col=800000>Corporals<col=000080>.;<col=000080>auprès de <col=800000>Sergeant Hudson<col=000080> ou de l'un de ses <col=800000>Corporals<col=000080>.
+<col=000080>help. I can now begin my investigation. If I need help, I might;<col=000080>aide. Je peux maintenant commencer mon enquête. Si j'ai besoin d'aide, je pourrais
+<col=000080>help. I started to investigate, but I suspect there's still more;<col=000080>aide. J'ai commencé à enquêter, mais je soupçonne qu'il y a encore plus
+<col=000080>her father had been murdered and I offered to investigate. I;<col=000080>son père avait été assassiné et j'ai proposé d'enquêter. Je
+<col=000080>his <col=800000>Corporals<col=000080>.;<col=000080>ses <col=800000>Corporals<col=000080>.
+<col=000080>need to take them back to the <col=800000>Fairy Godfather<col=000080>.;<col=000080>dois les rapporter au <col=800000>Fairy Godfather<col=000080>.
+<col=000080>should return to <col=800000>Elena<col=000080> and tell her.;<col=000080>devrais retourner voir <col=800000>Elena<col=000080> et lui dire.
+<col=000080>to uncover. If I need help, I might be able to get some advice;<col=000080>à découvrir. Si j'ai besoin d'aide, je pourrais obtenir quelques conseils
+<str><col=ffffff>(<col=000080><str>Started Fairytale II - Cure a Queen</str><col=ffffff>);<str><col=ffffff>(<col=000080><str>Commencé Fairytale II - Cure a Queen</str><col=ffffff>)
+<str>Ardougne before. However, I spoke to Jerico, an old friend of;<str>Ardougne auparavant. Cependant, j'ai parlé à Jerico, un vieil ami de
+<str>Ardougne. I found Elena's Distillator inside and returned it to;<str>Ardougne. J'ai trouvé le Distillator d'Elena à l'intérieur et l'ai rendu à
+<str>Daconia rocks and the Grand Tree is safe. I can now use the;<str>roches Daconia et le Grand Tree est en sécurité. Je peux maintenant utiliser le
+<str>Elena ran some tests on a Plague Sample using her Distillator.;<str>Elena a fait quelques tests sur un Plague Sample avec son Distillator.
+<str>Elena's father, about finding another way into the city.;<str>le père d'Elena, pour trouver un autre moyen d'entrer dans la ville.
+<str>Goblin Mail to try out.;<str>Goblin Mail pour les essayer.
+<str>However, she wasn't able to discover anything.;<str>Cependant, elle n'a rien pu découvrir.
+<str>I can now use Doric's Anvils whenever I want.;<str>Je peux maintenant utiliser les Doric's Anvils quand je veux.
+<str>I gave General Wartface and General Bentnoze some of their;<str>J'ai donné au General Wartface et au General Bentnoze quelques-uns de leurs
+<str>I gave some Blue Goblin Mail to General Wartface and General;<str>J'ai donné du Blue Goblin Mail au General Wartface et au General
+<str>I gave some Orange Goblin Mail to General Wartface and;<str>J'ai donné de l'Orange Goblin Mail au General Wartface et au
+<str>I have collected some Clay, Copper Ore, and Iron Ore.;<str>J'ai récupéré du Clay, du Copper Ore et du Iron Ore.
+<str>I have spoken to <col=800000>Doric.;<str>J'ai parlé à <col=800000>Doric.
+<str>I managed to defeat the Ancient Guardian. With Willow gone, I;<str>J'ai réussi à vaincre l'Ancient Guardian. Avec la disparition de Willow, je
+<str>I managed to get into the Mourner Headquarters in West;<str>J'ai réussi à entrer dans le Mourner Headquarters à West
+<str>I should talk to the King and tell him what happened.;<str>Je devrais parler au roi et lui raconter ce qui s'est passé.
+<str>I spoke to General Wartface and General Bentnoze in Goblin;<str>J'ai parlé au General Wartface et au General Bentnoze à Goblin
+<str>I spoke to an archaeologist called Willow near Ice Mountain.;<str>J'ai parlé à une archéologue nommée Willow près d'Ice Mountain.
+<str>I spoke with Burntof, Checkal and Marley. It took some;<str>J'ai parlé avec Burntof, Checkal et Marley. Il a fallu un peu
+<str>I used to kill the Tanglefoot.;<str>J'avais l'habitude de tuer le Tanglefoot.
+<str>Godfather told me that she was extremely sick.;<str>Godfather m'a dit qu'elle était extrêmement malade.
