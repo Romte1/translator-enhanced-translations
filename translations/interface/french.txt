@@ -270,7 +270,7 @@ Description: <col=ffffff>Kill an Aberrant Spectre.</col>;Description : <col=fff
 <str>The Quest Guide taught me about my quest list and quest;<str>The Quest Guide m'a parlé de ma liste de quêtes et de mes
 <str>journals. These are a useful tool for tracking my progress;<str>journaux de quête. Ce sont des outils utiles pour suivre ma progression
 <str>through quests in Gielinor.;<str>dans les quêtes de Gielinor.
-<str>I then met Dezzick, the Mining Instructor. He handed me a;<str>J'ai ensuite rencontré Dezzick, l'instructeur Mining. Il m'a donné une
+<str>I then met Dezzick, the Mining Instructor. He handed me a;<str>J'ai ensuite rencontré Dezzick, l'instructeur de Mining. Il m'a donné une
 <str>pickaxe and tasked me with mining some copper and tin ores;<str>pioche et m'a chargé d'extraire du cuivre et de l'étain
 <str>in order to smelt a bronze bar in the furnace, which I managed;<str>afin de fondre une bronze bar dans le fourneau, ce que j'ai réussi
 <str>to successfully complete!;<str>à le compléter avec succès !

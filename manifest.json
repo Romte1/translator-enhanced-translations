@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "version": "20261208122445",
+  "version": "20261208122533",
   "files": {
     "translations/dialogue/french.txt": "103b823f6ef19679e22576bb32af81ed0badbcaaf4acde13955497cf80b4a1eb",
     "translations/dialogue/spanish.txt": "c55956a9a8d655c77e193ed76614e70c5a5e71261ebc52a425f972ef4ecb612f",
     "translations/interface/dutch.txt": "616cebd5202b3f23b399168b6ff66102095b07d8e1b4b6b405dd0c6a485c5846",
     "translations/interface/finnish.txt": "5821cb4b2ce95f352ca609596b69d8e59d6481a2319233a79fecb110a9e6ff53",
-    "translations/interface/french.txt": "fde95323bd63293af15543f27b31036f4801b09081e7ea350d9ea2be3356cb05",
+    "translations/interface/french.txt": "a9bfcd433d7aaf225437e6fb817b8515c83e0bdfd34a0dffa646fbb2c7f41473",
     "translations/interface/german.txt": "da7f81371b5d9367fd983fec146cc809472fcfcd9e170ff46c2be1f728e9f071",
     "translations/interface/italian.txt": "315724b3a5b07f4ea6685d286c45bc79bb15e9bfca90844ee722aa3d00265efb",
     "translations/interface/portuguese.txt": "93f6675ae69babe49d03f2171a61317e06933543ed6b4daa6f04b5a102744cd6",
