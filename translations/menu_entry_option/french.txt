@@ -3686,3 +3686,63 @@ Contact <col=ff981f>Turael;Contacter <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Contacter <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Contacter <col=ff981f>Watson
 Plant-orb;Planter-orb
+Check availability;Vérifier la disponibilité
+Look up names;Rechercher des noms
+Statistics;Statistiques
+Change name: Kortti mies;Changer le nom : Kortti mies
+Troll Stronghold;Troll Stronghold
+Troll Stronghold entrance;Troll Stronghold entrance
+Troll Stronghold roof;Troll Stronghold roof
+Decant-coconut-milk;Decanter lait de coco
+Decant-potions;Decanter potions
+CLR;Effacer
+Concentrate-potion;Concentrate-potion
+Ice Rush;Ice Rush
+Beginner;Beginner
+Deposit mode;Mode dépôt
+Easy;Facile
+Elite;Élite
+Fix-exoskeleton;Réparer-exoskeleton
+Hard;Difficile
+Medium;Moyen
+Tiers;Niveaux
+Fulfil-order;Exécuter-commande
+Homogenise-potion;Homogénéiser-potion
+Iceberg;Iceberg
+Burgh de Rott;Burgh de Rott
+Ectofuntus Pit;Ectofuntus Pit
+Dungeon - Corridor;Donjon - Couloir
+Dungeon - Junction;Donjon - Jonction
+Mazchna;Mazchna
+Turael;Turael
+Lemantolly Undri;Lemantolly Undri
+Go-inside;Entrer
+Make <col=ff9040>Diamond necklace</col>;Fabriquer <col=ff9040>Diamond necklace</col>
+Switch <col=ff8040>376</col>;Changer <col=ff8040>376</col>
+Exit-through (Kourend);Sortir-par (Kourend)
+Discard-all;Jeter tout
+Adjust Pin A;Ajuster la goupille A
+Adjust Pin B;Ajuster la goupille B
+Adjust Pin C;Ajuster la goupille C
+Adjust Pin D;Ajuster la goupille D
+Adjust Pin E;Ajuster la goupille E
+Adjust Pin F;Ajuster la goupille F
+Charter-to The Pandemonium;Charter vers The Pandemonium
+Adopt;Adopter
+Color;Couleur
+Location Clue;Indice de localisation
+Yes.;Oui.
+View Farm run;Voir Farm run
+View Agility on the Wiki;Voir Agility sur le Wiki
+Prepare;Préparer
+Select <col=ff9040>Spice crunchies;Sélectionner <col=ff9040>Spice crunchies
+Select <col=ff9040>Toad crunchies;Sélectionner <col=ff9040>Toad crunchies
+Select <col=ff9040>Cheese & tomato Batta;Sélectionner <col=ff9040>Cheese & tomato Batta
+Select <col=ff9040>Choc chip crunchies;Sélectionner <col=ff9040>Choc chip crunchies
+Select <col=ff9040>Toad Batta;Sélectionner <col=ff9040>Toad Batta
+Select <col=ff9040>Vegetable Batta;Sélectionner <col=ff9040>Vegetable Batta
+Select <col=ff9040>Worm Batta;Sélectionner <col=ff9040>Worm Batta
+Select <col=ff9040>Worm crunchies;Sélectionner <col=ff9040>Worm crunchies
+Get job (easy);Obtenir un emploi (facile)
+Get job (hard);Obtenir un emploi (difficile)
+Select <col=ff9040>Chocolate bomb;Sélectionner <col=ff9040>Chocolate bomb

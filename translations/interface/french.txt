@@ -270,7 +270,7 @@ Description: <col=ffffff>Kill an Aberrant Spectre.</col>;Description : <col=fff
 <str>The Quest Guide taught me about my quest list and quest;<str>The Quest Guide m'a parlé de ma liste de quêtes et de mes
 <str>journals. These are a useful tool for tracking my progress;<str>journaux de quête. Ce sont des outils utiles pour suivre ma progression
 <str>through quests in Gielinor.;<str>dans les quêtes de Gielinor.
-<str>I then met Dezzick, the Mining Instructor. He handed me a;<str>J'ai ensuite rencontré Dezzick, l'instructeur de minage. Il m'a donné une
+<str>I then met Dezzick, the Mining Instructor. He handed me a;<str>J'ai ensuite rencontré Dezzick, l'instructeur Mining. Il m'a donné une
 <str>pickaxe and tasked me with mining some copper and tin ores;<str>pioche et m'a chargé d'extraire du cuivre et de l'étain
 <str>in order to smelt a bronze bar in the furnace, which I managed;<str>afin de fondre une bronze bar dans le fourneau, ce que j'ai réussi
 <str>to successfully complete!;<str>à le compléter avec succès !
@@ -564,3 +564,203 @@ Description: <col=ffffff>Kill a Wyrm.</col>;Description : <col=ffffff>Tuez un W
 <str>she needed me to fetch her some Sulphuric Acid to melt the;<str>elle avait besoin que je lui apporte du Sulphuric Acid pour faire fondre le
 Moons of Peril;Moons of Peril
 Description: <col=ffffff>Defeat 30 Moons of Peril bosses without leaving the dungeon.</col>;Description: <col=ffffff>Vaincre 30 boss de Moons of Peril sans quitter le donjon.</col>
+<str>the Plague of West Ardougne.;<str>the Plague of West Ardougne.
+Type: <col=ffffff>Stamina</col> <col=dfdfdf>(+3 points)</col>;Type : <col=ffffff>Stamina</col> <col=dfdfdf>(+3 points)</col>
+<col=000080>With the <col=800000>Mourners<col=000080> dealt with, the <col=800000>Ardougne Resistance<col=000080> is now;<col=000080>Avec les <col=800000>Mourners<col=000080> traités, l'<col=800000>Ardougne Resistance<col=000080> est maintenant
+<col=000080>control of <col=800000>Ardougne Castle<col=000080>.;<col=000080>contrôle du <col=800000>Ardougne Castle<col=000080>.
+<col=000080>ready to take the fight to <col=800000>King Lathas<col=000080>. I should help them take;<col=000080>prêt à mener le combat contre <col=800000>King Lathas<col=000080>. Je devrais les aider à prendre
+<str>I worked with Elena and Councillor Halgrive to recruit 80 people;<str>J'ai travaillé avec Elena et Councillor Halgrive pour recruter 80 personnes
+<str>Thanks to the new recruits, the Ardougne Resistance was able;<str>Grâce aux nouvelles recrues, l'Ardougne Resistance a pu
+<str>into the Ardougne Resistance.;<str>dans l'Ardougne Resistance.
+<str>to drive the Mourners out of West Ardougne.;<str>pour chasser les Mourners de West Ardougne.
+<col=000080><col=800000>Baxtorian Falls<col=000080> to see if <col=800000>Baxtorian<col=000080>, the former king of the;<col=000080><col=800000>Baxtorian Falls<col=000080> pour voir si <col=800000>Baxtorian<col=000080>, l'ancien roi du
+<col=000080>During that meeting, it was decided that we should investigate;<col=000080>Lors de cette réunion, il a été décidé que nous devrions enquêter
+<col=000080>Following the execution of <col=800000>King Lathas<col=000080>, <col=800000>Elena<col=000080> and I were;<col=000080>Après l'exécution de <col=800000>King Lathas<col=000080>, <col=800000>Elena<col=000080> et moi avons été
+<col=000080>asked to lead this investigation, as I have the most;<col=000080>invités à diriger cette enquête, car j'ai le plus
+<col=000080>elven goddess. I should discuss this with <col=800000>Arianwyn<col=000080> in <col=800000>Lletya<col=000080>.;<col=000080>déesse elfe. Je devrais en discuter avec <col=800000>Arianwyn<col=000080> à <col=800000>Lletya<col=000080>.
+<col=000080>elves, left anything behind that might tell us more about the;<col=000080>elfes, ont laissé quelque chose qui pourrait nous en dire plus sur le
+<col=000080>experience with <col=800000>Baxtorian Falls<col=000080>. <col=800000>Arianwyn<col=000080> intends to join me. I;<col=000080>expérience avec <col=800000>Baxtorian Falls<col=000080>. <col=800000>Arianwyn<col=000080> a l'intention de me rejoindre. Je
+<col=000080>kidnapped by <col=800000>Lord Iorwerth<col=000080>. However, before he could have us;<col=000080>enlevé par <col=800000>Lord Iorwerth<col=000080>. Cependant, avant qu'il ne nous
+<col=000080>killed, <col=800000>Arianwyn<col=000080> managed to free us. During our escape, <col=800000>Lord;<col=000080>tue, <col=800000>Arianwyn<col=000080> a réussi à nous libérer. Pendant notre fuite, <col=800000>Lord
+<col=000080>should meet him within <col=800000>Baxtorian Falls<col=000080>.;<col=000080>devrait le rencontrer dans <col=800000>Baxtorian Falls<col=000080>.
+<col=000080>us that they were trying to summon a fragment of <col=800000>Seren<col=000080>, the;<col=000080>nous ont dit qu'ils essayaient d'invoquer un fragment de <col=800000>Seren<col=000080>, le
+<str>Following the execution of King Lathas, Elena and I were;<str>Après l'exécution de King Lathas, Elena et moi étions
+<str>Iorwerth claimed that the Dark Lord was a lie. Instead, he told;<str>Iorwerth affirma que le Dark Lord était un mensonge. Au lieu de cela, il m'a dit
+<str>With his treason revealed, King Lathas was executed before;<str>Avec sa trahison révélée, King Lathas fut exécuté avant
+<str>With the Mourners dealt with, the Ardougne Resistance was;<str>Une fois les Mourners traités, l'Ardougne Resistance était
+<str>able to take control of Ardougne Castle and imprison King;<str>capable de prendre le contrôle de l'Ardougne Castle et d'emprisonner le King
+<str>elven goddess.;<str>déesse elfe.
+<str>kidnapped by Lord Iorwerth. However, before he could have us;<str>enlevés par le Lord Iorwerth. Cependant, avant qu'il ne nous
+<str>killed, Arianwyn managed to free us. During our escape, Lord;<str>tue, Arianwyn a réussi à nous libérer. Pendant notre évasion, le Lord
+<str>the people of East Ardougne and West Ardougne.;<str>le peuple d'East Ardougne et de West Ardougne.
+<str>us that they were trying to summon a fragment of Seren, the;<str>nous ont dit qu'ils essayaient d'invoquer un fragment de Seren, le
+<col=000080>I found the <col=800000>Seal of Seren<col=000080> broken by <col=800000>Lord Iorwerth<col=000080> within the;<col=000080>J'ai trouvé le <col=800000>Seal of Seren<col=000080> brisé par <col=800000>Lord Iorwerth<col=000080> dans le
+<col=000080>I still need to gain knowledge from the following:;<col=000080>Je dois encore acquérir des connaissances à partir de ce qui suit :
+<str>Amlodd and Lady Trahaearn, the elders of two elven clans.;<str>Amlodd et Lady Trahaearn, les aînés de deux clans elfiques.
+<str>Arianwyn called a meeting to discuss the recent events.;<str>Arianwyn a convoqué une réunion pour discuter des événements récents.
+<str>Back in Lletya, Baxtorian informed us that there might be a;<str>De retour à Lletya, Baxtorian nous a informés qu'il pourrait y avoir un
+<str>Baxtorian Falls to see if Baxtorian, the former king of the;<str>Baxtorian Falls pour voir si Baxtorian, l'ancien roi du
+<str>During that meeting, it was decided that we should investigate;<str>Lors de cette réunion, il a été décidé que nous devions enquêter
+<str>Fragment of Seren that Lord Iorwerth spoke of.;<str>Fragment of Seren dont Lord Iorwerth a parlé.
+<str>I successfully made the potion and used it to enter the Grand;<str>J'ai réussi à préparer la potion et l'ai utilisée pour entrer dans le Grand
+<str>I travelled to Baxtorian Falls with Arianwyn. We discovered;<str>Je suis allé à Baxtorian Falls avec Arianwyn. Nous avons découvert
+<str>Library of Prifddinas.;<str>Bibliothèque de Prifddinas.
+<str>Lord Iorwerth discovered there.;<str>Lord Iorwerth a découvert là-bas.
+<str>The Seal of Ithell;<str>Le Sceau d'Ithell
+<str>To enter Prifddinas, which has been reverted to a crystal;<str>Pour entrer dans Prifddinas, qui a été reconverti en cristal
+<str>While working on the potion, I managed to track down Lord;<str>En travaillant sur la potion, j'ai réussi à retrouver Lord
+<str>elves, left anything behind that might tell us more about the;<str>elfes, ont laissé quelque chose qui pourrait nous en dire plus sur le
+<str>himself, frozen in stone. We managed to free him from the;<str>lui-même, congelé dans la pierre. Nous avons réussi à le libérer du
+<str>seed, I was asked to prepare a potion that would allow;<str>graine, on m'a demandé de préparer une potion qui permettrait
+<str>someone to survive the journey into the seed.;<str>à quelqu'un de survivre au voyage dans la graine.
+<str>statue and Arianwyn took him back to Lletya.;<str>statue et Arianwyn l'ont ramené à Lletya.
+<str>that the statue of Baxtorian there was in fact Baxtorian;<str>que la statue de Baxtorian là-bas était en fait Baxtorian
+<str>way to enter the Grand Library of Prifddinas to find out what;<str>manière d'entrer dans la Grande Bibliothèque de Prifddinas pour découvrir ce
+<str>The Seal of Amlodd;<str>Le Sceau d'Amlodd
+<str>The Seal of Cadarn;<str>Le Sceau de Cadarn
+<str>The Seal of Crwys;<str>Le Sceau de Crwys
+Description: <col=ffffff>Defeat all the Moons in one run while only taking damage from regular attacks.</col>;Description: <col=ffffff>Vaincre toutes les Lunes en une seule run en ne subissant des dégâts que des attaques normales.</col>
+Description: <col=ffffff>Defeat the Eclipse moon by only attacking its clones.</col>;Description: <col=ffffff>Vaincre la Lune d'Éclipse en n'attaquant que ses clones.</col>
+Type: <col=ffffff>Perfection</col> <col=dfdfdf>(+3 points)</col>;Type: <col=ffffff>Perfection</col> <col=dfdfdf>(+3 points)</col>
+<str>The Seal of Meilyr;<str>Le Sceau de Meilyr
+Description: <col=ffffff>Defeat a Moon before they start their second special attack.</col>;Description: <col=ffffff>Vaincre une Lune avant qu'elle ne commence sa deuxième attaque spéciale.</col>
+Access to Fossil Island;Access to Fossil Island
+Puntos de misión totales: 63;Points de mission totaux : 63
+You have completed Bone Voyage!;Vous avez terminé Bone Voyage !
+<str>The Seal of Hefin;<str>Le Sceau de Hefin
+<str>The Seal of Trahaearn;<str>Le Sceau de Trahaearn
+2 Puntos de misión;2 Points de mission
+5,000 XP de Fletching;5 000 XP de Fletching
+5,000 XP de Runecraft;5 000 XP de Runecraft
+6,500 XP de Smithing;6 500 XP de Smithing
+Puntos de misión totales: 286;Points de mission totaux : 286
+You have completed Devious Minds!;Vous avez terminé Devious Minds !
+1,000 XP de Crafting;1 000 XP de Crafting
+<str><col=ffffff>(<col=000080><str>40 Mining</str>, <col=000080><str>Shilo Village or Jungle Potion</str><col=ffffff>);<str><col=ffffff>(<col=000080><str>40 Mining</str>, <col=000080><str>Shilo Village or Jungle Potion</str><col=ffffff>)
+I can start this quest by talking to <col=800000>Edmond<col=000080> at his home in northern <col=800000>East Ardougne<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Edmond<col=000080> chez lui dans le nord de <col=800000>East Ardougne<col=000080>.
+<col=000080>I should speak to <col=800000>Necrovarus<col=000080> in the <col=800000>Temple<col=000080>.;<col=000080>Je devrais parler à <col=800000>Necrovarus<col=000080> dans le <col=800000>Temple<col=000080>.
+<str>I have spoken with Velorina, who has told me the sad history;<str>J'ai parlé à Velorina, qui m'a raconté l'histoire triste
+<str>Stone of Jas.;<str>Pierre de Jas.
+<str>Thaerisk, as well as Akrisae of the Temple Knights.;<str>Thaerisk, ainsi que Akrisae des Chevaliers du Temple.
+<str>To find Lucien, Thaerisk suggested we capture one of his;<str>Pour trouver Lucien, Thaerisk a suggéré que nous capturions l'un de ses
+<str>White Knights' Castle in Falador. There we met up with;<str>Château des Chevaliers Blancs à Falador. Là, nous avons rejoint
+<str>With the Mercenaries dealt with, Idria and I journeyed to the;<str>Avec les Mercenaries réglés, Idria et moi avons voyagé vers le
+<str>and the Guardians of Armadyl, as he'd lost contact with them.;<str>et les Guardians of Armadyl, car il avait perdu le contact avec eux.
+<str>find and claim an artefact of unimaginable power called the;<str>trouver et revendiquer un artefact d'une puissance inimaginable appelé le
+<str>of the ghosts of Port Phasmatys. She has asked me to plead;<str>des fantômes de Port Phasmatys. Elle m'a demandé de plaider
+<str>teleport the Spy into a cell.;<str>téléporter le Spy dans une cellule.
+<str>them to Thaerisk in Taverley.;<str>les envoyer à Thaerisk à Taverley.
+<str>to me by Akrisae on one of them. He then used this Teleorb to;<str>à moi par Akrisae sur l'un d'eux. Il a ensuite utilisé ce Teleorb pour
+<str>who so wishes pass over into the next world.;<str>qui souhaite passer dans le monde suivant.
+<str>with Necrovarus in the Phasmatyan Temple to let any ghost;<str>avec Necrovarus dans le Phasmatyan Temple pour laisser tout fantôme
+<col=000080>I still need to recruit the following people:;<col=000080>Je dois encore recruter les personnes suivantes :
+<col=000080>To make some more <col=800000>Truth Serum<col=000080>, I prepared an <col=800000>Enriched;<col=000080>Pour fabriquer plus de <col=800000>Truth Serum<col=000080>, j'ai préparé un <col=800000>Enriched
+<col=000080>asked me to recruit four heroes to our cause. If needed, I;<col=000080>m'a demandé de recruter quatre héros pour notre cause. Si besoin, je
+<col=000080>on the roof of the <col=800000>White Knights' Castle<col=000080>. While it grows, <col=800000>Idria<col=000080>;<col=000080>sur le toit du <col=800000>White Knights' Castle<col=000080>. Pendant qu'il grandit, <col=800000>Idria<col=000080>
+<col=000080>should be able to contact all of them using <col=800000>Lunar Magics<col=000080>.;<col=000080>devrait pouvoir les contacter en utilisant <col=800000>Lunar Magics<col=000080>.
+<str>some Truth Serum. However, the Spy was able to destroy it.;<str>un peu de Truth Serum. Cependant, le Spy a pu le détruire.
+200 XP de Crafting;200 XP de Crafting
+5 Puntos de misión;5 points de mission
+Puntos de misión totales: 73;Points de mission totaux : 73
+You have completed Goblin Diplomacy!;Vous avez terminé Goblin Diplomacy !
+300 XP de Cooking;300 XP de Cooking
+An invitation to the most;Une invitation au plus
+Puntos de misión totales: 74;Points de mission totaux : 74
+Puntos de misión totales: 75;Points de mission totaux : 75
+You have assisted the Lumbridge Cook... again!;Vous avez aidé le Lumbridge Cook... encore !
+You have completed Cook's Assistant!;Vous avez terminé Cook's Assistant !
+amazing feast you will ever;un festin incroyable que vous vivrez jamais
+see!;voir !
+1,000 XP de Cooking;1 000 XP de Cooking
+1,000 XP de Farming;1 000 XP de Farming
+<col=000080>I have agreed to bring <col=800000>Ak-Haranu<col=000080> (a trader from the East) an;<col=000080>J'ai accepté d'apporter <col=800000>Ak-Haranu<col=000080> (un commerçant de l'Est) un
+<col=000080>I need to bring the <col=800000>old woman<col=000080> the following items:;<col=000080>Je dois apporter à la <col=800000>old woman<col=000080> les objets suivants :
+<col=000080>exchange.;<col=000080>échange.
+<col=000080>give me a <col=800000>translation manual<col=000080> for the Eastern language in;<col=000080>donnez-moi un <col=800000>translation manual<col=000080> pour la langue orientale en
+<col=000080>oak longbow, signed by <col=800000>Robin, Master Bowman<col=000080>. <col=800000>Ak-Haranu<col=000080> will;<col=000080>arc en chêne, signé par <col=800000>Robin, Master Bowman<col=000080>. <col=800000>Ak-Haranu<col=000080> va
+<str>I found the old woman, who told me of an enchantment she;<str>J'ai trouvé la vieille femme, qui m'a parlé d'un enchantement qu'elle
+<str>I pleaded with Necrovarus, to no avail.;<str>J'ai supplié Necrovarus, en vain.
+<str>The old woman gave me a toy boat to give to her son, if I came;<str>La vieille femme m'a donné un bateau jouet à offrir à son fils, si je suis venu
+<str>Velorina was crestfallen at Necrovarus' refusal to lift his;<str>Velorina était abattue par le refus de Necrovarus de lever son
+<str>across him. I found him and gave him the boat.;<str>au-dessus de lui. Je l'ai trouvé et lui ai donné le bateau.
+<str>ban, and she told me of a woman who fled Port Phasmatys;<str>ban, et elle m'a parlé d'une femme qui a fui Port Phasmatys
+<str>before the townsfolk died, and to seek her out, as she may;<str>avant que les villageois ne meurent, et pour la chercher, car elle peut
+<str>can perform on the Amulet of Ghostspeak, which will then let;<str>peut être utilisé sur l'Amulet of Ghostspeak, ce qui permettra
+<str>know of a way around Necrovarus' stubbornness.;<str>savoir comment contourner l'entêtement de Necrovarus.
+<str>me command Necrovarus to do my bidding.;<str>me commander Necrovarus d'exécuter mes ordres.
+Puntos de misión totales: 76;Points de mission totaux: 76
+You have freed the Goblin Generals!;Vous avez libéré les Goblin Generals!
+2,400 XP de Prayer;2,400 XP de Prayer
+Puntos de misión totales: 79;Points de mission totaux: 79
+You have completed Ghosts Ahoy!;Vous avez terminé Ghosts Ahoy!
+<col=000080>I need to collect '<col=800000>something of nature.<col=000080>';<col=000080>Je dois collecter '<col=800000>something of nature.<col=000080>'
+<str>After talking to Drezel in the temple of Saradomin I've agreed;<str>Après avoir parlé à Drezel dans le temple de Saradomin, j'ai accepté
+<str>Filliman gave me a 'bloom' spell to cast in the swamp.;<str>Filliman m'a donné un sort 'bloom' à lancer dans le marais.
+<str>Filliman is looking for his journal to help him plan what his;<str>Filliman cherche son journal pour l'aider à planifier ce que son
+<str>I managed to convince Filliman that he's a ghost. ;<str>J'ai réussi à convaincre Filliman qu'il est un fantôme.
+<str>I need to find 'something from nature', 'something of <str>faith';<str>Je dois trouver 'something from nature', 'something of <str>faith'
+<str>I've agreed to help Filliman become a nature spirit.;<str>J'ai accepté d'aider Filliman à devenir un esprit de la nature.
+<str>I've been blessed at the temple by Drezel.;<str>J'ai été béni au temple par Drezel.
+<str>I've communicated with Filliman using the amulet of;<str>J'ai communiqué avec Filliman en utilisant l'amulet de
+<str>I've found a spirit in the swamp which I think might be Filliman;<str>J'ai trouvé un esprit dans le marais qui, je pense, pourrait être Filliman
+<str>I've given Filliman his journal. I wonder what he plans to do;<str>J'ai donné le journal de Filliman. Je me demande ce qu'il prévoit de faire
+<str>With the bloom spell I can collect 'Something of nature.';<str>Avec le sort de floraison, je peux collecter 'Something of nature.'
+<str>and 'something of the spirit-to-become freely given'.;<str>et 'something of the spirit-to-become freely given'.
+<str>ghostspeak.;<str>ghostspeak.
+<str>next step is.;<str>la prochaine étape est.
+<str>now?;<str>maintenant ?
+<str>to look for a Druid called Filliman Tarlock.;<str>chercher un Druid appelé Filliman Tarlock.
+2,000 XP de Defence;2,000 XP de Defence
+2,000 XP de Hitpoints;2,000 XP de Hitpoints
+3,000 XP de Crafting;3,000 XP de Crafting
+4 Puntos de misión;4 points de mission
+500 monedas;500 pièces
+Puntos de misión totales: 65;Points de mission totaux : 65
+Puntos de misión totales: 83;Points de mission totaux : 83
+You have completed Ernest the Chicken!;Vous avez terminé Ernest the Chicken !
+You have completed Nature Spirit!;Vous avez terminé Nature Spirit !
+<col=000080>I should investigate the site of the attack to see if there are;<col=000080>Je devrais enquêter sur le site de l'attaque pour voir s'il y a
+<col=000080>I spoke to <col=800000>Sarah<col=000080> at the farm. She explained that she was;<col=000080>J'ai parlé à <col=800000>Sarah<col=000080> à la ferme. Elle a expliqué qu'elle était
+<col=000080>I will need to speak to other gardeners to get details.;<col=000080>Je devrai parler à d'autres jardiniers pour obtenir des détails.
+<col=000080>I've spoken to four gardeners who all have different ideas;<col=000080>J'ai parlé à quatre jardiniers qui ont tous des idées différentes
+<col=000080>It's a good job I remembered that, as I have lost the <col=800000>note.;<col=000080>Heureusement, je m'en suis souvenu, car j'ai perdu le <col=800000>note.
+<col=000080>about what the problem actually is. I should speak to some;<col=000080>à propos de ce qu'est réellement le problème. Je devrais parler à quelqu'un
+<col=000080>any clues as to its whereabouts.;<col=000080>des indices sur son emplacement.
+<col=000080>attacked by a charging <col=800000>Monster<col=000080> at the <col=800000>Crossroads<col=000080> north of;<col=000080>attaqué par un <col=800000>Monster<col=000080> en charge au <col=800000>Crossroads<col=000080> au nord de
+<col=000080>other gardeners to get more details.;<col=000080>d'autres jardiniers pour obtenir plus de détails.
+<str>I found a note on the notice board in Draynor Village. It was;<str>J'ai trouvé une note sur le tableau d'affichage à Draynor Village. C'était
+<str>I spoke to Martin the Master Gardner who told me the;<str>J'ai parlé à Martin le Master Gardener qui m'a dit le
+<str>Shield of Arrav<br><col=800000>Temple of Ikov<br><str>Below Ice Mountain<br><col=800000>Family Crest<br><col=800000>Garden of Tranquillity<br><col=800000>What Lies Below<br><str>Demon Slayer<br><str>Romeo & Juliet<br><col=800000>Nivel 55 Smithing<br><col=800000>Nivel 52 Hunter<br>;<str>Shield of Arrav<br><col=800000>Temple of Ikov<br><str>Below Ice Mountain<br><col=800000>Family Crest<br><col=800000>Garden of Tranquillity<br><col=800000>What Lies Below<br><str>Demon Slayer<br><str>Romeo & Juliet<br><col=800000>Nivel 55 Smithing<br><col=800000>Nivel 52 Hunter<br>
+<str>gardeners are suffering unseasonal bad harvests.;<str>les jardiniers subissent de mauvaises récoltes hors saison.
+<str>offering a reward for the slaying of a Monster that's been;<str>offrant une récompense pour l'élimination d'un Monster qui a été
+<str>troubling the area.;<str>perturbant la région.
+Description: <col=ffffff>Kill one Titan at a time, without attacking the other.</col>;Description: <col=ffffff>Tuez un Titan à la fois, sans attaquer l'autre.</col>
+Description: <col=ffffff>Kill the Crazy Archaeologist with only magical attacks.</col>;Description: <col=ffffff>Tuez le Crazy Archaeologist uniquement avec des attaques magiques.</col>
+Description: <col=ffffff>Kill the Crazy Archaeologist without anyone being hit by his "Rain of Knowledge" attack.</col>;Description: <col=ffffff>Tuez le Crazy Archaeologist sans que personne ne soit touché par son attaque "Rain of Knowledge".</col>
+Description: <col=ffffff>Kill the Deranged Archaeologist 10 times.</col>;Description: <col=ffffff>Tuez le Deranged Archaeologist 10 fois.</col>
+Description: <col=ffffff>Kill the Deranged Archaeologist 25 times.</col>;Description: <col=ffffff>Tuez le Deranged Archaeologist 25 fois.</col>
+Description: <col=ffffff>Kill the Deranged Archaeologist without anyone being hit by his "Learn to Read" attack.</col>;Description: <col=ffffff>Tuez le Deranged Archaeologist sans que personne ne soit touché par son attaque "Learn to Read".</col>
+Description: <col=ffffff>Kill the Giant Mole without her damaging anyone.</col>;Description: <col=ffffff>Tuez le Giant Mole sans qu'elle ne blesse personne.</col>
+Description: <col=ffffff>Kill the Giant mole 25 times.</col>;Description: <col=ffffff>Tuez le Giant mole 25 fois.</col>
+Description: <col=ffffff>Kill the King Black Dragon 10 times.</col>;Description: <col=ffffff>Tuez le King Black Dragon 10 fois.</col>
+Description: <col=ffffff>Kill the King Black Dragon with a stab weapon.</col>;Description: <col=ffffff>Tuez le King Black Dragon avec une arme d'estoc.</col>
+Description: <col=ffffff>Kill the King Black Dragon with an antifire potion active and an antidragon shield equipped.</col>;Description: <col=ffffff>Tuez le King Black Dragon avec une potion antifire active et un bouclier antidragon équipé.</col>
+Description: <col=ffffff>Kill the Royal Titans while having them kill a total of 10 elementals.</col>;Description: <col=ffffff>Tuez les Royal Titans tout en les faisant tuer un total de 10 élémentaux.</col>
+Description: <col=ffffff>Kill the Royal Titans without attacking any elementals.</col>;Description: <col=ffffff>Tuez les Royal Titans sans attaquer aucun élémental.</col>
+Description: <col=ffffff>Kill the Shellbane Gryphon 25 times.</col>;Description: <col=ffffff>Tuez le Shellbane Gryphon 25 fois.</col>
+Description: <col=ffffff>Open Obor's chest once.</col>;Description: <col=ffffff>Ouvrez le coffre d'Obor une fois.</col>
+Description: <col=ffffff>Repair a brazier which has been destroyed by the Wintertodt.</col>;Description: <col=ffffff>Réparez un brasier qui a été détruit par le Wintertodt.</col>
+Description: <col=ffffff>Repair either a mast or a totem pole.</col>;Description: <col=ffffff>Réparez soit un mât soit un totem.</col>
+Description: <col=ffffff>Subdue Tempoross 5 times.</col>;Description: <col=ffffff>Soumettez Tempoross 5 fois.</col>
+Description: <col=ffffff>Subdue the Wintertodt 10 times.</col>;Description: <col=ffffff>Soumettez le Wintertodt 10 fois.</col>
+Description: <col=ffffff>Subdue the Wintertodt 5 times.</col>;Description: <col=ffffff>Soumettez le Wintertodt 5 fois.</col>
+Description: <col=ffffff>Subdue the Wintertodt with four pieces of warm equipment equipped.</col>;Description: <col=ffffff>Soumettez le Wintertodt avec quatre pièces d'équipement chaud équipées.</col>
+Description: <col=ffffff>Subdue the Wintertodt without allowing all 4 braziers to be broken at the same time.</col>;Description: <col=ffffff>Soumettez le Wintertodt sans laisser les 4 braseros être brisés en même temps.</col>
+I can start this quest by talking to <col=800000>Elias White<col=000080> in the <col=800000>Jolly Boar Inn<col=000080> north east of <col=800000>Varrock<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Elias White<col=000080> dans le <col=800000>Jolly Boar Inn<col=000080> au nord-est de <col=800000>Varrock<col=000080>.
+I can start this quest by talking to <col=800000>Elias White<col=000080> in the <col=800000>Uzer Oasis<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Elias White<col=000080> dans le <col=800000>Uzer Oasis<col=000080>.
+I can start this quest by talking to <col=800000>Lord Kandur Hosidius<col=000080> at his home in <col=800000>Hosidius<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Lord Kandur Hosidius<col=000080> chez lui à <col=800000>Hosidius<col=000080>.
+I can start this quest by talking to <col=800000>Veliaf Hurtz<col=000080> in the <col=800000>Myreque Hideout<col=000080> beneath <col=800000>Burgh de Rott<col=000080>.;Je peux commencer cette quête en parlant à <col=800000>Veliaf Hurtz<col=000080> dans le <col=800000>Myreque Hideout<col=000080> sous <col=800000>Burgh de Rott<col=000080>.
+<col=000080>Within the <col=800000>Mausoleum<col=000080> we found the coffin of <col=800000>Larina Hallow<col=000080>,;<col=000080>Dans le <col=800000>Mausoleum<col=000080> nous avons trouvé le cercueil de <col=800000>Larina Hallow<col=000080>,
+<col=000080>on the coffin revealed something else - that <col=800000>Larina Hallow<col=000080>;<col=000080>sur le cercueil a révélé autre chose - que <col=800000>Larina Hallow<col=000080>
+<col=000080>these discoveries, <col=800000>Safalaan<col=000080> agreed to work with <col=800000>Vanescula<col=000080>;<col=000080>ces découvertes, <col=800000>Safalaan<col=000080> a accepté de travailler avec <col=800000>Vanescula<col=000080>
+<str>Crombwick Manor, he overheard another conversation;<str>Crombwick Manor, il a entendu une autre conversation
