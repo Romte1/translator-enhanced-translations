@@ -1312,3 +1312,29 @@ mystical prison.;prison mystique.
 runestones need to be channeled into the rune essence.;les pierres runiques doivent être canalisées dans la rune essence.
 the element of mind.;l'élément de l'esprit.
 water and mind should be placed into the door of the;l'eau et l'esprit doivent être placés dans la porte de la
+You're a wizard;Vous êtes un wizard
+A Frozen Foe from the Past;Un ennemi gelé du passé
+Back to Our Roots;Retour à nos racines
+Brutal, Big, Black and Firey;Brutal, Grand, Noir et Enflammé
+I should see a doctor;Je devrais voir un médecin
+It Wasn't a Fluke;Ce n'était pas un hasard
+It takes too long;Ça prend trop de temps
+Mage of the Swamp;Mage du marais
+Master of Broad Weaponry;Maître des armes larges
+Maybe I'm the boss.;Peut-être que je suis le boss.
+Monster: <col=ffffff>Fragment of Seren</col>;Monstre : <col=ffffff>Fragment of Seren</col>
+Monster: <col=ffffff>Moons of Peril</col>;Monstre : <col=ffffff>Moons of Peril</col>
+Monster: <col=ffffff>Theatre of Blood: Entry Mode</col>;Monstre : <col=ffffff>Theatre of Blood: Entry Mode</col>
+Monster: <col=ffffff>Tombs of Amascut: Entry Mode</col>;Monstre : <col=ffffff>Tombs of Amascut: Entry Mode</col>
+Mopping up;Nettoyer
+No Time for a Drink;Pas le temps pour un verre
+Pack Like a Yak;Emballez comme un yak
+Perfection of Apmeken;Perfection d'Apmeken
+Perfection of Crondis;Perfection de Crondis
+Perfection of Het;Perfection de Het
+Perfection of Scabaras;Perfection de Scabaras
+Playing with Jads;Jouer avec les Jads
+Pray for Success;Priez pour le succès
+Protection from Moss;Protection contre la mousse
+Sit Back and Relax;Asseyez-vous et détendez-vous
+Slow Dancing in the Sand;Danse lente dans le sable
