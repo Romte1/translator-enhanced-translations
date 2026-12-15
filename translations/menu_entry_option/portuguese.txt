@@ -3686,3 +3686,34 @@ Contact <col=ff981f>Turael;Contactar <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Contactar <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Contactar <col=ff981f>Watson
 Plant-orb;Plantar-orb
+Agrupamiento;Agrupar
+Borrar;Apagar
+Mensaje;Mensagem
+Adentro;Entrar
+Afuera;Sair
+Cantidad predeterminada: 300;Quantidade padrão: 300
+Cantidad predeterminada: Todos;Quantidade padrão: Todos
+Depostiar;Depositar
+Introduce la cantidad;Insira a quantidade
+Romper;Quebrar
+Seleccionar;Selecionar
+Tareas;Tarefas
+Todo;Tudo
+Contenedores vacios;Contentores vazios
+Leer;Ler
+Trepar;Escalar
+Limpio;Limpar
+Statistics;Estatísticas
+Check availability;Verificar disponibilidade
+Look up names;Procurar nomes
+Kävele täällä;Andar aqui
+Käyttää;Usar
+Ota;Pegar
+Pudota;Largar
+Change name: Kortti mies;Alterar nome: Kortti mies
+CLR;Limpar
+Salida;Sair
+Introduce el precio;Inserir preço
+Avaa Activity Adviser;Abrir Activity Adviser
+Hyökkäys;Atacar
+Peruuttaa;Cancelar
