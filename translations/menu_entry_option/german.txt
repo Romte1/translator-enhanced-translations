@@ -3686,3 +3686,41 @@ Contact <col=ff981f>Turael;Kontaktieren <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Kontaktieren <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Kontaktieren <col=ff981f>Watson
 Plant-orb;Pflanzen-orb
+Agrupamiento;Gruppieren
+Borrar;Löschen
+Mensaje;Nachricht
+canal de chat;Chatkanal
+Adentro;Hinein
+Afuera;Hinaus
+Cantidad predeterminada: 300;Standardmenge: 300
+Cantidad predeterminada: Todos;Standardmenge: Alle
+Cruz;Kreuz
+Depostiar;Einzahlen
+Introduce la cantidad;Menge eingeben
+Permitir;Erlauben
+Romper;Zerstören
+Seleccionar;Auswählen
+Tareas;Aufgaben
+Todo;Alles
+tender a;Anbieten
+Contenedores vacios;Leere Behälter
+Trepar;Klettern
+Limpio;Reinigen
+Statistics;Statistiken
+Check availability;Verfügbarkeit prüfen
+Look up names;Namen nachschlagen
+Kävele täällä;Gehe hierher
+Käyttää;Benutzen
+Ota;Nehmen
+Pudota;Ablegen
+Change name: Kortti mies;Name ändern: Kortti mies
+Troll Stronghold entrance;Troll Stronghold Eingang
+Troll Stronghold roof;Troll Stronghouse Dach
+Decant-coconut-milk;Abfüllen-Kokosmilch
+Decant-potions;Tränke abfüllen
+Salida;Verlassen
+Introduce el precio;Preis eingeben
+Avaa Activity Adviser;Activity Adviser öffnen
+Hyökkäys;Angreifen
+Peruuttaa;Abbrechen
+Tutki;Untersuchen
