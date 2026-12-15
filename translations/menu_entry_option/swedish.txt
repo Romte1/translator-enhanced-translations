@@ -3685,3 +3685,40 @@ Contact <col=ff981f>Turael;Kontakta <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Kontakta <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Kontakta <col=ff981f>Watson
 Plant-orb;Plantera-orb
+Agrupamiento;Gruppering
+Borrar;Radera
+Mensaje;Meddelande
+canal de chat;chattkanal
+Adentro;Gå in
+Afuera;Gå ut
+Cantidad predeterminada: 300;Standardmängd: 300
+Cantidad predeterminada: Todos;Standardmängd: Alla
+Cruz;Korsa
+Depostiar;Sätta in
+Introduce la cantidad;Ange mängden
+Permitir;Tillåta
+Romper;Bryta
+Seleccionar;Välja
+Tareas;Uppgifter
+Todo;Alla
+tender a;tendera till
+Contenedores vacios;Tomma behållare
+Leer;Läsa
+Trepar;klättra
+Limpio;rengöra
+Statistics;Statistik
+Check availability;Kontrollera tillgänglighet
+Look up names;Sök namn
+Kävele täällä;Vandra här
+Käyttää;Använda
+Ota;Ta
+Pudota;Släppa
+Change name: Kortti mies;Byt namn: Kortti mies
+Troll Stronghold entrance;Troll Stronghold ingång
+Troll Stronghold roof;Troll Stronghold tak
+Decant-coconut-milk;Häll om-coconut-milk
+Decant-potions;Häll om-potions
+Salida;Avsluta
+Introduce el precio;Ange pris
+Avaa Activity Adviser;Öppna Activity Adviser
+Hyökkäys;Attackera
