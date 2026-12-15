@@ -3416,3 +3416,33 @@ Contact <col=ff981f>Watson;Contactar <col=ff981f>Watson
 Plant-orb;Plantar-orb
 View tab ;Ver pestaña
 View missing items ;Ver elementos faltantes
+Tener puesto;Vestir
+Cruz;Cruzar
+Depostiar;Depositar
+Contenedores vacios;Vaciar contenedores
+Limpio;Limpiar
+Statistics;Estadísticas
+Check availability;Comprobar disponibilidad
+Look up names;Buscar nombres
+Kävele täällä;Caminar aquí
+Käyttää;Usar
+Ota;Tomar
+Pudota;Soltar
+Change name: Kortti mies;Cambiar nombre: Kortti mies
+CLR;Borrar
+Troll Stronghold entrance;Entrada de Troll Stronghold
+Troll Stronghold roof;Techo de Troll Stronghold
+Decant-coconut-milk;Descorchar coconut-milk
+Decant-potions;Descorchar pociones
+Introduce el precio;Introducir el precio
+Avaa Activity Adviser;Abrir Activity Adviser
+Hyökkäys;Atacar
+Peruuttaa;Cancelar
+Tutki;Examinar
+Gran Intercambio;Grand Exchange
+Palanca;Jalar
+trabajar en;Trabajar en
+Transferencia;Transferir
+Vista;Ver
+Cargas;Cargar
+Deposit mode;Modo depósito
