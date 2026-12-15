@@ -1,0 +1,41 @@
+
+Ahahahaha! I, Count Check, have checked you! Enjoy your prize!;Ahahahaha! Ik, Count Check, heb je gecontroleerd! Geniet van je prijs!
+Outras instalações;Andere faciliteiten
+Olá, eu;Hallo, ik
+Recover your boat for 50,000 coins?;Herstel je boot voor 50,000 munten?
+Yes, escape to the Void Knights' Outpost;Ja, ontsnap naar de Void Knights' Outpost
+Yes, escape to the Void Knights' Outpost.;Ja, ontsnap naar de Void Knights' Outpost.
+Yes, pay 50,000 coins and don't ask again;Ja, betaal 50,000 munten en vraag niet opnieuw
+Yes, pay 50,000 coins and don't ask again.;Ja, betaal 50,000 munten en vraag niet opnieuw.
+Yes, pay 50,000 coins.;Ja, betaal 50,000 munten.
+Kovac give commission already. Go make me <col=ef1020>Heavy <col=ef1020>Flat</col> sword.;Kovac heeft al commissie gegeven. Ga voor mij <col=ef1020>Heavy <col=ef1020>Flat</col> sword maken.
+Do you wish to disembark at the Void Knights' Outpost;Wil je aanmeren bij de Void Knights' Outpost
+Do you wish to disembark at the Void Knights' Outpost?;Wil je aanmeren bij de Void Knights' Outpost?
+Thank you for telling me the truth [PLAYER_NAME]. I just wish you had told me sooner.;Bedankt dat je me de waarheid vertelde [PLAYER_NAME]. Ik wou dat je het me eerder had verteld.
+Yes, disembark at the Void Knights' Outpost;Ja, aanmeren bij de Void Knights' Outpost
+Yes, disembark at the Void Knights' Outpost.;Ja, aanmeren bij de Void Knights' Outpost.
+You're still hunting hellhounds, you have 81 to go.;Je bent nog steeds hellhounds aan het jagen, je hebt er nog 81 te gaan.
+I don't offer this service for free or at a discount. You'll need at least 200 coins.;Ik bied deze dienst niet gratis of met korting aan. Je hebt minstens 200 munten nodig.
+Ah [PLAYER_NAME], there you are. It's good to see you well.;Ah [PLAYER_NAME], daar ben je. Het is goed je gezond te zien.
+Let go of your pride, Ysgawyn. [PLAYER_NAME] has proven her worth to us.;Laat je trots los, Ysgawyn. [PLAYER_NAME] heeft haar waarde voor ons bewezen.
+Let's not ignore the obvious, Arianwyn. Our supposed ally, [PLAYER_NAME], helped lead the uprising. Her actions may well have endangered us all.;Laten we het voor de hand liggende niet negeren, Arianwyn. Onze veronderstelde bondgenoot, [PLAYER_NAME], hielp de opstand te leiden. Haar acties hebben ons allen mogelijk in gevaar gebracht.
+Thanks Arianwyn. And thank you for saving us back there, I don't know what we'd have done if you hadn't shown up.;Bedankt Arianwyn. En dank je voor het redden van ons daar, ik weet niet wat we zouden hebben gedaan als je niet was verschenen.
+Hello there, adventurer! Is there anything I can help you with?;Hallo daar, avonturier! Is er iets waar ik je mee kan helpen?
+If it's any consolation, [PLAYER_NAME] moved her remains here, to be closer to you.;Als het enige troost biedt, heeft [PLAYER_NAME] haar resten hierheen verplaatst, om dichter bij je te zijn.
+Very well, I will teleport us back to Lletya. You'll have to make your own way back I'm afraid, [PLAYER_NAME].;Heel goed, ik zal ons terug teleporteren naar Lletya. Je zult helaas zelf je weg terug moeten vinden, [PLAYER_NAME].
+I propose we send [PLAYER_NAME] in. They have proven to us time and time again that they have the skill needed for a challenge like this.;Ik stel voor dat we [PLAYER_NAME] sturen. Ze hebben ons keer op keer bewezen dat ze de vaardigheid hebben die nodig is voor een uitdaging als deze.
+Right, [PLAYER_NAME], talk to Lord Amlodd when you are ready. Good luck.;Goed, [PLAYER_NAME], praat met Lord Amlodd wanneer je klaar bent. Veel succes.
+Hey, you did good wiv da stabbie chucker, der's a flappy hat for ya.;Hé, je deed het goed met die stabbie chucker, hier is een flapperige hoed voor je.
+I've completed all of the hard tasks in my Western achievement diary!;Ik heb alle moeilijke taken in mijn Westelijke prestatie-dagboek voltooid!
+I've upgraded your Western banner for you. Ilfeen of the Elves can now enchant your crystal seed into a Halberd, a locked door under Ape Atoll has been unlocked, The Void Knights can now upgrade your;Ik heb je Westelijke banier voor je geüpgraded. Ilfeen of the Elves kan nu je kristallen zaad in een Halberd betoveren, een vergrendelde deur onder Ape Atoll is ontgrendeld, de Void Knights kunnen nu je
+Void armour, the Hunter master in the Feldip hills will allow you to hunt in his private hunting ground, teleport crystals can now hold 5 charges, Rantz will provide you with 100 ogre arrows every day and the banner will;Void armour, de Hunter master in de Feldip hills staat je toe om te jagen op zijn privé jachtterrein, teleport crystals kunnen nu 5 ladingen bevatten, Rantz zal je elke dag 100 ogre arrows geven en de banier zal
+teleport you to Piscatoris once per day.;je eenmaal per dag naar Piscatoris teleporteren.
+Anyway, after that I stepped down from the Order of Wizards. I now spend my days offering guidance to those who come through Lumbridge.;Hoe dan ook, daarna trad ik terug uit de Order of Wizards. Ik breng nu mijn dagen door met het bieden van begeleiding aan degenen die via Lumbridge komen.
+As I said, my research often kept me away from home. During one of my trips away, our house was robbed. My dear Thenia tried to stop them, but they took her life in return. The locket was taken in the robbery.;Zoals ik zei, hield mijn onderzoek me vaak weg van huis. Tijdens een van mijn reizen werd ons huis beroofd. Mijn lieve Thenya probeerde hen te stoppen, maar ze namen haar leven als vergelding. Het locket werd bij de overval meegenomen.
+Does the name 'Philly' mean anything to you by chance?;Betekent de naam 'Philly' je toevallig iets?
+Due to being apart, I would often send her gifts. This locket was one of them.;Omdat we gescheiden waren, stuurde ik haar vaak cadeaus. Dit locket was er een van.
+I appreciate your kind words, but this was a long time ago. The pain of losing a loved one never fades, but in time you come to live with it.;Ik waardeer je vriendelijke woorden, maar dit was lang geleden. De pijn van het verlies van een dierbare verdwijnt nooit, maar na verloop van tijd leer je ermee leven.
+I found it in a magical rift. Does it belong to you?;Ik vond het in een magische scheur. Behoort het jou?
+I see... I'm not sure I like where this story is going. How come I found the locket in a magic rift then?;Ik zie... Ik weet niet zeker of ik het verhaal leuk vind. Hoe kwam ik het locket dan in een magische scheur tegen?
+I'm still curious to know how it ended up in some rift. Do you have any theories?;Ik ben nog steeds benieuwd hoe het in een scheur terechtkwam. Heb je theorieën?
+In an ancient temple. Most things in the rift came from the Abyss.;In een oude tempel. De meeste dingen in de scheur kwamen uit de Abyss.
