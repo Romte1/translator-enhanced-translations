@@ -3683,3 +3683,37 @@ Contact <col=ff981f>Random;Contact opnemen met <col=ff981f>Random
 Contact <col=ff981f>Smoggy;Contact opnemen met <col=ff981f>Smoggy
 Contact <col=ff981f>Spria;Contact opnemen met <col=ff981f>Spria
 Plant-orb;Planten-orb
+Agrupamiento;Groeperen
+Borrar;Verwijderen
+Mensaje;Bericht
+canal de chat;Chatkanaal
+Adentro;Binnen
+Afuera;Buiten
+Cantidad predeterminada: 300;Standaardhoeveelheid: 300
+Cantidad predeterminada: Todos;Standaardhoeveelheid: Alles
+Cruz;Kruis
+Depostiar;Storten
+Introduce la cantidad;Voer hoeveelheid in
+Permitir;Toestaan
+Romper;Breken
+Seleccionar;Selecteren
+Tareas;Taken
+Todo;Alles
+tender a;Zorgen voor
+Contenedores vacios;Lege containers
+Trepar;Klimmen
+Limpio;Schoonmaken
+Statistics;Statistieken
+Check availability;Controleer beschikbaarheid
+Look up names;Zoek namen op
+Kävele täällä;Loop hier
+Käyttää;Gebruik
+Ota;Neem
+Pudota;Laat vallen
+Change name: Kortti mies;Verander naam: Kortti mies
+Salida;Verlaat
+Introduce el precio;Voer prijs in
+Avaa Activity Adviser;Open Activity Adviser
+Hyökkäys;Aanvallen
+Peruuttaa;Annuleren
+Tutki;Onderzoek
