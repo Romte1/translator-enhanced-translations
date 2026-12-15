@@ -3746,3 +3746,43 @@ Select <col=ff9040>Worm crunchies;Sélectionner <col=ff9040>Worm crunchies
 Get job (easy);Obtenir un emploi (facile)
 Get job (hard);Obtenir un emploi (difficile)
 Select <col=ff9040>Chocolate bomb;Sélectionner <col=ff9040>Chocolate bomb
+Agrupamiento;Regrouper
+Borrar;Supprimer
+Mensaje;Message
+canal de chat;Canal de discussion
+Adentro;Entrer
+Afuera;Sortir
+Cantidad predeterminada: 300;Quantité par défaut : 300
+Cantidad predeterminada: Todos;Quantité par défaut : Tous
+Cruz;Croix
+Depostiar;Déposer
+Introduce la cantidad;Entrez la quantité
+Permitir;Autoriser
+Romper;Casser
+Seleccionar;Sélectionner
+Tareas;Tâches
+Todo;Tout
+tender a;Tender à
+Contenedores vacios;Conteneurs vides
+Leer;Lire
+Trepar;Grimper
+Limpio;Nettoyer
+Kävele täällä;Marcher ici
+Käyttää;Utiliser
+Ota;Prendre
+Pudota;Déposer
+Salida;Sortir
+Introduce el precio;Entrer le prix
+Avaa Activity Adviser;Ouvrir Activity Adviser
+Hyökkäys;Attaquer
+Peruuttaa;Annuler
+Tutki;Examiner
+Gran Intercambio;Grand échange
+Palanca;Levier
+trabajar en;Travailler sur
+Clasificar;Classer
+Favorito;Mettre en favori
+Luchar;Combattre
+Refrescar;Rafraîchir
+Teletransportarse a <col=ff8040>Guerras de clanes</col>;Se téléporter à <col=ff8040>Guerras de clanes</col>
+Transferencia;Transférer

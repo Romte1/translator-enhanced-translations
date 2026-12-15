@@ -24666,3 +24666,42 @@ Have you experienced symptoms of plague in the last two weeks?;Avez-vous ressent
 Have you talked to Dad, he might have something for you to do.;Avez-vous parlé à papa ? Il a peut-être quelque chose à vous faire faire.
 He does look good at catching rats. But what about older cats?;Il a l'air doué pour attraper les rats. Mais qu'en est-il des chats plus âgés ?
 Heh, o' course not. I keep it down in the basement, that I do.;Hé, bien sûr que non. Je le garde au sous-sol, oui.
+Outras instalações;Autres installations
+Olá, eu;Bonjour, moi
+Na verdade;En fait
+Esses diabinhos agora se espalharam por todo o reino. Você poderia pegar minhas contas de volta para mim;Ces diablotins se sont maintenant répandus dans tout le royaume. Pourriez-vous récupérer mes comptes pour moi
+Por favor, senhor, você pode me ajudar;S'il vous plaît, monsieur, pouvez-vous m'aider
+Bem, em teoria, mas ele parece estar sempre ocupado;Eh bien, en théorie, mais il semble être toujours occupé
+Vou tentar lembrar disso;Je vais essayer de m'en souvenir
+Ah, bem;Ah, bien
+Che ci fai da queste parti?;Qu'est-ce que tu fais par ici ?
+You tell 'em.;Dis-leur.
+Bark bark bark!;Ouaf ouaf ouaf !
+Oh, not much at the moment. Cuz, ya know, business being so well and cushie.;Oh, pas grand-chose pour le moment. Parce que, vous savez, les affaires vont très bien et c'est confortable.
+So what do you have to sell?;Alors, qu'avez-vous à vendre ?
+That's the Ardougne way, my friend.;C'est la façon d'Ardougne, mon ami.
+Why, I'm Bob! Your friendly seller of smashin' goods!;Eh bien, je suis Bob ! Votre vendeur amical de marchandises géniales !
+You conveniently have a response for everything.;Vous avez toujours une réponse à tout, commodément.
+You don't really look like you're being so successful.;Vous ne semblez pas vraiment être si prospère.
+You plonka! It's all a show, innit! If I let people knows I'm in good business they'll want a share of the moolah!;Vous plonka ! C'est tout un spectacle, non ? Si je laisse les gens savoir que je suis dans les bonnes affaires, ils voudront une part du fric !
+Beh, magari un giorno sarò abbastanza importante da  sedermi al tavolo del Duca.;Eh bien, peut-être qu'un jour je serai assez important pour m'asseoir à la table du Duc.
+Hm? Oh, yes. If you don't want to charge your items yourself, you can have the bank attendant do it for you on withdrawal.;Hm ? Oh, oui. Si vous ne voulez pas charger vos objets vous-même, vous pouvez laisser le bank attendant le faire pour vous lors du retrait.
+How do they know how many charges to add?;Comment savent-ils combien de charges ajouter ?
+I heard Juliet had died. Terrible business. Her cousin and I are getting on well though. Here, take this as thanks for your help.;J'ai entendu que Juliet était morte. Affaire terrible. Son cousin et moi nous entendons bien cependant. Voici, prenez ceci comme remerciement pour votre aide.
+I heard you were already helping Captain Harlan. Are you sure you need another quest?;J'ai entendu que vous aidiez déjà le Captain Harlan. Êtes‑vous sûr d'avoir besoin d'une autre quête ?
+I want another quest.;Je veux une autre quête.
+I'm afraid I don't have one myself, and I'm not personally aware of anyone needing help either. Not to worry though. There'll be plenty of quests that need doing. You'll just need to find them yourself.;Je crains de n'en avoir aucune moi‑même, et je ne suis personnellement au courant d'aucune personne ayant besoin d'aide non plus. Pas d'inquiétude cependant. Il y aura plein de quêtes à faire. Vous devrez simplement les trouver vous‑même.
+I'm looking for a quest to go on.;Je cherche une quête à entreprendre.
+It seems you're missing out on some valuable experience. Would you like it?;Il semble que vous manquiez d'une expérience précieuse. La voulez‑vous ?
+Oh... Very well.;Oh… Très bien.
+What human mean?;Que signifie humain ?
+You can tell them how many you would like for each item. Or if you'd like, I can let them know a minimum threshold for all items.;Vous pouvez leur dire combien vous en voulez pour chaque objet. Ou, si vous préférez, je peux leur indiquer un seuil minimum pour tous les objets.
+Beh, non mi sembri proprio in grado di costruire una  canoa.;Eh bien, tu ne sembles vraiment pas capable de construire une canoë.
+Devi avere almeno il livello 12 in Taglialegna.;Vous devez avoir au moins le niveau 12 en Woodcutting.
+I asked you to hunt a sabre-toothed kyatt for me and bring back one of its teeth. Thanks!;Je vous ai demandé de chasser un sabre‑toothed kyatt pour moi et de rapporter une de ses dents. Merci !
+I have a little something here for you, young one. Consider it a gift for slaying that demon.;J'ai un petit quelque chose ici pour vous, jeune. Considérez‑le comme un cadeau pour avoir tué ce démon.
+I hear you're hunting for Aco. Aren't you looking for a dashing kebbit at the moment? You'll need to bring back some of its fur.;J'ai entendu que vous chassiez Aco. Ne cherchez‑vous pas un kebbit élégant en ce moment ? Vous devrez rapporter un peu de sa fourrure.
+I hear you're hunting for Aco. Aren't you looking for a grey chinchompa at the moment? You'll need to bring back some of its fur.;J'ai entendu que vous chassiez Aco. Ne cherchez‑vous pas un chinchompa gris en ce moment ? Vous devrez rapporter un peu de sa fourrure.
+I've heard rumours of a strange grey chinchompa that you could check out for me. Once you find it, bring back some of its fur.;J'ai entendu des rumeurs d'un étrange chinchompa gris que vous pourriez vérifier pour moi. Une fois que vous l'aurez trouvé, rapportez un peu de sa fourrure.
+Mesmo no deserto;Même dans le désert
+Puoi tenermi l'ascia?;Peux‑tu me tenir la hache ?
