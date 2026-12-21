@@ -3686,3 +3686,39 @@ Contact <col=ff981f>Turael;Ota yhteyttä <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Ota yhteyttä <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Ota yhteyttä <col=ff981f>Watson
 Plant-orb;Istuta-orb
+Read-tag;Lue-tunniste
+CLR;Tyhjennä
+Decant-coconut-milk;Kaada kookosmaitoa
+Decant-potions;Kaada taikajuomia
+Leer;Katso halveksuvasti
+Agrupamiento;Ryhmittele
+Borrar;Poista
+Mensaje;Viesti
+canal de chat;Keskustelukanava
+Adentro;Sisään
+Afuera;Ulos
+Cantidad predeterminada: 300;Oletusmäärä: 300
+Cantidad predeterminada: Todos;Oletusmäärä: Kaikki
+Cruz;Risti
+Depostiar;Talleta
+Introduce la cantidad;Syötä määrä
+No lo sé.;En tiedä.
+Permitir;Salli
+Romper;Riko
+Seleccionar;Valitse
+Tareas;Tehtävät
+Todo;Kaikki
+tender a;Tarjota
+Contenedores vacios;Tyhjät säiliöt
+Trepar;Kiivetä
+Limpio;Puhdista
+Statistics;Tilastot
+Check availability;Tarkista saatavuus
+Look up names;Etsi nimiä
+Change name: Kortti mies;Vaihda nimeä: Kortti mies
+Start-golem;Käynnistä-golem
+Salida;Poistu
+Introduce el precio;Syötä hinta
+Gran Intercambio;Suuri vaihto
+Palanca;Kahva
+trabajar en;Työskennellä kohteessa
