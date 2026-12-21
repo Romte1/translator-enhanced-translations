@@ -465,3 +465,42 @@ Description: <col=ffffff>Kill one Titan at a time, without attacking the other.<
 <str>Movario's Research Notes. They revealed Lucien's desire to;<str>Movario's Research Notes. Ze onthulden Lucien's verlangen om
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Spionnen uit Draynor Village. Daarom plantte ik een Teleorb gegeven
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk vroeg me om naar McGrubor's Wood te gaan om Idria te vinden
+<str>Hablé con Burntof, Checkal y Marley. Costó algo de;<str>Ik sprak met Burntof, Checkal en Marley. Het kostte iets van
+<str>Con la ayuda de su equipo, Willow consiguió entrar en las;<str>Met de hulp van haar team, Willow is erin geslaagd om binnen te komen in de
+<str>Conseguí derrotar al Ancient Guardian. Con Willow fuera,;<str>Ik heb de Ancient Guardian verslagen. Met Willow weg,
+<str>Dentro de las Ancient Ruins, Willow reveló ser una;<str>Binnen de Ancient Ruins, onthulde Willow dat ze een
+<str>Hablé con una arqueóloga llamada Willow cerca de Ice Mountain.;<str>Ik sprak met een archeologe genaamd Willow bij Ice Mountain.
+<str>Me pidió ayuda para encontrar una forma de entrar en unas Ancient Ruins;<str>Ze vroeg me om hulp om een manier te vinden om in een Ancient Ruins te komen
+<str>a su antiguo equipo.;<str>naar zijn oude team.
+<str>convencimiento, pero todos aceptaron volver a trabajar con Willow.;<str>overtuiging, maar iedereen stemde toe om weer met Willow te werken.
+<str>intenta matarme, puedo explorar las Ancient Ruins a mi;<str>probeert me te doden, ik kan de Ancient Ruins op mijn
+<str>ritmo.;<str>tempo.
+<str>saqueadora de tumbas y no una arqueóloga. Intentó matarme,;<str>grafrover en geen archeologe. Probeerde me te doden,
+<str>y su equipo huyeron, dejándome con el Ancient Guardian.;<str>en haar team vluchtte, waardoor ik achterbleef met de Ancient Guardian.
+Back to the Wall;Terug naar de Muur
+Mage of the Ruins;Tovenaar van de Ruïnes
+You're a wizard;Je bent een tovenaar
+You Didn't Say Anything About a Bat;Je zei niets over een vleermuis
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Ik maakte een <col=800000>Knight of Ardougne<col=000080> vermomming om me in <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne was een leugen.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. Ze beweerden dat ze sprak tegen
+<str>I returned to Edmond and let him know that Elena would not be;<str>Ik ben teruggegaan naar Edmond en liet hem weten dat Elena niet zou zijn
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Ik sprak met Edmond bij zijn huis in East Ardougne. Hij vertelde me
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Ik sprak met King Lathas en vroeg hem Elena te bevrijden. Echter,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas en mensen vertellen dat de Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Wetende de waarheid, besloot Edmond dat we moeten proberen en
+<str>disguise.;<str>vermomming.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>Elena bevrijden van de Knights of Ardougne. Hij vroeg me om
+<str>freed. He didn't understand why, so I told him the truth about;<str>bevrijd. Hij begreep niet waarom, dus vertelde ik hem de waarheid over
+<str>gather the items needed to make a Knight of Ardougne;<str>verzamel de items die nodig zijn om een Knight of Ardougne te maken
+<str>he refused.;<str>hij weigerde.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>dat zijn dochter, Elena, gearresteerd werd door de Knights of
+<str>the Plague of West Ardougne.;<str>de Plague of West Ardougne.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Ik heb tot nu toe <col=800000>69<col=000080> mensen gerekruteerd. Ik moet nog <col=800000>11<col=000080> rekruteren
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>en mijn <col=800000>Mourner<col=000080> vermomming in <col=800000>West Ardougne<col=000080>, die zal overtuigen
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>onder het <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.
+<col=000080>more.;<col=000080>meer.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>mensen ik werk voor de koning. Als ik tips nodig heb over hoe te rekruteren
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>mensen in de <col=800000>Ardougne Resistance<col=000080>. Ik kan dit doen door
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>mensen, ik moet rondvragen in het <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>moet mijn <col=800000>Knight of Ardougne<col=000080> vermomming gebruiken in <col=800000>East Ardougne<col=000080>
