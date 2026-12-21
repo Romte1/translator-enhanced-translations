@@ -797,3 +797,41 @@ Description: <col=ffffff>Kill a Skeletal Wyvern</col>;Descrição: <col=ffffff>M
 <str>Movario's Research Notes. They revealed Lucien's desire to;<str>Research Notes de Movario. Elas revelaram o desejo de Lucien de
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Espiões de Draynor Village. Assim, plantei um Teleport dado
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk me pediu para ir a McGrubor's Wood para encontrar Idria
+<str>Hablé con Burntof, Checkal y Marley. Costó algo de;<str>Falei com Burntof, Checkal e Marley. Custou um pouco de
+<str>Con la ayuda de su equipo, Willow consiguió entrar en las;<str>Com a ajuda da sua equipe, Willow conseguiu entrar nas
+<str>Conseguí derrotar al Ancient Guardian. Con Willow fuera,;<str>Consegui derrotar o Ancient Guardian. Com Willow fora,
+<str>Dentro de las Ancient Ruins, Willow reveló ser una;<str>Dentro das Ancient Ruins, Willow revelou ser uma
+<str>Hablé con una arqueóloga llamada Willow cerca de Ice Mountain.;<str>Falei com uma arqueóloga chamada Willow perto de Ice Mountain.
+<str>Me pidió ayuda para encontrar una forma de entrar en unas Ancient Ruins;<str>Ela me pediu ajuda para encontrar uma forma de entrar em umas Ancient Ruins
+<str>a su antiguo equipo.;<str>para sua antiga equipe.
+<str>convencimiento, pero todos aceptaron volver a trabajar con Willow.;<str>convencimento, mas todos aceitaram voltar a trabalhar com Willow.
+<str>intenta matarme, puedo explorar las Ancient Ruins a mi;<str>tenta me matar, posso explorar as Ancient Ruins ao meu
+<str>saqueadora de tumbas y no una arqueóloga. Intentó matarme,;<str>saqueadora de tumbas e não uma arqueóloga. Tentou me matar,
+<str>y su equipo huyeron, dejándome con el Ancient Guardian.;<str>e sua equipe fugiu, deixando-me com o Ancient Guardian.
+Back to the Wall;De volta à parede
+Mage of the Ruins;Mago das Ruínas
+You're a wizard;Você é um mago
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Eu fiz um disfarce de <col=800000>Knight of Ardougne<col=000080> para entrar em <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne era uma mentira.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. Eles afirmaram que ela estava falando contra
+<str>I returned to Edmond and let him know that Elena would not be;<str>Voltei para Edmond e avisei que Elena não seria
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Falei com Edmond na casa dele em East Ardougne. Ele me disse
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Falei com King Lathas e pedi que libertasse Elena. No entanto,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas e dizer às pessoas que a Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Sabendo a verdade, Edmond decidiu que deveríamos tentar e
+<str>disguise.;<str>disfarçar.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>libertar Elena dos Knights of Ardougne. Ele me pediu para
+<str>freed. He didn't understand why, so I told him the truth about;<str>liberada. Ele não entendeu por quê, então lhe contei a verdade sobre
+<str>gather the items needed to make a Knight of Ardougne;<str>reunir os itens necessários para fazer um Knight of Ardougne
+<str>he refused.;<str>ele recusou.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>que sua filha, Elena, foi presa pelos Knights of
+<str>the Plague of West Ardougne.;<str>a Plague of West Ardougne.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Eu recrutei <col=800000>69<col=000080> pessoas até agora. Ainda preciso recrutar <col=800000>11<col=000080>
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>e meu disfarce de <col=800000>Mourner<col=000080> em <col=800000>West Ardougne<col=000080>, que convencerá
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>sob a <col=800000>Rehnison Household<col=000080> em <col=800000>West Ardougne<col=000080>.
+<col=000080>more.;<col=000080>mais.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>pessoas que trabalho para o rei. Se precisar de dicas sobre como recrutar
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>pessoas para a <col=800000>Ardougne Resistance<col=000080>. Posso fazer isso
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>pessoas, devo perguntar nos <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>devo usar meu disfarce de <col=800000>Knight of Ardougne<col=000080> em <col=800000>East Ardougne<col=000080>
+<col=000080>upsetting people while pretending to work for <col=800000>King Lathas<col=000080>. I;<col=000080>incomodando as pessoas enquanto finjo trabalhar para <col=800000>King Lathas<col=000080>. Eu
