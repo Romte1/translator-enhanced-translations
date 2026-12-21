@@ -24666,3 +24666,43 @@ Have you experienced symptoms of plague in the last two weeks?;Avez-vous ressent
 Have you talked to Dad, he might have something for you to do.;Avez-vous parlé à papa ? Il a peut-être quelque chose à vous faire faire.
 He does look good at catching rats. But what about older cats?;Il a l'air doué pour attraper les rats. Mais qu'en est-il des chats plus âgés ?
 Heh, o' course not. I keep it down in the basement, that I do.;Hé, bien sûr que non. Je le garde au sous-sol, oui.
+Ah, don't mind me. It's been awfully quiet at the South Pole so I wanted a change of scenery. I of course love the cold and quiet but...;Ah, ne faites pas attention à moi. Il fait très calme au South Pole donc je voulais changer d'environnement. J'adore bien sûr le froid et le calme mais...
+If you're here to ruin Christmas, I'm afraid I will have to stop you.;Si vous êtes ici pour gâcher Noël, j'ai peur que je doive vous arrêter.
+You're feeling a little lonely?;Vous vous sentez un peu seul ?
+Is that Anti-Santa? I've only ever heard of you in stories!;Est-ce cet Anti-Santa ? Je n'ai entendu parler de vous que dans des histoires !
+Hmm... This seems to be a letter from Santa, I wonder what he could want.;Hmm... Cela semble être une lettre de Santa, je me demande ce qu'il pourrait vouloir.
+To spread a little bit of joy to others! The world would be awfully boring if it was the same thing day in day out. Why not add a little cheer to it and encourage people to give gifts and celebrate?;Pour répandre un peu de joie aux autres ! Le monde serait très ennuyeux s'il était toujours la même chose jour après jour. Pourquoi ne pas ajouter un peu de bonne humeur et encourager les gens à offrir des cadeaux et à célébrer ?
+I don't really want that to happen now. I'm having a good time.;Je ne veux pas vraiment que cela se produise maintenant. Je passe un bon moment.
+It's true. I have been showing Anti-Santa the magic of Christmas.;C'est vrai. J'ai montré à Anti-Santa la magie de Noël.
+Well, you're their boss right? You can just ask them to stop.;Eh bien, vous êtes leur chef, n'est-ce pas ? Vous pouvez simplement leur demander d'arrêter.
+Oh, that's not good.;Oh, ce n'est pas bon.
+Does that make you a regular Santa now then?;Cela fait-il de vous un Santa ordinaire maintenant ?
+It's just... Nice to get about and see others sometimes.;C'est juste... agréable de sortir et de voir les autres parfois.
+Well, I suppose I could...;Eh bien, je suppose que je pourrais...
+But there's not much to do beyond hatch evil schemes. My old friend Death's been very busy with all these 'Hardcore Worlds', whatever that means...;Mais il n'y a pas grand-chose à faire à part préparer des plans diaboliques. Mon vieil ami Death a été très occupé avec tous ces « Hardcore Worlds », quoi que cela signifie...
+Great! Let's get started then, shall we? There's some boxes of decorations around here I will go and put up! Come on!;Super ! Commençons alors, d'accord ? Il y a des caisses de décorations ici que je vais installer ! Allez !
+It is I! The destroyer of Christmas!;C'est moi ! Le destructeur de Noël !
+Preposterous! Anti-Santa feeling lonely? Never!;Absurde ! Anti-Santa se sent seul ? Jamais !
+Well, I feel like Varrock needs some decorating for the Christmas season. Would you like to help me out? As you're already here.;Eh bien, je pense que Varrock a besoin de décorations pour la saison de Noël. Voulez-vous m'aider ? Puisque vous êtes déjà là.
+¿You're feeling a little lonely?;Vous vous sentez un peu seul ?
+I think that's all the decorations. I should return to Anti-Santa to see how he is doing.;Je pense que c'est tout pour les décorations. Je devrais retourner voir Anti-Santa pour voir comment il va.
+Ah, I've just been helping with some of these high up hard to reach decorations!;Ah, je viens juste d'aider avec certaines de ces décorations haut perchées et difficiles d'accès !
+But what's the point!;Mais à quoi ça sert !
+I don't really see the point in putting in so much hard work to put up these decorations just to take them down again in a few weeks.;Je ne vois vraiment pas l'intérêt de fournir tant d'efforts pour installer ces décorations juste pour les enlever de nouveau dans quelques semaines.
+Hmm... I'm not sure I quite understand you mortal humans...;Hmm... Je ne suis pas sûr de bien comprendre, vous les humains mortels...
+I have put up all the decorations. How are you getting on?;J'ai installé toutes les décorations. Comment ça se passe pour toi ?
+Well, they're fun to look at and they put you in a Christmassy mood!;Eh bien, elles sont agréables à regarder et elles vous mettent dans l'ambiance de Noël !
+I'm unsure... A very unfamiliar feeling. And I just have to hand out the presents to the people on the tag? At no cost? With no coal? I thought children liked getting coal.;Je ne suis pas sûr... Un sentiment très étrange. Et je dois simplement distribuer les cadeaux aux personnes sur l'étiquette ? Gratuitement ? Sans charbon ? Je pensais que les enfants aimaient recevoir du charbon.
+It feels quite strange not having my usual sack of coal.;C'est assez étrange de ne pas avoir mon sac habituel de charbon.
+Merry Christmas! Here's your present from Santa!;Joyeux Noël ! Voici votre cadeau de Santa !
+Completely for free! A gift to make the world a little bit of a better place.;Complètement gratuit ! Un cadeau pour rendre le monde un peu meilleur.
+Feels a bit jolly, wouldn't you say?;Ça fait un peu joyeux, vous ne trouvez pas ?
+Hmm... I still don't know about this. I might as well give it a try though.;Hmm... Je ne sais toujours pas. Je pourrais quand même essayer.
+That's a very full sack of presents you've got there.;Vous avez là un sac de cadeaux très plein.
+Yay! Thank you, Santa!;You! Merci, Santa!
+That was the last of the presents from the box. I should see how Anti-Santa is getting on. He should be in one of these houses.;C'était le dernier des cadeaux de la boîte. Je devrais voir comment Anti-Santa s'en sort. Il devrait être dans l'une de ces maisons.
+Ah, right! That's a good idea. We should find the leader and talk to them.;Ah, c'est vrai ! Bonne idée. Nous devrions trouver le chef et lui parler.
+Anti-Santa sprinted off to the square. I should follow him.;Anti-Santa a filé en sprint vers la place. Je devrais le suivre.
+HAH! You must be an imposter! The real Anti-Santa would never say such a thing. You will not trick me.;HAH ! Vous devez être un imposteur ! Le vrai Anti-Santa ne dirait jamais une telle chose. Vous ne m'égarerez pas.
+I have had a change of heart and don't want this Christmas to be destroyed.;J'ai changé d'avis et je ne veux pas que ce Noël soit détruit.
+I just remembered... I ordered my minions to invade Varrock and destroy Christmas...;Je viens de me rappeler... J'ai ordonné à mes sbires d'envahir Varrock et de détruire Noël...
