@@ -3686,3 +3686,38 @@ Contact <col=ff981f>Turael;Kontaktieren <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Kontaktieren <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Kontaktieren <col=ff981f>Watson
 Plant-orb;Pflanzen-orb
+Read-tag;Lesen-Tag
+Decant-coconut-milk;Abfüllen-Kokosmilch
+Decant-potions;Abfüllen-Tränke
+Agrupamiento;Gruppierung
+Borrar;Löschen
+Mensaje;Nachricht
+canal de chat;Chatkanal
+Adentro;Innen
+Afuera;Außen
+Cantidad predeterminada: 300;Standardmenge: 300
+Cantidad predeterminada: Todos;Standardmenge: Alle
+Cruz;Kreuz
+Depostiar;Einzahlen
+Introduce la cantidad;Menge eingeben
+No lo sé.;Ich weiß es nicht.
+Permitir;Erlauben
+Romper;Zerstören
+Seleccionar;Auswählen
+Tareas;Aufgaben
+Todo;Alles
+tender a;bieten
+Contenedores vacios;Leere Behälter
+Trepar;klettern
+Limpio;reinigen
+Statistics;Statistiken
+Check availability;Verfügbarkeit prüfen
+Look up names;Namen nachschlagen
+Kävele täällä;gehen
+Käyttää;benutzen
+Ota;nehmen
+Pudota;fallen lassen
+Change name: Kortti mies;Namen ändern: Kortti mies
+Start-golem;Start-Golem
+Salida;verlassen
+Introduce el precio;Preis eingeben
