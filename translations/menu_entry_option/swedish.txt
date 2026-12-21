@@ -3685,3 +3685,38 @@ Contact <col=ff981f>Turael;Kontakta <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Kontakta <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Kontakta <col=ff981f>Watson
 Plant-orb;Plantera-orb
+Read-tag;Läsa-tag
+CLR;Rensa
+Decant-coconut-milk;Avkanna-kokosmjölk
+Decant-potions;Avkanna-brygder
+Leer;Glåma
+Agrupamiento;Gruppera
+Borrar;Radera
+Mensaje;Meddelande
+canal de chat;Chattkanal
+Adentro;Inne
+Afuera;Ute
+Cantidad predeterminada: 300;Standardmängd: 300
+Cantidad predeterminada: Todos;Standardmängd: Alla
+Cruz;Kors
+Depostiar;Deposera
+Introduce la cantidad;Ange mängden
+No lo sé.;Jag vet inte.
+Permitir;Tillåta
+Romper;Riva
+Seleccionar;Välja
+Tareas;Uppdrag
+Todo;Allt
+tender a;Tendera
+Contenedores vacios;Tomma behållare
+Trepar;Klattra
+Limpio;Rengör
+Statistics;Statistik
+Check availability;Kontrollera tillgänglighet
+Look up names;Söka namn
+Kävele täällä;Gå hit
+Käyttää;Använda
+Ota;Ta
+Pudota;Släpp
+Change name: Kortti mies;Byt namn: Kortti man
+Start-golem;Starta golem

@@ -431,3 +431,41 @@ Description: <col=ffffff>Kill a Wyrm.</col>;Beskrivning: <col=ffffff>Döda en Wy
 <str>Movario's Research Notes. They revealed Lucien's desire to;<str>Movario's Research Notes. De avslöjade Lucien's önskan att
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Spioner från Draynor Village. Därför planterade jag en Teleorb given
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk bad mig att bege mig till McGrubor's Wood för att hitta Idria
+<str>Hablé con Burntof, Checkal y Marley. Costó algo de;<str>Jag pratade med Burntof, Checkal och Marley. Det kostade lite
+<str>Con la ayuda de su equipo, Willow consiguió entrar en las;<str>Med hjälp av sitt lag, Willow lyckades komma in i
+<str>Conseguí derrotar al Ancient Guardian. Con Willow fuera,;<str>Jag lyckades besegra Ancient Guardian. Med Willow borta,
+<str>Dentro de las Ancient Ruins, Willow reveló ser una;<str>Inuti Ancient Ruins, Willow avslöjade att hon var en
+<str>Hablé con una arqueóloga llamada Willow cerca de Ice Mountain.;<str>Jag pratade med en arkeolog som heter Willow nära Ice Mountain.
+<str>Me pidió ayuda para encontrar una forma de entrar en unas Ancient Ruins;<str>Hon bad mig om hjälp att hitta ett sätt att komma in i några Ancient Ruins
+<str>convencimiento, pero todos aceptaron volver a trabajar con Willow.;<str>övertygelse, men alla accepterade att åter arbeta med Willow.
+<str>intenta matarme, puedo explorar las Ancient Ruins a mi;<str>försöker döda mig, jag kan utforska Ancient Ruins i min
+<str>ritmo.;<str>tempo.
+<str>saqueadora de tumbas y no una arqueóloga. Intentó matarme,;<str>gravplundrare och inte en arkeolog. Försökte döda mig,
+<str>y su equipo huyeron, dejándome con el Ancient Guardian.;<str>och hennes lag flydde, lämnade mig med Ancient Guardian.
+Back to the Wall;Tillbaka till muren
+Mage of the Ruins;Magiker av ruinerna
+You're a wizard;Du är en trollkarl
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Jag gjorde en <col=800000>Knight of Ardougne<col=000080> förklädnad för att komma in i <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne var en lögn.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. De påstod att hon talade emot
+<str>I returned to Edmond and let him know that Elena would not be;<str>Jag återvände till Edmond och låt honom veta att Elena inte skulle vara
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Jag pratade med Edmond i hans hem i East Ardougne. Han berättade för mig
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Jag pratade med King Lathas och bad honom att befria Elena. Men,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas och berättar för folk att Plague of West
+<str>Knowing the truth, Edmond decided that we should try and;<str>Med vetskap om sanningen bestämde Edmond att vi skulle försöka och
+<str>disguise.;<str>förkläda oss.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>befria Elena från Knights of Ardougne. Han bad mig att
+<str>freed. He didn't understand why, so I told him the truth about;<str>befriad. Han förstod inte varför, så jag berättade sanningen för honom om
+<str>gather the items needed to make a Knight of Ardougne;<str>samla de föremål som behövs för att göra en Knight of Ardougne
+<str>he refused.;<str>han vägrade.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>att hans dotter, Elena, blev arresterad av Knights of
+<str>the Plague of West Ardougne.;<str>Plague of West Ardougne.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Jag har rekryterat <col=800000>69<col=000080> personer hittills. Jag behöver fortfarande rekrytera <col=800000>11<col=000080>
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>och mitt <col=800000>Mourner<col=000080> förklädnad i <col=800000>West Ardougne<col=000080>, som kommer att övertyga
+<col=000080>beneath the <col=800000>Rehnison Household<col=000080> in <col=800000>West Ardougne<col=000080>.;<col=000080>under <col=800000>Rehnison Household<col=000080> i <col=800000>West Ardougne<col=000080>.
+<col=000080>more.;<col=000080>mer.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>personer jag arbetar för kungen. Om jag behöver tips om hur man rekryterar
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>personer till <col=800000>Ardougne Resistance<col=000080>. Jag kan göra detta genom att
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>personer, jag bör fråga runt i <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>bör använda mitt <col=800000>Knight of Ardougne<col=000080> förklädnad i <col=800000>East Ardougne<col=000080>
+<col=000080>upsetting people while pretending to work for <col=800000>King Lathas<col=000080>. I;<col=000080>störande människor medan jag låtsas arbeta för <col=800000>King Lathas<col=000080>. Jag
