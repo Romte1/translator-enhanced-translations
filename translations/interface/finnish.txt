@@ -444,3 +444,42 @@ Description: <col=ffffff>Kill a Skeletal Wyvern</col>;Kuvaus: <col=ffffff>Tapa S
 <str>Movario's Research Notes. They revealed Lucien's desire to;<str>Movario's Research Notes. Ne paljastivat Lucienin halun
 <str>Spies from Draynor Village. As such, I planted a Teleorb given;<str>Vakoilijoita Draynor Villageista. Näin ollen istutin annetun Teleorbin
 <str>Thaerisk asked me to head to McGrubor's Wood to find Idria;<str>Thaerisk pyysi minua menemään McGrubor's Woodiin löytämään Idria
+<str>Hablé con Burntof, Checkal y Marley. Costó algo de;<str>Puhuin Burntof:n, Checkal:n ja Marley:n kanssa. Se maksoi vähän
+<str>Con la ayuda de su equipo, Willow consiguió entrar en las;<str>Tiimin avustuksella Willow onnistui pääsemään sisään
+<str>Conseguí derrotar al Ancient Guardian. Con Willow fuera,;<str>Pystyin voittamaan Ancient Guardianin. Kun Willow oli poissa,
+<str>Dentro de las Ancient Ruins, Willow reveló ser una;<str>Ancient Ruinsin sisällä Willow paljasti olevansa
+<str>Hablé con una arqueóloga llamada Willow cerca de Ice Mountain.;<str>Puhuin arkeologin nimeltä Willow lähellä Ice Mountainia.
+<str>Me pidió ayuda para encontrar una forma de entrar en unas Ancient Ruins;<str>Hän pyysi apua löytääkseen tavan päästä sisään Ancient Ruinsiin
+<str>a su antiguo equipo.;<str>vanhaan tiimiisi.
+<str>convencimiento, pero todos aceptaron volver a trabajar con Willow.;<str>vakuuttavasti, mutta kaikki suostuivat työskentelemään uudelleen Willow'n kanssa.
+<str>intenta matarme, puedo explorar las Ancient Ruins a mi;<str>yrittää tappaa minut, voin tutkia Ancient Ruinsia omalla
+<str>ritmo.;<str>nopeudella.
+<str>saqueadora de tumbas y no una arqueóloga. Intentó matarme,;<str>hauta-ryöstäjä eikä arkeologi. Yritti tappaa minut,
+<str>y su equipo huyeron, dejándome con el Ancient Guardian.;<str>ja hänen tiiminsä pakeni, jättäen minut Ancient Guardianin kanssa.
+Back to the Wall;Takaisin seinälle
+Mage of the Ruins;Raunioiden velho
+You're a wizard;Olet velho
+You Didn't Say Anything About a Bat;Et sanonut mitään lepakoista
+Monster: <col=ffffff>Theatre of Blood: Hard Mode</col>;Hirviö: <col=ffffff>Theatre of Blood: Hard Mode</col>
+<col=000080>I made a <col=800000>Knight of Ardougne<col=000080> disguise to get me into <col=800000>Ardougne;<col=000080>Tein <col=800000>Knight of Ardougne<col=000080> naamioinnin päästäkseni sisään <col=800000>Ardougne
+<str>Ardougne was a lie.;<str>Ardougne oli valhe.
+<str>Ardougne. They claimed that she was speaking out against;<str>Ardougne. He väittivät, että hän puhui vastaan
+<str>I returned to Edmond and let him know that Elena would not be;<str>Palasin Edmondin luo ja kerroin hänelle, että Elena ei olisi
+<str>I spoke to Edmond at his home in East Ardougne. He told me;<str>Puhuin Edmondin kanssa hänen kodissaan East Ardougneissa. Hän kertoi minulle
+<str>I spoke to King Lathas and asked him to free Elena. However,;<str>Puhuin King Lathasille ja pyysin häntä vapauttamaan Elena. Kuitenkin,
+<str>King Lathas and telling people that the Plague of West;<str>King Lathas ja kertomalla ihmisille, että West Ardougneen rutto
+<str>Knowing the truth, Edmond decided that we should try and;<str>Tietäen totuuden, Edmond päätti, että meidän pitäisi yrittää ja
+<str>disguise.;<str>naamioitua.
+<str>free Elena from the Knights of Ardougne. He asked me to;<str>vapauttaa Elena Knights of Ardougneilta. Hän pyysi minua
+<str>freed. He didn't understand why, so I told him the truth about;<str>vapautettu. Hän ei ymmärtänyt miksi, joten kerroin hänelle totuuden
+<str>gather the items needed to make a Knight of Ardougne;<str>kerätä esineet, jotka tarvitaan Knight of Ardougneksi
+<str>he refused.;<str>hän kieltäytyi.
+<str>that his daughter, Elena, was arrested by the Knights of;<str>että hänen tyttärensä, Elena, pidätettiin Knights of
+<str>the Plague of West Ardougne.;<str>West Ardougneen rutto.
+<col=000080>I have recruited <col=800000>69<col=000080> people so far. I still need to recruit <col=800000>11<col=000080>;<col=000080>Olen rekrytoinut <col=800000>69<col=000080> ihmistä tähän mennessä. Minun täytyy vielä rekrytoida <col=800000>11<col=000080>
+<col=000080>and my <col=800000>Mourner<col=000080> disguise in <col=800000>West Ardougne<col=000080>, that will convince;<col=000080>ja minun <col=800000>Mourner<col=000080> naamioni <col=800000>West Ardougne<col=000080>, se vakuuttaa
+<col=000080>more.;<col=000080>lisää.
+<col=000080>people I work for the king. If I need some tips on how to recruit;<col=000080>ihmiset, jotka työskentelevät kuninkaan palveluksessa. Jos tarvitsen vinkkejä miten rekrytoida
+<col=000080>people into the <col=800000>Ardougne Resistance<col=000080>. I can do this by;<col=000080>ihmisiä <col=800000>Ardougne Resistance<col=000080>. Voin tehdä tämän
+<col=000080>people, I should ask around in the <col=800000>Resistance Headquarters<col=000080>;<col=000080>ihmiset, minun pitäisi kysellä <col=800000>Resistance Headquarters<col=000080>
+<col=000080>should use my <col=800000>Knight of Ardougne<col=000080> disguise in <col=800000>East Ardougne<col=000080>;<col=000080>pitäisi käyttää omaa <col=800000>Knight of Ardougne<col=000080> naamaria kohteessa <col=800000>East Ardougne<col=000080>
