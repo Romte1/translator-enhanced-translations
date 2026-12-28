@@ -3686,3 +3686,42 @@ Contact <col=ff981f>Turael;Contattare <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Contattare <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Contattare <col=ff981f>Watson
 Plant-orb;Piantare-orb
+Bonk;Colpire
+Read-tag;Leggere etichetta
+CLR;Cancellare
+Decant-coconut-milk;Decantare coconut milk
+Decant-potions;Decantare potions
+Leer;Sguardare
+No lo sé.;Non lo so.
+Agrupamiento;Raggruppare
+Borrar;Cancellare
+Mensaje;Messaggio
+canal de chat;Canale chat
+Adentro;Dentro
+Afuera;Fuori
+Cantidad predeterminada: 300;Quantità predefinita: 300
+Cantidad predeterminada: Todos;Quantità predefinita: Tutti
+Cruz;Croce
+Depostiar;Depositare
+Introduce la cantidad;Inserisci la quantità
+Permitir;Permettere
+Romper;Rompere
+Seleccionar;Seleziona
+Tareas;Compiti
+Todo;Tutto
+tender a;tendere a
+Contenedores vacios;Contenitori vuoti
+Trepar;Arrampicarsi
+Limpio;Pulire
+Statistics;Statistiche
+Check availability;Controlla disponibilità
+Look up names;Cerca nomi
+Kävele täällä;Cammina qui
+Käyttää;Usa
+Ota;Prendi
+Pudota;Getta
+Change name: Kortti mies;Cambia nome: Kortti mies
+Start-golem;Avvia-golem
+Troll Stronghold entrance;Ingresso Troll Stronghold
+Troll Stronghold roof;Tetto Troll Stronghold
+Salida;Uscita
