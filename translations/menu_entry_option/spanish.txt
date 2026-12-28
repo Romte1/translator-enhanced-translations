@@ -3416,3 +3416,34 @@ Contact <col=ff981f>Watson;Contactar <col=ff981f>Watson
 Plant-orb;Plantar-orb
 View tab ;Ver pestaña
 View missing items ;Ver elementos faltantes
+Bonk;golpear
+Read-tag;leer etiqueta
+CLR;borrar
+Decant-coconut-milk;trasvasar leche de coco
+Decant-potions;trasvasar pociones
+Tener puesto;llevar
+Cruz;cruzar
+Depostiar;depositar
+Introduce la cantidad;introducir cantidad
+Permitir;permitir
+Limpio;limpiar
+Statistics;Estadísticas
+Check availability;comprobar disponibilidad
+Look up names;buscar nombres
+Kävele täällä;caminar aquí
+Käyttää;usar
+Ota;Tomar
+Pudota;Soltar
+Change name: Kortti mies;Cambiar nombre: Kortti mies
+Start-golem;Iniciar-golem
+Introduce el precio;Introducir el precio
+Avaa Activity Adviser;Abrir Activity Adviser
+Hyökkäys;Atacar
+Peruuttaa;Cancelar
+Tutki;Examinar
+Gran Intercambio;Grand Exchange
+trabajar en;Trabajar en
+Shape-golem;Formar-golem
+Vista;Ver
+Transferencia;Transferir
+Cargas;Cargar
