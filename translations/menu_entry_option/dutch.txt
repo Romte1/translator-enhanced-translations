@@ -3683,3 +3683,40 @@ Contact <col=ff981f>Random;Contact opnemen met <col=ff981f>Random
 Contact <col=ff981f>Smoggy;Contact opnemen met <col=ff981f>Smoggy
 Contact <col=ff981f>Spria;Contact opnemen met <col=ff981f>Spria
 Plant-orb;Planten-orb
+Bonk;bonken
+Read-tag;Lezen-tag
+CLR;Wissen
+Decant-coconut-milk;Decanten-coconut-milk
+Decant-potions;Decanten-potions
+No lo sé.;Ik weet het niet.
+Agrupamiento;Groeperen
+Borrar;Verwijderen
+Mensaje;Bericht
+canal de chat;chatkanaal
+Adentro;binnen
+Afuera;buiten
+Cantidad predeterminada: 300;Standaardhoeveelheid: 300
+Cantidad predeterminada: Todos;Standaardhoeveelheid: Alles
+Cruz;kruis
+Depostiar;Storten
+Introduce la cantidad;Voer het bedrag in
+Permitir;Toestaan
+Romper;Breken
+Seleccionar;Selecteren
+Tareas;Taken
+Todo;Alles
+tender a;Aanbieden
+Contenedores vacios;Lege containers
+Trepar;Klimmen
+Limpio;Schoonmaken
+Statistics;Statistieken
+Check availability;Controleer beschikbaarheid
+Look up names;Zoek namen op
+Kävele täällä;Loop hier
+Käyttää;Gebruik
+Ota;Neem
+Pudota;Laat vallen
+Change name: Kortti mies;Verander naam: Kortti mies
+Start-golem;Start golem
+Salida;Verlaat
+Introduce el precio;Voer prijs in
