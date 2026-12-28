@@ -3686,3 +3686,42 @@ Contact <col=ff981f>Turael;Ota yhteyttä <col=ff981f>Turael
 Contact <col=ff981f>Vannaka;Ota yhteyttä <col=ff981f>Vannaka
 Contact <col=ff981f>Watson;Ota yhteyttä <col=ff981f>Watson
 Plant-orb;Istuta-orb
+Bonk;Bonkata
+Read-tag;Lue-tunniste
+CLR;Tyhjennä
+Decant-coconut-milk;Kaada kookosmaito
+Decant-potions;Kaada taikajuomat
+Leer;Katso
+No lo sé.;En tiedä
+Agrupamiento;Ryhmitellä
+Borrar;Poista
+Mensaje;Viesti
+canal de chat;Chat-kanava
+Adentro;Sisään
+Afuera;Ulos
+Cantidad predeterminada: 300;Oletusmäärä: 300
+Cantidad predeterminada: Todos;Oletusmäärä: Kaikki
+Cruz;Risti
+Depostiar;Talleta
+Introduce la cantidad;Syötä määrä
+Permitir;Salli
+Romper;Rikkoa
+Seleccionar;Valitse
+Tareas;Tehtävät
+Todo;Kaikki
+tender a;Tarjoa
+Contenedores vacios;Tyhjät säiliöt
+Trepar;Kiivetä
+Limpio;Puhdista
+Statistics;Tilastot
+Check availability;Tarkista saatavuus
+Look up names;Etsi nimiä
+Change name: Kortti mies;Vaihda nimeä: Kortti mies
+Start-golem;Käynnistä golem
+Troll Stronghold entrance;Troll Stronghold -sisäänkäynti
+Troll Stronghold roof;Troll Stronghold -katto
+Salida;Poistu
+Introduce el precio;Syötä hinta
+Gran Intercambio;Suuri vaihto
+Palanca;Kahva
+trabajar en;Työskentele
