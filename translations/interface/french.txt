@@ -1312,3 +1312,23 @@ mystical prison.;prison mystique.
 runestones need to be channeled into the rune essence.;les pierres runiques doivent être canalisées dans la rune essence.
 the element of mind.;l'élément de l'esprit.
 water and mind should be placed into the door of the;l'eau et l'esprit doivent être placés dans la porte de la
+Chambers of Xeric (Trio) Speed-Runner;Chambers of Xeric (Trio) Speed‑Runner
+Chambers of Xeric Grandmaster;Chambers of Xeric Grand Maître
+Chambers of Xeric: CM (5-Scale) Speed-Runner;Chambers of Xeric: CM (5-Scale) Speed‑Runner
+Chambers of Xeric: CM (Solo) Speed-Runner;Chambers of Xeric: CM (Solo) Speed‑Runner
+Chambers of Xeric: CM (Trio) Speed-Runner;Chambers of Xeric: CM (Trio) Speed‑Runner
+Chambers of Xeric: CM Grandmaster;Chambers of Xeric: CM Grand Maître
+Denying the Healers II;Refus des Guérisseurs II
+Duel of Mokhaiotl;Duel de Mokhaiotl
+Fighting as Intended II;Combat tel que prévu II
+I should see a doctor;Je devrais voir un médecin
+It Wasn't a Fluke;Ce n'était pas un hasard
+It takes too long;Ça prend trop longtemps
+Mage of the Swamp;Mage du Marais
+Master of Broad Weaponry;Maître des Armes Larges
+Maybe I'm the boss.;Peut-être que je suis le boss.
+Monster: <col=ffffff>Fragment of Seren</col>;Monstre : <col=ffffff>Fragment of Seren</col>
+Monster: <col=ffffff>Moons of Peril</col>;Monstre : <col=ffffff>Moons of Peril</col>
+Monster: <col=ffffff>Theatre of Blood: Entry Mode</col>;Monstre : <col=ffffff>Theatre of Blood: Entry Mode</col>
+Monster: <col=ffffff>Tombs of Amascut: Entry Mode</col>;Monstre : <col=ffffff>Tombs of Amascut: Entry Mode</col>
+Moons of Peril Speed-Trialist;Moons of Peril Speed‑Triathlète
